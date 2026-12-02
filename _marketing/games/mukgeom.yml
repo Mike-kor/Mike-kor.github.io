@@ -57,6 +57,12 @@ facts:
   - id: refine-bless
     text: 천공(축복) 제련석은 성공 시 20% 확률로 단번에 +2, 10%로 +3 ("축복! 단번에 +2")
     source: enchant_rules.json:83-87, 녹화 04
+  - id: final-boss
+    text: 최종 보스 '전대 천마의 잔영'은 천마고탑(매일 21시 40분간 열림)에 나온다
+    source: locations.json:606, :1512-1519, 녹화 11
+  - id: legend-crown
+    text: 최종 보스를 잡으면 전설 장비 '천마의 관'이 100% 떨어지고 "전설! 천마의 관" 배너가 뜬다
+    source: data/drops.json, field_screen.gd:1646-1656, 녹화 12 7.1초
   - id: regression
     text: 최종 보스를 넘으면 회귀해 Lv1부터 다시 시작, 회귀할 때마다 HP·내공·공격 ×1.1 (장비·은자 유지)
     source: level_progression.json:310-361, app.gd:2529
@@ -71,6 +77,7 @@ do_not_claim:
   - "'들어가자마자 보스' (녹화는 보스 출현 시각을 당겨 촬영)"
   - "'Lv54/55에 심검' 처럼 바로 쓰는 듯한 표현 (최종 보스 처치 뒤 습득)"
   - "'정면 결투를 막는 장면' (녹화 없음, 07은 막지 못한 장면)"
+  - "'최종 보스를 쉽게/이 레벨에 잡는다' 같은 난이도 표현 (녹화는 Lv75·회귀 10·+9로 촬영)"
   - 녹화의 제련 결과를 실제 확률처럼 말하기 (확률은 enchant_rules.json 기준만)
 
 angles:
