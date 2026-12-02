@@ -242,7 +242,14 @@ def brand_bug(icon, name, lang):
 
 
 # ---------------------------------------------------------------- 오디오
-def synth_audio(total, cues, bgm, out):
+def load_wav(path):
+    """wav 를 mono float32 / SR 로 읽는다 (ffmpeg 로 변환해 어떤 포맷이든 허용)."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+
+def synth_audio(total, cues, bgm, out, voices=()):
     n = int(total * SR)
     mix = np.zeros(n, np.float32)
     t = np.arange(n) / SR
@@ -283,6 +290,17 @@ def synth_audio(total, cues, bgm, out):
         mix *= bgm.get("volume", 0.8)
         fade = int(0.6 * SR)
         mix[-fade:] *= np.linspace(1, 0, fade)
+    # 내레이션: 목소리가 나오는 동안 배경음을 낮춘다(덕킹)
+    vo = np.zeros(n, np.float32)
+    for at, path in voices:
+        v = load_wav(path)
+        s = int(at * SR)
+        ln = min(len(v), n - s)
+        if ln > 0:
+            vo[s:s + ln] += v[:ln] / (np.max(np.abs(v)) or 1) * 0.9
+    if voices:
+        env = np.convolve((np.abs(vo) > 0.02).astype(np.float32), np.ones(int(0.15 * SR)) / int(0.15 * SR), "same")
+        mix *= 1 - 0.65 * np.clip(env * 3, 0, 1)
     rng = np.random.default_rng(7)
     for at, kind in cues:
         s = int(at * SR)
@@ -315,7 +333,8 @@ def synth_audio(total, cues, bgm, out):
         ln = min(len(snd), n - s)
         mix[s:s + ln] += snd[:ln]
     peak = np.max(np.abs(mix)) or 1
-    mix = np.tanh(mix / peak * 1.2) * 0.85
+    mix = np.tanh(mix / peak * 1.2) * (0.55 if voices else 0.85) + vo
+    mix = np.clip(mix, -0.98, 0.98)
     with wave.open(str(out), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
@@ -336,7 +355,7 @@ def check_claims(short, game):
         sys.exit(f"[거부] 시나리오의 claims {bad} 가 games/{short['game']}.yml facts 에 없습니다. 근거부터 등록하세요.")
 
 
-def render(short_path, out_root, lang, preview=False):
+def render(short_path, out_root, lang, preview=False, use_voice=True):
     base = short_path.parent
     short = yaml.safe_load(short_path.read_text())
     game = yaml.safe_load((ROOT / "_marketing/games" / f"{short['game']}.yml").read_text())
@@ -346,20 +365,29 @@ def render(short_path, out_root, lang, preview=False):
     icon = resolve(game["assets"]["icon"], base)
     bug = brand_bug(icon, tr(game["name"], lang), lang)
 
-    scenes, t0, cues, subs = [], 0.0, [], []
-    for sc in short["scenes"]:
+    scenes, t0, cues, subs, voices = [], 0.0, [], [], []
+    vdir = base / short.get("voice_dir", "voice") / lang
+    for idx, sc in enumerate(short["scenes"], 1):
         d = float(sc["dur"])
+        vfile = vdir / f"{idx:02}.wav"
+        if use_voice and sc.get("voice") and vfile.exists():
+            vat = float(sc.get("voice_at", 0.12))
+            vlen = len(load_wav(vfile)) / SR
+            d = max(d, vat + vlen + 0.25)  # 목소리가 길면 장면을 늘린다
+            voices.append((t0 + vat, vfile))
         scenes.append((t0, d, sc))
         for s in ([sc["sfx"]] if isinstance(sc.get("sfx"), str) else sc.get("sfx", [])):
             name, _, off = s.partition("@")  # "boom@1.4" = 장면 시작 1.4초 뒤
             cues.append((t0 + float(off or 0), name))
-        if sc.get("caption"):
-            subs.append((t0, t0 + d, tr(sc["caption"], lang).replace("\n", " ")))
+        if sc.get("voice") or sc.get("caption"):
+            subs.append((t0, t0 + d, tr(sc.get("voice") or sc["caption"], lang).replace("\n", " ")))
         t0 += d
     total = t0
 
     wav = out_dir / f"_{lang}.wav"
-    synth_audio(total, cues, short.get("bgm"), wav)
+    synth_audio(total, cues, short.get("bgm"), wav, voices)
+    if voices:
+        print(f"  ♪ 내레이션 {len(voices)}개 ({lang})")
     mp4 = out_dir / f"{short['id']}.{lang}.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset",
@@ -463,6 +491,7 @@ if __name__ == "__main__":
     ap.add_argument("--out", default=str(ROOT / "_marketing/out"))
     ap.add_argument("--langs", default="ko")
     ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--no-voice", action="store_true", help="내레이션 없이 렌더")
     a = ap.parse_args()
     for lg in a.langs.split(","):
-        render(Path(a.short).resolve(), a.out, lg.strip(), a.preview)
+        render(Path(a.short).resolve(), a.out, lg.strip(), a.preview, not a.no_voice)

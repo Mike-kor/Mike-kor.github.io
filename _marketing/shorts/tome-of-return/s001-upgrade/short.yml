@@ -5,11 +5,16 @@ game: tome-of-return
 angle: upgrade
 claims: [upgrade-odds, upgrade-fail-vanish, enchant-marquee, golden-monster, classes-3, vertical-fantasy]
 bgm: {synth: fantasy, bpm: 116, volume: 0.8}
-cap: ../../../captures/tome-of-return
+voice_dir: voice                 # 맥미니 Qwen3-TTS 로 만든 wav (voice/<lang>/<장면번호>.wav)
+voice_style:
+  ko: "20대 남성 게임 유튜버 말투. 밝고 빠르게, 살짝 장난스럽게. 숫자는 또박또박."
+  en: "Energetic young male gaming YouTuber, fast and playful."
+  ja: "明るく早口な若い男性ゲーム実況者の口調。"
 
 scenes:
   - dur: 2.3                       # 0~2초 훅: 강타 1680 → 주문서 읽는 마법진
     bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 13.4}
+    voice: {ko: "플러스 칠 강화, 성공 확률 삼십삼 퍼센트.", en: "Plus seven upgrade. Thirty-three percent chance.", ja: "プラス7強化、成功率33パーセント。"}
     caption: {ko: "+6에서 +7 강화\n성공 확률 33%", en: "+6 to +7 upgrade\n33% success", ja: "+6 → +7 強化\n成功率33%"}
     highlight: ["33%"]
     sfx: [whoosh]
@@ -18,6 +23,7 @@ scenes:
 
   - dur: 2.6                       # 게임 안 확률표 (실제 화면)
     bg: {image: ../../../captures/tome-of-return/shots/06-enchant-odds-table.jpg, move: zoom_in, focus: [0.36, 0.72], zoom: 1.4}
+    voice: {ko: "실패하면? 장비가 그냥 증발해요.", en: "Fail, and your gear just vanishes.", ja: "失敗したら？装備が消えます。"}
     caption: {ko: "실패하면?\n장비 증발 67%", en: "Fail?\nYour gear VANISHES (67%)", ja: "失敗したら？\n装備が消滅 67%"}
     highlight: ["67%", "VANISHES", "消滅"]
     caption_style: {plate: true}
@@ -27,12 +33,14 @@ scenes:
 
   - dur: 3.4                       # 방금 주운 +6 검 + 투표
     bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 7.4}
+    voice: {ko: "방금 주운 플러스 육 검. 너라면, 누른다? 참는다?", en: "A fresh plus six sword. Do you press it, or keep it?", ja: "拾ったばかりの+6の剣。押す？我慢する？"}
     caption: {ko: "방금 주운 +6 검\n너라면?", en: "Fresh +6 sword.\nWhat do you do?", ja: "拾ったばかりの+6剣\nあなたなら？"}
     choice: {options: [{ko: "누른다", en: "Upgrade", ja: "押す"}, {ko: "참는다", en: "Keep it", ja: "我慢"}], y: 1250, selected: 0, select_at: 2.4}
     sfx: [pop, ding@2.4]
 
   - dur: 2.6                       # 실제 강화 실패 연출 (튜토리얼에서 보여 주는 장면)
     bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 14.5}
+    voice: {ko: "실패하면, 진짜 이렇게 됩니다.", en: "This is what failure looks like.", ja: "失敗すると、本当にこうなります。"}
     caption: {ko: "실패하면 진짜 이렇게 됨", en: "This is what failure looks like", ja: "失敗するとこうなる"}
     pos: top
     big: {ko: "증발", en: "GONE", ja: "消滅"}
@@ -42,6 +50,7 @@ scenes:
 
   - dur: 3.0
     bg: {video: ../../../captures/tome-of-return/07-combo.mp4, start: 4.0}
+    voice: {ko: "그래서 오늘도 다시 사냥하러 갑니다.", en: "So, back to hunting we go.", ja: "だから今日も、また狩りへ。"}
     caption: {ko: "그래서 오늘도\n다시 사냥하러 감", en: "So... back to hunting", ja: "だから今日も\nまた狩りへ"}
     caption_style: {plate: true}
     hide_brand: true
@@ -50,6 +59,7 @@ scenes:
 
   - dur: 2.4
     bg: {video: ../../../captures/tome-of-return/06-golden-monster.mp4, start: 3.4}
+    voice: {ko: "가끔 황금 몬스터도 나오고요.", en: "Sometimes a golden monster shows up.", ja: "たまに黄金モンスターも出るし。"}
     caption: {ko: "가끔 황금 몬스터도 나오고", en: "Sometimes a golden monster shows up", ja: "たまに黄金モンスターも"}
     caption_style: {plate: true}
     hide_brand: true
@@ -57,6 +67,7 @@ scenes:
 
   - dur: 2.6                       # 실제 전광판 (+10 성공 소식)
     bg: {image: ../../../captures/tome-of-return/shots/05-enchant-success-marquee.jpg, move: zoom_in, focus: [0.5, 0.1], zoom: 1.5}
+    voice: {ko: "근데 누구는 플러스 십 성공했다네?", en: "And someone just hit plus ten?", ja: "なのに誰かは+10成功してるし？"}
     caption: {ko: "근데 누구는\n+10 성공했다고 뜸", en: "...and someone just\nhit +10", ja: "なのに誰かは\n+10成功してる"}
     pos: bottom
     caption_style: {plate: true}
@@ -67,6 +78,7 @@ scenes:
     bg: {image: ../../../captures/tome-of-return/shots/01-title-keyart.jpg, move: zoom_out, focus: [0.5, 0.75]}
     pos_y: 1120
     caption_style: {plate: true}
+    voice: {ko: "너는 누름파? 참음파? 댓글로 알려줘. 귀환의 서.", en: "Team Upgrade or Team Keep? Tell us below. Tome of Return.", ja: "押す派？我慢派？コメントで教えて。帰還の書。"}
     caption: {ko: "너는 누름파?\n참음파?", en: "Team Upgrade\nor Team Keep?", ja: "押す派？\n我慢派？"}
     sub: {ko: "댓글로 알려줘", en: "Tell us in the comments", ja: "コメントで教えて"}
     cta: {ko: "Google Play  귀환의 서", en: "Google Play  Tome of Return", ja: "Google Play · 帰還の書"}
