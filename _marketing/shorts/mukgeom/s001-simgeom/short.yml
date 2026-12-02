@@ -1,0 +1,118 @@
+# 묵검 쇼츠 #1 — "손가락 한 번 그었더니 화면이 통째로 베임" (욕구 축: 쾌감·로망 → 도박심리 투표)
+# 화면은 전부 실제 게임 녹화 (_marketing/captures/mukgeom). 게임 소리는 넣지 않는다.
+id: mk-s001-simgeom
+game: mukgeom
+angle: simgeom
+claims: [simgeom, musang-streak, cheonma-trial, golden-yogoe, cheonma-descend, front-duel, field-boss,
+         refine-odds, refine-evaporate, refine-bless, three-paths, vertical-wuxia]
+bgm: {synth: fantasy, bpm: 124, volume: 0.8}
+voice_dir: voice
+voice_style:
+  ko: "20대 남성 게임 유튜버 말투. 흥분해서 빠르고 힘있게, 살짝 장난스럽게. 숫자는 또박또박."
+  en: "Hyped young male gaming YouTuber, fast, punchy and playful."
+  ja: "テンション高めの若い男性ゲーム実況者。早口で勢いよく。"
+
+scenes:
+  - dur: 3.5                       # 0~2초 훅: 적 6마리 → 묵혼 각성 → 무쌍 → 심검 섬광
+    bg: {video: ../../../captures/mukgeom/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
+    voice: {ko: "손가락 한 번 그었더니, 화면이 통째로 베였다.", en: "One swipe, and the whole screen got sliced.", ja: "指で一回なぞったら、画面ごと斬れた。"}
+    caption: {ko: "손가락 한 번 그었더니\n화면이 통째로 베임", en: "One swipe…\nthe WHOLE screen got cut", ja: "指で一回なぞったら\n画面ごと斬れた"}
+    highlight: ["통째로", "WHOLE", "画面ごと"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    big: {ko: "심검!", en: "SIMGEOM!", ja: "心剣！"}
+    big_at: 2.75
+    big_y: 1180
+    sfx: [whoosh, boom@2.75]
+    thumbnail: true
+    thumb_at: 2.95
+
+  - dur: 2.4                       # 심검이 뭔지 (끝판 기술임을 분명히)
+    bg: {image: ../../../captures/mukgeom/shots/02-simgeom.jpg, move: zoom_in, focus: [0.5, 0.5], zoom: 1.3}
+    voice: {ko: "그은 선에 걸린 적은 전부 구백 퍼센트. 최종 보스를 넘어야 배우는 기술이에요.", en: "Everything on the line takes 900%. You learn it after the final boss.", ja: "線上の敵は全部900%。ラスボスを越えて覚える技。"}
+    caption: {ko: "그은 선에 걸리면\n전부 900%", en: "Anything on the line\ntakes 900%", ja: "線にかかった敵は\n全部900%"}
+    highlight: ["900%"]
+    sub: {ko: "최종 보스를 넘어야 배우는 '심검'", en: "Unlocked after beating the final boss", ja: "ラスボスを越えて覚える「心剣」"}
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding]
+
+  - dur: 2.8                       # 46 연속 무쌍 + 황금 요괴
+    bg: {video: ../../../captures/mukgeom/09-ember-musang-combo.mp4, start: 10.6, end: 13.4}
+    voice: {ko: "연속 처치 무쌍 찍고 있는데, 황금 요괴가 튀어나옴.", en: "Mid kill-streak, and a golden yogoe pops out.", ja: "無双連続中に、黄金妖怪が出た。"}
+    caption: {ko: "연속 처치 무쌍 중에\n황금 요괴 등장", en: "Mid kill-streak…\nGOLDEN monster", ja: "無双の最中に\n黄金妖怪"}
+    highlight: ["황금 요괴", "GOLDEN", "黄金妖怪"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [whoosh, ding@1.0]
+
+  - dur: 2.6                       # Lv52 천마 강림 (화면 속 붉은 글자가 주인공이라 자막은 위에 작게)
+    bg: {video: ../../../captures/mukgeom/05-cheonma-descends.mp4, start: 5.3, end: 8.0}
+    voice: {ko: "레벨 오십이 찍는 순간, 천마 강림.", en: "Hit level 52, and the Heavenly Demon descends.", ja: "レベル52の瞬間、天魔降臨。"}
+    caption: {ko: "Lv52 찍는 순간\n화면이 멈춤", en: "The moment you hit Lv52\nthe screen freezes", ja: "Lv52の瞬間\n画面が止まる"}
+    pos_y: 1500
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [boom@0.5]
+
+  - dur: 2.4                       # 보스 정면 결투 컷인 (막는 장면은 녹화 없음 → '막아야 함'까지만)
+    bg: {video: ../../../captures/mukgeom/07-baekun-duel.mp4, start: 17.9, end: 19.9}
+    voice: {ko: "보스 필살기는, 반대로 그어서 막아야 하고.", en: "Boss ultimate? Swipe the other way to block it.", ja: "ボスの大技は、逆になぞって防ぐ。"}
+    caption: {ko: "보스 필살기는\n반대로 그어서 막아야 함", en: "Boss ultimate?\nSwipe back to block", ja: "ボスの大技は\n逆になぞって防ぐ"}
+    pos: bottom
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [alarm]
+
+  - dur: 2.6                       # 제련 증발 (실제 연출)
+    bg: {video: ../../../captures/mukgeom/03-enchant-evaporate.mp4, start: 1.2, end: 4.2}
+    voice: {ko: "근데 플러스 칠 제련은 삼십삼 퍼센트. 실패하면, 칼이 증발.", en: "But +7 refining is 33%. Fail, and your sword evaporates.", ja: "でも+7精錬は33%。失敗したら剣が蒸発。"}
+    caption: {ko: "+7 제련 성공 33%\n실패하면 칼 증발", en: "+7 refine: 33%\nFail = sword GONE", ja: "+7精錬 成功33%\n失敗で剣が蒸発"}
+    highlight: ["33%", "증발", "GONE", "蒸発"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh, boom@1.3]
+
+  - dur: 2.2                       # 축복 제련석 단번에 +2
+    bg: {video: ../../../captures/mukgeom/04-enchant-bless-jump.mp4, start: 2.5, end: 4.7}
+    voice: {ko: "축복 제련석은 가끔 한 번에 플러스 이.", en: "Blessed stones sometimes jump two levels.", ja: "祝福の精錬石なら、たまに一気に+2。"}
+    caption: {ko: "축복 제련석이면\n가끔 단번에 +2", en: "Blessed stone:\nsometimes +2 at once", ja: "祝福の精錬石なら\nたまに一気に+2"}
+    highlight: ["+2"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding@0.5]
+
+  - dur: 3.4                       # 투표: 누른다 vs 참는다
+    bg: {video: ../../../captures/mukgeom/02-enchant-success.mp4, start: 0.2, end: 1.9}
+    voice: {ko: "플러스 육 검 하나 있으면, 너는 누른다? 참는다?", en: "You've got a +6 sword. Press it, or keep it?", ja: "+6の剣があったら、押す？我慢する？"}
+    caption: {ko: "+6 검 하나\n너라면?", en: "One +6 sword.\nYour move?", ja: "+6の剣ひとつ\nあなたなら？"}
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    choice: {options: [{ko: "누른다", en: "Refine", ja: "押す"}, {ko: "참는다", en: "Keep it", ja: "我慢"}], y: 1300, selected: 0, select_at: 2.4}
+    sfx: [pop, ding@2.4]
+
+  - dur: 3.4                       # 엔드카드: 실제 사연 장면(천마고탑) + 세 갈래
+    bg: {video: ../../../captures/mukgeom/10-saga-scenes.mp4, start: 2.7, end: 3.9}
+    pos_y: 1100
+    caption_style: {plate: true}
+    voice: {ko: "누름파? 참음파? 댓글로. 묵검, 천마의 길.", en: "Team Refine or Team Keep? Comment below. Mukgeom.", ja: "押す派？我慢派？コメントで。墨剣、天魔の道。"}
+    caption: {ko: "누름파? 참음파?\n댓글로 투표", en: "Team Refine\nor Team Keep?", ja: "押す派？我慢派？\nコメントで"}
+    sub: {ko: "천마검 · 혈마공 · 암영, 세 갈래 무협 RPG", en: "Wuxia RPG · 3 martial paths", ja: "天魔剣・血魔功・暗影 三つの道"}
+    cta: {ko: "Google Play  묵검: 천마의 길", en: "Google Play  Mukgeom", ja: "Google Play · 墨剣：天魔の道"}
+    hide_brand: true
+    sfx: [ding]
+
+upload:
+  youtube:
+    title: {ko: "손가락 한 번 그었더니 화면이 통째로 베임 #묵검", en: "One swipe cut the whole screen #Mukgeom", ja: "指一本で画面ごと斬った #墨剣"}
+    text: {ko: "+7 제련 33%… 누름파 vs 참음파, 댓글로 투표!\n세로형 무협 RPG '묵검: 천마의 길' (Android)\n{link}", en: "33% to hit +7… Team Refine or Team Keep? Vote below!\nVertical wuxia RPG for Android: Mukgeom\n{link}", ja: "+7精錬33%…押す派 vs 我慢派、コメントで投票！\n縦画面武侠RPG『墨剣：天魔の道』(Android)\n{link}"}
+    tags: {ko: "#묵검 #무협 #모바일RPG #안드로이드게임 #강화 #shorts", en: "#Mukgeom #wuxia #mobileRPG #androidgame #shorts", ja: "#墨剣 #武侠 #スマホRPG #androidゲーム #shorts"}
+  instagram:
+    text: {ko: "손가락 한 번에 화면이 통째로 베임\n+7 제련 33%, 너라면 누른다? 참는다?\n묵검: 천마의 길 (Android) · 프로필 링크", en: "One swipe, whole screen cut.\n33% to +7 — refine or keep?\nMukgeom (Android) · link in bio", ja: "指一本で画面ごと斬る\n+7精錬33%、押す？我慢？\n墨剣（Android）・プロフィールのリンクから"}
+    tags: {ko: "#묵검 #무협게임 #모바일게임 #안드로이드게임 #RPG", en: "#Mukgeom #wuxia #mobilegame #androidgame", ja: "#墨剣 #武侠 #スマホゲーム"}
+  tiktok:
+    text: {ko: "이거 배우려면 최종 보스 잡아야 됨 #묵검", en: "You need to beat the final boss to learn this #Mukgeom", ja: "これ覚えるにはラスボス撃破が必要 #墨剣"}
+    tags: {ko: "#무협 #모바일RPG #게임 #안드로이드게임", en: "#wuxia #mobileRPG #gaming", ja: "#武侠 #スマホRPG #ゲーム"}

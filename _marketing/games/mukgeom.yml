@@ -1,0 +1,81 @@
+# 묵검: 천마의 길 — 마케팅용 "확인된 사실" 카드
+# 쇼츠 시나리오(short.yml)의 claims 는 여기 facts 의 id 만 쓸 수 있다. 없는 기능은 홍보하지 않는다.
+# 근거 상세(파일:줄)는 captures/mukgeom/game-facts.md
+id: mukgeom
+name: {ko: "묵검: 천마의 길", en: "Mukgeom: Path of the Heavenly Demon", ja: "墨剣：天魔の道"}
+status: released            # Google Play 출시
+platform: android
+source_repo: muhyup         # 맥미니 /Volumes/ex512/github/muhyup (읽기 전용으로만 참고)
+engine: Godot 4.7 (세로 1080x1920, 창 432x768)
+version_checked: 0.4.4 (14), 2026-12-02
+links:
+  play: https://play.google.com/store/apps/details?id=com.indangsoft.chunma
+  intro: https://mike-kor.github.io/go/mukgeom/
+assets:
+  icon: assets/app-icons/mukgeom.png
+  banner: assets/promotions/mukgeom-kakao-banner-v1.png   # 홍보 일러스트(게임 화면 아님)
+  captures: _marketing/captures/mukgeom/
+  facts_detail: _marketing/captures/mukgeom/game-facts.md
+
+facts:
+  - id: three-paths
+    text: 무명으로 시작해 Lv12에 천마검·혈마공·암영 중 한 길을 고른다
+    source: game-facts.md 2절 (data/classes.json:6-19)
+  - id: vertical-wuxia
+    text: 수묵화 느낌의 세로 화면 무협 RPG, 안드로이드(Google Play) 출시
+    source: docs/ASO_CAMPAIGN_2026-11.md, go/mukgeom/index.html
+  - id: manual-or-auto
+    text: 직접 싸우거나 자동 사냥으로 수련한다 (자동은 Lv5부터, 첫 7일 무료 뒤 광고·이용권 필요)
+    source: game-facts.md 1절 (app.gd:39-44)
+  - id: simgeom
+    text: 공통 최종기 심검 — 화면을 그은 선에 걸린 적을 모두 900%로 벤다 (Lv55 + 천마 시련 돌파 + 최종 보스 처치 뒤 습득)
+    source: classes.json:671-689, 녹화 01 6.15초
+  - id: musang-streak
+    text: 연속 처치가 10 이상이면 "N 연속 — 무쌍!"이 뜬다
+    source: field_screen.gd:1235-1239, 녹화 01·09
+  - id: cheonma-trial
+    text: 천마 시련 · 만마 연전은 16진, 한 진에 적 6~10마리
+    source: data/trials.json, 녹화 01
+  - id: golden-yogoe
+    text: 조우의 4%로 황금 요괴가 나온다 (HP 220%, 은자 300%, 경험치 200%)
+    source: level_progression.json:242-245, 녹화 09 11.5초
+  - id: cheonma-descend
+    text: Lv52에 처음 닿으면 화면이 붉게 멈추며 "천마 강림"이 뜬다 (천마 경지)
+    source: field_screen.gd:1801-1820, 녹화 05 5.8초
+  - id: field-boss
+    text: 사냥터마다 실제 시간으로 리스폰하는 필드 보스가 있다
+    source: locations.json boss 블록, 녹화 06·07
+  - id: front-duel
+    text: 보스 강공격 때 "반대로 그어 막아라!" 정면 결투가 나오고, 막으면 기절 + 다음 2타 확정 치명
+    source: field_screen.gd:2607-2675, 녹화 07 18.0초
+  - id: refine-odds
+    text: 무기 제련은 +6까지 100%, +6→+7 성공 33.33% / 실패 시 증발 66.67%, +9→+10 성공 0.9%
+    source: data/enchant_rules.json:12-33
+  - id: refine-evaporate
+    text: 제련에 실패하면 칼이 부서지며 "제련 실패… 장비가 증발했다"가 뜬다 (장인의 복원부로 +0 복원 가능)
+    source: enchant_fx.gd:219, 녹화 03
+  - id: refine-bless
+    text: 천공(축복) 제련석은 성공 시 20% 확률로 단번에 +2, 10%로 +3 ("축복! 단번에 +2")
+    source: enchant_rules.json:83-87, 녹화 04
+  - id: regression
+    text: 최종 보스를 넘으면 회귀해 Lv1부터 다시 시작, 회귀할 때마다 HP·내공·공격 ×1.1 (장비·은자 유지)
+    source: level_progression.json:310-361, app.gd:2529
+
+# 홍보 금지 (실제와 다름 / 조건 필요)
+do_not_claim:
+  - PvP·멀티플레이·파티 (없음)
+  - "'오프라인', '무과금 보장', '무료 뽑기', 순위·수상"
+  - "'강화 대성공' (게임에 없는 문구. '축복! 단번에 +2'만 사용)"
+  - "'환생' (게임 안 용어는 '회귀')"
+  - 명가 역용 뽑기(유료 확률형)를 확률 표기 없이 강조
+  - "'들어가자마자 보스' (녹화는 보스 출현 시각을 당겨 촬영)"
+  - "'Lv54/55에 심검' 처럼 바로 쓰는 듯한 표현 (최종 보스 처치 뒤 습득)"
+  - "'정면 결투를 막는 장면' (녹화 없음, 07은 막지 못한 장면)"
+  - 녹화의 제련 결과를 실제 확률처럼 말하기 (확률은 enchant_rules.json 기준만)
+
+angles:
+  - {id: simgeom, need: 쾌감·로망, hook: "손가락 한 번 그었더니 화면이 통째로 베임"}
+  - {id: refine, need: 도박심리·성장, hook: "+7 제련 33%, 실패하면 칼 증발"}
+  - {id: musang, need: 쾌감·수집, hook: "46 연속 무쌍 중에 황금 요괴"}
+  - {id: path-pick, need: 정체성·경쟁심, hook: "천마검파 vs 혈마공파 vs 암영파"}
+  - {id: regression, need: 성장·호기심, hook: "최종 보스 잡으면 Lv1로… 근데 더 세짐"}
