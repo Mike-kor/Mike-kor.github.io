@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="112" y1="41" x2="1092" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121D19"/>
+      <stop offset=".55" stop-color="#1B3028"/>
+      <stop offset="1" stop-color="#070D0B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(550 290 -324 615 929 175)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A8C8A5" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#A8C8A5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="547" y1="84" x2="1110" y2="561" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D3EACD" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#90B99A" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="630" rx="28" fill="url(#glow)"/>
+  <circle cx="932" cy="308" r="235" stroke="url(#line)"/>
+  <circle cx="932" cy="308" r="178" stroke="url(#line)" stroke-opacity=".52"/>
+  <circle cx="932" cy="308" r="118" stroke="url(#line)" stroke-opacity=".42"/>
+  <path d="M704 308h456M932 79v458M770 146l324 324M1094 146 770 470" stroke="url(#line)" stroke-opacity=".32"/>
+  <circle cx="932" cy="308" r="13" fill="#D6F2C8"/>
+  <circle cx="932" cy="308" r="36" stroke="#D6F2C8" stroke-opacity=".38"/>
+  <path d="M829 430c30-47 71-71 123-71 43 0 79 17 108 51" stroke="#B7D7B4" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 10"/>
+  <path d="M846 179c26-24 56-38 92-44" stroke="#B7D7B4" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 10"/>
+  <rect x="75" y="66" width="196" height="34" rx="17" fill="#D6F2C8" fill-opacity=".1" stroke="#D6F2C8" stroke-opacity=".23"/>
+  <circle cx="96" cy="83" r="4" fill="#BDE8A9"/>
+  <text x="111" y="88" fill="#D6F2C8" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">INDANG SOFT  /  NEW GAME</text>
+  <text x="74" y="259" fill="#F2F3E9" font-family="Arial,'Noto Sans KR',sans-serif" font-size="83" font-weight="800" letter-spacing="-4">테크노킹</text>
+  <text x="78" y="322" fill="#B6C8B7" font-family="Arial,'Noto Sans KR',sans-serif" font-size="29" font-weight="500" letter-spacing="1">일론 머스크 키우기</text>
+  <path d="M78 370h70" stroke="#BDE8A9" stroke-width="3" stroke-linecap="round"/>
+  <text x="78" y="423" fill="#E3EAE0" font-family="Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="4">TECHNOKING</text>
+  <rect x="78" y="490" width="220" height="44" rx="22" fill="#D6F2C8"/>
+  <text x="102" y="518" fill="#17241C" font-family="Arial,'Noto Sans KR',sans-serif" font-size="15" font-weight="700" letter-spacing=".5">GOOGLE PLAY · 테스트</text>
+  <text x="1055" y="582" fill="#A5B7A7" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">GROW WITH CARE</text>
+</svg>
