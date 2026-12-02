@@ -1,0 +1,88 @@
+# 슈터서바이벌 — 마케팅용 "확인된 사실" 카드
+# 쇼츠 시나리오(short.yml)의 claims 는 여기 facts 의 id 만 쓸 수 있다. 없는 기능은 홍보하지 않는다.
+# 새 사실을 넣을 땐 source 에 근거(게임 소스 경로, 녹화 타임코드, 홈페이지 등)를 꼭 적는다.
+id: shooter-survival
+name: {ko: 슈터서바이벌, en: Shooter Survival, ja: シューターサバイバル}
+status: released            # Google Play 출시
+platform: android
+source_repo: shooter-survival   # 맥미니 /Volumes/ex512/github/shooter-survival (읽기 전용으로만 참고)
+engine: Godot 4.7 (세로 720x1280)
+version_checked: 3.8.7 (31), origin/main 6423ed5, 2026-12-02
+links:
+  play: https://play.google.com/store/apps/details?id=com.shootersurvival.app
+  brochure: https://mike-kor.github.io/fun/shooter-survival/
+  intro: https://mike-kor.github.io/go/shooter-survival/
+assets:
+  icon: assets/app-icons/shooter-survival.png
+  banner: assets/promotions/shooter-survival-kakao-banner-v1.png
+  comic: fun/shooter-survival/shooter-survival-comic.webp     # 홍보 만화(게임 화면 아님)
+  captures: _marketing/captures/shooter-survival/  # 실제 플레이 녹화 (임시 복사본 + 촬영 스크립트, 게임 코드 수정 없음)
+  facts_detail: _marketing/captures/shooter-survival/game-facts.md  # 항목별 근거 파일 경로
+
+facts:
+  - id: auto-aim
+    text: 자동 조준·자동 사격, 플레이어는 기체를 움직여 피하기만 한다
+    source: game-facts.md (scenes/player/player.gd:428-438, project.godot 설명), go/shooter-survival/index.html
+  - id: levelup-pick-3
+    text: 레벨업할 때마다 카드 3장 중 1장을 고른다 (다시 뽑기 있음)
+    source: game-facts.md (player.gd:1273, 1169), 녹화 02-levelup-rush, shots/02-levelup-cards.jpg
+  - id: weapon-evolution
+    text: 무기를 5레벨로 키우고 짝 패시브를 얻으면 진화한다 (예 미사일 레인 · 미사일 발사 수 2배)
+    source: game-facts.md (upgrades_data.gd:347-353), 녹화 08-evolution 1.2–2.9초, shots/08-evolution-card.jpg
+  - id: weapons-12-fusions-9
+    text: 무기 12종, 초월 융합 9종
+    source: game-facts.md (upgrades_data.gd:253-326, 346)
+  - id: overload-combo
+    text: 파워 코어 콤보 '오버로드' — 10초간 연사 2배 · 무한 관통
+    source: game-facts.md (upgrades_data.gd:414, locale_manager.gd:106), 녹화 05-overload-endless-over 4.0–5.8초, shots/06-overload.jpg
+  - id: enemy-cap-320
+    text: 화면 위 적은 최대 320마리까지 나온다 (게임 상한값)
+    source: game-facts.md (spawn_director.gd:15 TOTAL_ENEMY_CAP := 320). 녹화에서 실제로 센 최대는 82마리 → 화면에 "320마리가 보인다"고 하지 않는다
+  - id: horde-siege
+    text: 사방에서 적이 포위해 오는 습격 웨이브가 있다 ("사방에서 몰려와요! 포위망을 뚫어요!")
+    source: game-facts.md (spawn_director.gd:199-216), 녹화 02-levelup-rush 0.0초, 07-streak-swarm 22초
+  - id: final-boss-timer
+    text: 타이머가 0이 되면 경고와 함께 최종 보스(게이트 문지기)가 나오고, 잡아야 클리어
+    source: game-facts.md (hud.gd:279-285, spawn_director.gd:227-232), 녹화 03-boss-warning 3.0–4.6초
+  - id: mid-boss
+    text: 판 중간에 보스 '헥스 지휘기'가 나온다
+    source: game-facts.md (spawn_director.gd:76-80, locale_manager.gd:100), 녹화 04·08
+  - id: campaign-100
+    text: 캠페인 100스테이지(10섹터), 스테이지마다 실제 가까운 별 이름
+    source: game-facts.md (stages_data.gd:6-7, data/nearby_stars_100.json)
+  - id: endless-mode
+    text: 무한 생존 모드 — 시간이 갈수록 저절로 빨라진다
+    source: game-facts.md (stages_data.gd:52-58, 95-99), 녹화 01·05
+  - id: ships-171
+    text: 기체 171종 (★3·★4·★5)
+    source: game-facts.md (data/ships.json, ships_data.gd:4)
+  - id: run-bl-ceti-0m48
+    text: "이번 녹화 한 판(1-10 BL Ceti): 3:11 버티고 처치 2,400, 보스까지 0:48 남기고 임무 실패"
+    source: 녹화 04-near-death-gameover 15.0–18.2초, shots/05-gameover-boss-0m48.jpg (결과 화면 그대로)
+  - id: run-endless-2m30
+    text: "이번 녹화 한 판(무한 생존): 2:30, 처치 1,483"
+    source: 녹화 05-overload-endless-over 6.3–9.7초, shots/07-endless-gameover.jpg
+  - id: android-play
+    text: 안드로이드(Google Play) 게임
+    source: install/shooter-survival/index.html (com.shootersurvival.app)
+
+# 홍보 금지 (실제와 다름)
+do_not_claim:
+  - 멀티플레이·협동·PvP (없음, 랭킹만 있음)
+  - "\"전투기 8종\" (옛 스토어 문구, 실제 171종)"
+  - 광고 없음 / 완전 오프라인
+  - 무료 무제한 배속 (부스터는 크리스탈 소모), 무제한 부활 (한 판 1회)
+  - 보스 체력 수치 (내 DPS 에 맞춰 바뀜)
+  - "\"99%가 여기서 죽는다\" 같은 통계·비율 (근거 데이터 없음)"
+  - "녹화 한 판의 처치 수·시간을 일반화 (누구나 2400마리)"
+  - 보스 처치·승리 화면 (녹화 없음)
+  - "무한 결과 화면의 최고 기록 경신! 문구 (개발용 세이브 기준)"
+  - "\"1인 개발\" 표현"
+
+# 쇼츠 각도(욕구 축) — 새 쇼츠를 만들 때 하나 골라 쓴다
+angles:
+  - {id: how-long, need: 도전·경쟁심, hook: "이거 몇 분 버틸 수 있음?"}
+  - {id: so-close, need: 아쉬움·재도전, hook: "보스까지 0:48 남기고 터짐"}
+  - {id: build-pick, need: 성장·선택, hook: "레벨업 카드 3장, 너라면 뭐 고름?"}
+  - {id: overload, need: 쾌감, hook: "오버로드 터지면 연사 2배"}
+  - {id: boss-warning, need: 긴장, hook: "타이머 0 되는 순간 WARNING"}
