@@ -13,7 +13,7 @@ voice_style:
 
 scenes:
   - dur: 2.3                       # 0~2초 훅: 강타 1680 → 주문서 읽는 마법진
-    bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 13.4}
+    bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 13.4, end: 15.9}
     voice: {ko: "플러스 칠 강화, 성공 확률 삼십삼 퍼센트.", en: "Plus seven upgrade. Thirty-three percent chance.", ja: "プラス7強化、成功率33パーセント。"}
     caption: {ko: "+6에서 +7 강화\n성공 확률 33%", en: "+6 to +7 upgrade\n33% success", ja: "+6 → +7 強化\n成功率33%"}
     highlight: ["33%"]
@@ -32,14 +32,14 @@ scenes:
     sfx: [alarm]
 
   - dur: 3.4                       # 방금 주운 +6 검 + 투표
-    bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 7.4}
+    bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 7.4, end: 9.3}
     voice: {ko: "방금 주운 플러스 육 검. 너라면, 누른다? 참는다?", en: "A fresh plus six sword. Do you press it, or keep it?", ja: "拾ったばかりの+6の剣。押す？我慢する？"}
     caption: {ko: "방금 주운 +6 검\n너라면?", en: "Fresh +6 sword.\nWhat do you do?", ja: "拾ったばかりの+6剣\nあなたなら？"}
     choice: {options: [{ko: "누른다", en: "Upgrade", ja: "押す"}, {ko: "참는다", en: "Keep it", ja: "我慢"}], y: 1250, selected: 0, select_at: 2.4}
     sfx: [pop, ding@2.4]
 
   - dur: 2.6                       # 실제 강화 실패 연출 (튜토리얼에서 보여 주는 장면)
-    bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 14.5}
+    bg: {video: ../../../captures/tome-of-return/02-tutorial.mp4, start: 14.5, end: 16.9}
     voice: {ko: "실패하면, 진짜 이렇게 됩니다.", en: "This is what failure looks like.", ja: "失敗すると、本当にこうなります。"}
     caption: {ko: "실패하면 진짜 이렇게 됨", en: "This is what failure looks like", ja: "失敗するとこうなる"}
     pos: top

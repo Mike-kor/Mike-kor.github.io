@@ -55,7 +55,7 @@ _marketing/
 
 ## 시나리오에 쓰는 연출 키
 
-`bg.video`(+`start`) / `bg.image`(+`move` zoom_in·zoom_out·pan_left·pan_right, `focus`, `zoom`) / `caption`·`sub`·`big`(+`big_at`) / `highlight` / `pos`·`pos_y` / `caption_style.plate` / `choice`(투표 버튼) / `meter`(게이지) / `cta` / `note` / `sfx`(whoosh·ding·boom·alarm·pop, `boom@1.5` 처럼 시점 지정) / `hide_brand` / `thumbnail`.
+`bg.video`(+`start`, `end`: 그 시점 이후는 정지 화면) / `bg.image`(+`move` zoom_in·zoom_out·pan_left·pan_right, `focus`, `zoom`) / `caption`·`sub`·`big`(+`big_at`) / `highlight` / `pos`·`pos_y` / `caption_style.plate` / `choice`(투표 버튼) / `meter`(게이지) / `cta` / `note` / `sfx`(whoosh·ding·boom·alarm·pop, `boom@1.5` 처럼 시점 지정) / `hide_brand` / `thumbnail`.
 모든 문구는 `{ko, en, ja}` 로 쓰면 언어별로 렌더됩니다.
 
 ## 음성

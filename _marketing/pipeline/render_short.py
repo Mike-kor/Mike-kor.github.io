@@ -156,8 +156,12 @@ class ImageBG:
 class VideoBG:
     """실제 플레이 녹화 클립. 세로로 꽉 채우거나(cover) 흐린 배경 위에 얹는다(fit)."""
 
-    def __init__(self, path, dur, start=0.0, fit="cover", speed=1.0):
+    def __init__(self, path, dur, start=0.0, fit="cover", speed=1.0, end=None):
+        """end: 원본 클립에서 여기까지만 쓰고, 장면이 더 길면 마지막 프레임에서 멈춘다(다음 장면 내용이 새어 나오지 않게)."""
         self.dur = dur
+        length = dur * speed + 0.5
+        if end is not None:
+            length = min(length, max(0.1, end - start))
         vf = {
             "cover": f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
             "fit": (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,"
@@ -166,7 +170,7 @@ class VideoBG:
         }[fit]
         if speed != 1.0:
             vf = f"setpts=PTS/{speed}," + vf
-        cmd = ["ffmpeg", "-v", "error", "-ss", str(start), "-i", str(path), "-t", str(dur * speed + 0.5),
+        cmd = ["ffmpeg", "-v", "error", "-ss", str(start), "-i", str(path), "-t", str(length),
                "-filter_complex" if fit == "fit" else "-vf", vf + f",fps={FPS}" if fit != "fit" else vf + f",fps={FPS}",
                "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
         self.p = subprocess.Popen(cmd, stdout=subprocess.PIPE)
@@ -399,7 +403,7 @@ def render(short_path, out_root, lang, preview=False, use_voice=True):
         bgspec = sc.get("bg", {})
         if "video" in bgspec and resolve(bgspec["video"], base):
             bg = VideoBG(resolve(bgspec["video"], base), d, bgspec.get("start", 0), bgspec.get("fit", "cover"),
-                         bgspec.get("speed", 1.0))
+                         bgspec.get("speed", 1.0), bgspec.get("end"))
         elif "image" in bgspec or "fallback_image" in bgspec:
             img = resolve(bgspec.get("image") or bgspec.get("fallback_image"), base) or resolve(bgspec.get("fallback_image", ""), base)
             if "video" in bgspec:  # 실제 플레이 녹화가 아직 없으면 일러스트로 대체하고 화면에 표시
