@@ -13,6 +13,8 @@
     security add-generic-password -U -s indang-publish -a ig_token -w
 - 영상은 공개 주소(video_url)로 넘긴다: _marketing/publish/<id>.<lang>.mp4 를 레포에 올려 두면
   raw.githubusercontent.com 주소가 생긴다. X 는 그 파일을 받아서 직접 업로드한다.
+- 언어마다 따로 게시한다: --lang ko/en/ja 를 각각 돌리면 upload.<lang>.md 문구와 <id>.<lang>.mp4 로 올라가고,
+  대장 칸에는 'ko:URL en:URL ja:URL' 처럼 언어별로 쌓인다.
 - YouTube·TikTok 은 API 가 심사 전엔 비공개로만 올라가서 크롬 브라우저로 올린다(여기서 안 함).
 """
 import argparse, base64, csv, hashlib, hmac, json, os, subprocess, sys, time, urllib.parse, urllib.request, uuid
@@ -201,6 +203,20 @@ def refresh():
             print(f"  ✗ {name}: {str(e)[:120]}")
 
 
+def lang_url(cell, lang):
+    """대장 칸은 언어별 주소를 'ko:URL en:URL' 로 담는다. 접두어 없는 옛 주소는 ko 로 본다."""
+    for part in (cell or "").split():
+        k, _, v = part.partition(":") if part[:3] in ("ko:", "en:", "ja:") else ("ko", "", part)
+        if k == lang:
+            return v
+    return ""
+
+
+def set_lang_url(cell, lang, url):
+    parts = [p for p in (cell or "").split() if (p[:3] if p[:3] in ("ko:", "en:", "ja:") else "ko:") != f"{lang}:"]
+    return " ".join(parts + [f"{lang}:{url}"])
+
+
 def publish(short_id, lang, go, only):
     rows = list(csv.DictReader(LEDGER.open()))
     row = next((r for r in rows if r["id"] == short_id), None)
@@ -212,8 +228,8 @@ def publish(short_id, lang, go, only):
     for col, (fn, block, src) in CHANNELS.items():
         if only and src not in only:
             continue
-        if row.get(col):
-            print(f"  = {src}: 이미 게시됨 {row[col]}")
+        if lang_url(row.get(col), lang):
+            print(f"  = {src}({lang}): 이미 게시됨 {lang_url(row[col], lang)}")
             continue
         text = utm(load_upload_text(short_id, lang, block), src)
         if src == "x":  # 짧은 문구 + 플레이 링크
@@ -224,8 +240,9 @@ def publish(short_id, lang, go, only):
             print(f"  [미리보기] {src} ← {video_url}\n    {text[:90]!r}…")
             continue
         try:
-            row[col] = fn(video_url, text)
-            print(f"  ✓ {src}: {row[col]}")
+            url = fn(video_url, text)
+            row[col] = set_lang_url(row.get(col), lang, url)
+            print(f"  ✓ {src}({lang}): {url}")
         except KeyError as e:
             print(f"  · {src}: 건너뜀 ({e})")
         except Exception as e:
