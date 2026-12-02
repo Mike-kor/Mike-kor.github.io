@@ -1,10 +1,14 @@
 # 슈터서바이벌 쇼츠 #1 — "이거 몇 분 버틸 수 있음?" (욕구 축: 도전·경쟁심 / 각도 how-long + so-close)
 # 화면은 전부 실제 게임 녹화·스크린샷 (_marketing/captures/shooter-survival, 소리 없음)
-# 숫자 2,400 / 0:48 / 3:11 은 이 녹화 한 판의 결과 화면 그대로 (run-bl-ceti-0m48). 일반화하지 않는다.
+# 언어별 게임 화면: ko 는 한국어 녹화, en/ja 는 게임 언어를 영어·일본어로 바꿔 따로 녹화한 판(captures/.../en, ja).
+# 결과 수치는 언어마다 그 녹화 한 판의 결과 화면 그대로. 일반화하지 않는다.
+#   ko: 1-10 BL Ceti 실패, 보스까지 0:48 (run-bl-ceti-0m48)
+#   en: 1-1 Sol 실드 5 남기고 클리어 (run-en-sol-clear)
+#   ja: 1-10 BL Ceti 실패, 보스까지 2:23 (run-ja-bl-ceti-2m23)
 id: ss-s001-how-long
 game: shooter-survival
 angle: how-long
-claims: [auto-aim, levelup-pick-3, weapon-evolution, overload-combo, final-boss-timer, mid-boss, run-bl-ceti-0m48, endless-mode, android-play]
+claims: [auto-aim, levelup-pick-3, weapon-evolution, overload-combo, final-boss-timer, mid-boss, run-bl-ceti-0m48, run-en-sol-clear, run-ja-bl-ceti-2m23, endless-mode, android-play]
 bgm: {synth: arcade, bpm: 132, volume: 0.8}
 voice_dir: voice                 # 맥미니 Qwen3-TTS 로 만든 wav (voice/<lang>/<장면번호>.wav)
 voice_style:
@@ -14,7 +18,10 @@ voice_style:
 
 scenes:
   - dur: 2.2                       # 0~2초 훅: 무한 모드 화면 가득 적 (가장 정신없는 실제 화면)
-    bg: {video: ../../../captures/shooter-survival/01-swarm-endless.mp4, start: 0.2}
+    bg:
+      ko: {video: ../../../captures/shooter-survival/01-swarm-endless.mp4, start: 0.2}
+      en: {video: ../../../captures/shooter-survival/en/01-swarm-endless.mp4, start: 0.0}
+      ja: {video: ../../../captures/shooter-survival/ja/01-swarm-endless.mp4, start: 0.3}
     voice: {ko: "이거 몇 분 버틸 수 있음?", en: "How long could you survive this?", ja: "これ、何分耐えられる？"}
     caption: {ko: "이거 몇 분\n버틸 수 있음?", en: "How long could\nyou survive this?", ja: "これ何分\n耐えられる？"}
     highlight: ["몇 분", "How long", "何分"]
@@ -24,7 +31,10 @@ scenes:
     thumb_at: 1.0
 
   - dur: 2.4                       # 자동 조준: 움직이기만
-    bg: {video: ../../../captures/shooter-survival/07-streak-swarm.mp4, start: 2.0}
+    bg:
+      ko: {video: ../../../captures/shooter-survival/07-streak-swarm.mp4, start: 2.0}
+      en: {video: ../../../captures/shooter-survival/en/02-auto-aim.mp4, start: 1.0, end: 4.5}
+      ja: {video: ../../../captures/shooter-survival/ja/02-auto-aim.mp4, start: 2.6}
     voice: {ko: "조준은 자동. 너는 피하기만 하면 돼.", en: "Aim is automatic. You just dodge.", ja: "照準はオート。避けるだけ。"}
     caption: {ko: "조준은 자동\n너는 피하기만", en: "Auto-aim.\nYou just dodge.", ja: "照準はオート\n避けるだけ"}
     caption_style: {plate: true}
@@ -32,35 +42,47 @@ scenes:
     pos: top
     sfx: [pop]
 
-  - dur: 2.4                       # 레벨업 카드 3장 → 금색 진화 카드 (미사일 레인)
-    bg: {video: ../../../captures/shooter-survival/08-evolution.mp4, start: 1.3, end: 2.9}
-    voice: {ko: "레벨업하면 세 장 중 하나. 진화 뜨면 미사일 두 배.", en: "Level up, pick one of three. Evolve, double the missiles.", ja: "レベルアップで3枚から1枚。進化でミサイル2倍。"}
-    caption: {ko: "3장 중 1장\n진화 = 미사일 2배", en: "Pick 1 of 3\nEvolve = 2x missiles", ja: "3枚から1枚\n進化でミサイル2倍"}
-    highlight: ["2배", "2x", "2倍"]
+  - dur: 2.4                       # 레벨업 카드 3장 → 금색 진화 카드
+    bg:
+      ko: {video: ../../../captures/shooter-survival/08-evolution.mp4, start: 1.3, end: 2.9}
+      en: {video: ../../../captures/shooter-survival/en/03-evolution.mp4, start: 1.1, end: 2.6}
+      ja: {video: ../../../captures/shooter-survival/ja/03-evolution-crossfire.mp4, start: 1.1, end: 2.5}
+    voice: {ko: "레벨업하면 세 장 중 하나. 진화 뜨면 미사일 두 배.", en: "Level up, pick one of three. Then it evolves!", ja: "レベルアップで3枚から1枚。そして進化！"}
+    caption: {ko: "3장 중 1장\n진화 = 미사일 2배", en: "Pick 1 of 3\nThen it EVOLVES", ja: "3枚から1枚\nそして進化"}
+    highlight: ["2배", "EVOLVES", "進化"]
     pos: bottom
     caption_style: {plate: true}
     hide_brand: true
     sfx: [ding@0.6]
 
-  - dur: 2.2                       # 오버로드 콤보
-    bg: {video: ../../../captures/shooter-survival/05-overload-endless-over.mp4, start: 3.9, end: 5.8}
-    voice: {ko: "오버로드 터지면 연사 두 배!", en: "Overload: double fire rate!", ja: "オーバーロードで連射2倍！"}
-    caption: {ko: "콤보 터지면\n연사 2배", en: "Combo hits:\n2x fire rate", ja: "コンボ発動で\n連射2倍"}
-    highlight: ["2배", "2x", "2倍"]
+  - dur: 2.2                       # 쾌감: ko 오버로드 콤보 / en 미사일 레인 / ja 전방위 포화(진화)
+    bg:
+      ko: {video: ../../../captures/shooter-survival/05-overload-endless-over.mp4, start: 3.9, end: 5.8}
+      en: {video: ../../../captures/shooter-survival/en/03-evolution.mp4, start: 2.7, end: 5.0}
+      ja: {video: ../../../captures/shooter-survival/ja/03-evolution-crossfire.mp4, start: 2.5, end: 5.0}
+    voice: {ko: "오버로드 터지면 연사 두 배!", en: "Missile Rain! Double the missiles!", ja: "全方位砲火で一掃！"}
+    caption: {ko: "콤보 터지면\n연사 2배", en: "MISSILE RAIN\n2x missiles", ja: "全方位砲火\n後ろにも撃つ"}
+    highlight: ["2배", "2x", "全方位砲火"]
     pos: bottom
     hide_brand: true
     sfx: [boom@0.2]
 
   - dur: 2.4                       # 타이머 0 → WARNING 게이트 문지기
-    bg: {video: ../../../captures/shooter-survival/03-boss-warning.mp4, start: 2.6, end: 4.6}
+    bg:
+      ko: {video: ../../../captures/shooter-survival/03-boss-warning.mp4, start: 2.6, end: 4.6}
+      en: {video: ../../../captures/shooter-survival/en/05-boss-warning.mp4, start: 2.2, end: 4.6}
+      ja: {video: ../../../captures/shooter-survival/ja/05-boss-warning.mp4, start: 2.6, end: 4.6}
     voice: {ko: "근데 타이머가 영 되는 순간,", en: "But the moment the timer hits zero,", ja: "でもタイマーがゼロになった瞬間、"}
     caption: {ko: "타이머 0 되는 순간", en: "Timer hits zero", ja: "タイマーがゼロになると"}
     pos: bottom
     hide_brand: true
     sfx: [alarm@0.4]
 
-  - dur: 3.0                       # 위기: 헥스 지휘기 레이저, 실드 위험 → 폭발
-    bg: {video: ../../../captures/shooter-survival/04-near-death-gameover.mp4, start: 11.2, end: 14.2}
+  - dur: 3.0                       # 위기: 실드 위험
+    bg:
+      ko: {video: ../../../captures/shooter-survival/04-near-death-gameover.mp4, start: 11.2, end: 14.2}
+      en: {video: ../../../captures/shooter-survival/en/06-clutch-clear.mp4, start: 3.2, end: 7.4}
+      ja: {video: ../../../captures/shooter-survival/ja/06-near-death-gameover.mp4, start: 5.0, end: 8.0}
     voice: {ko: "실드 위험! 버텨!", en: "Shield critical! Hold on!", ja: "シールド危険！耐えろ！"}
     caption: {ko: "실드 위험!\n버텨!!", en: "Shield critical!\nHOLD ON", ja: "シールド危険！\n耐えろ！"}
     pos: top
@@ -68,36 +90,42 @@ scenes:
     hide_brand: true
     sfx: [alarm, boom@2.8]
 
-  - dur: 3.2                       # 실제 결과 화면: 보스까지 0:48
-    bg: {video: ../../../captures/shooter-survival/04-near-death-gameover.mp4, start: 15.0, end: 17.2}
-    voice: {ko: "보스까지 영 분 사십팔 초 남기고 터짐. 이천사백 마리 잡았는데.", en: "Blew up with 48 seconds to the boss. After 2,400 kills.", ja: "ボスまで残り48秒で撃沈。2400体倒したのに。"}
-    caption: {ko: "보스까지 0:48 남기고\n터짐", en: "48 seconds\nfrom the boss", ja: "ボスまで\nあと0:48で撃沈"}
-    highlight: ["0:48", "48"]
-    sub: {ko: "처치 2,400 · 생존 3:11 (이 판 기록)", en: "2,400 kills · survived 3:11 (this run)", ja: "撃破2,400・生存3:11（このプレイ）"}
+  - dur: 3.2                       # 실제 결과 화면 (언어별로 그 판의 기록)
+    bg:
+      ko: {video: ../../../captures/shooter-survival/04-near-death-gameover.mp4, start: 15.0, end: 17.2}
+      en: {video: ../../../captures/shooter-survival/en/06-clutch-clear.mp4, start: 8.4, end: 11.5}
+      ja: {video: ../../../captures/shooter-survival/ja/06-near-death-gameover.mp4, start: 9.0, end: 12.0}
+    voice: {ko: "보스까지 영 분 사십팔 초 남기고 터짐. 이천사백 마리 잡았는데.", en: "Cleared it with just five shield left!", ja: "ボスまであと2分23秒で撃沈。495体倒したのに。"}
+    caption: {ko: "보스까지 0:48 남기고\n터짐", en: "Cleared with\n5 shield left", ja: "ボスまで\nあと2:23で撃沈"}
+    highlight: ["0:48", "5 shield", "2:23"]
+    sub: {ko: "처치 2,400 · 생존 3:11 (이 판 기록)", en: "1-1 Sol · 327 kills · 1:38 (this run)", ja: "撃破495・生存1:36（このプレイ）"}
     pos: bottom
     caption_style: {plate: true}
     hide_brand: true
     sfx: [whoosh]
 
-  - dur: 3.6                       # CTA: 메뉴 화면 + 댓글 도전
-    bg: {image: ../../../captures/shooter-survival/shots/09-menu-hangar.jpg, move: zoom_out, focus: [0.5, 0.25]}
-    pos_y: 1120
+  - dur: 3.4                       # 엔드카드: Google Play 다운로드 유도
+    bg:
+      ko: {image: ../../../captures/shooter-survival/shots/09-menu-hangar.jpg, move: zoom_out, focus: [0.5, 0.25]}
+      en: {image: ../../../captures/shooter-survival/en/shots/09-menu-hangar.jpg, move: zoom_out, focus: [0.5, 0.25]}
+      ja: {image: ../../../captures/shooter-survival/ja/shots/09-menu-hangar.jpg, move: zoom_out, focus: [0.5, 0.25]}
+    pos_y: 1080
     caption_style: {plate: true}
-    voice: {ko: "너는 몇 분 버팀? 댓글로 기록 남겨. 슈터서바이벌.", en: "How long can you last? Drop your time below. Shooter Survival.", ja: "君は何分耐えた？コメントで記録を。シューターサバイバル。"}
-    caption: {ko: "너는 몇 분\n버팀?", en: "How long\ncan YOU last?", ja: "君は何分\n耐えられる？"}
-    sub: {ko: "댓글로 기록 남기기", en: "Drop your time in the comments", ja: "コメントで記録を教えて"}
+    voice: {ko: "슈터서바이벌. 지금 구글 플레이에서 받아보세요!", en: "Shooter Survival. Get it on Google Play now!", ja: "シューターサバイバル。今すぐGoogle Playで！"}
+    caption: {ko: "슈터서바이벌\n구글 플레이에서 받기", en: "Shooter Survival\nGet it on Google Play", ja: "シューターサバイバル\nGoogle Playで今すぐ"}
+    sub: {ko: "자동 조준 네온 서바이벌 슈팅 · Android", en: "Auto-aim neon survival shooter · Android", ja: "オート照準ネオンサバイバルシューティング・Android"}
     cta: {ko: "Google Play  슈터서바이벌", en: "Google Play  Shooter Survival", ja: "Google Play · シューターサバイバル"}
     hide_brand: true
     sfx: [ding]
 
 upload:
   youtube:
-    title: {ko: "이거 몇 분 버틸 수 있음? 보스 0:48 앞에서 터짐 #슈터서바이벌", en: "How long could you survive this? #ShooterSurvival", ja: "これ何分耐えられる？ボスまであと48秒… #シューターサバイバル"}
-    text: {ko: "자동 조준이라 피하기만 하면 되는데… 너는 몇 분 버팀? 댓글로 기록 남겨줘!\n안드로이드 네온 서바이벌 슈팅 '슈터서바이벌'\n{link}", en: "Auto-aim, you just dodge… how long can you last? Drop your time below!\nAndroid neon survival shooter: Shooter Survival\n{link}", ja: "照準はオート、避けるだけ…君は何分耐えられる？コメントで記録を！\nAndroidのネオンサバイバルシューティング『シューターサバイバル』\n{link}"}
+    title: {ko: "이거 몇 분 버틸 수 있음? 보스 0:48 앞에서 터짐 #슈터서바이벌", en: "How long could you survive this? #ShooterSurvival", ja: "これ何分耐えられる？ボスまであと2分23秒… #シューターサバイバル"}
+    text: {ko: "자동 조준이라 피하기만 하면 되는데… 너는 몇 분 버틸까?\n안드로이드 네온 서바이벌 슈팅 '슈터서바이벌'\nGoogle Play에서 받기 👉 {link}", en: "Auto-aim, you just dodge… how long would you last?\nAndroid neon survival shooter: Shooter Survival\nGet it on Google Play 👉 {link}", ja: "照準はオート、避けるだけ…君は何分耐えられる？\nAndroidのネオンサバイバルシューティング『シューターサバイバル』\nGoogle Playで 👉 {link}"}
     tags: {ko: "#슈터서바이벌 #모바일게임 #안드로이드게임 #서바이벌 #슈팅게임 #shorts", en: "#ShooterSurvival #mobilegame #androidgame #survivor #shmup #shorts", ja: "#シューターサバイバル #スマホゲーム #androidゲーム #シューティング #shorts"}
   instagram:
-    text: {ko: "이거 몇 분 버틸 수 있음? 보스까지 0:48 남기고 터짐…\n슈터서바이벌 (Android) · 프로필 링크", en: "How long could you survive this? 48s from the boss…\nShooter Survival (Android) · link in bio", ja: "これ何分耐えられる？ボスまであと48秒…\nシューターサバイバル（Android）・プロフィールのリンクから"}
+    text: {ko: "이거 몇 분 버틸 수 있음? 보스까지 0:48 남기고 터짐…\n슈터서바이벌 (Android) · 프로필 링크에서 받기", en: "How long could you survive this? Cleared with 5 shield left.\nShooter Survival (Android) · link in bio", ja: "これ何分耐えられる？ボスまであと2分23秒…\nシューターサバイバル（Android）・プロフィールのリンクから"}
     tags: {ko: "#슈터서바이벌 #모바일게임 #안드로이드게임 #슈팅게임", en: "#ShooterSurvival #mobilegame #androidgame #shmup", ja: "#シューターサバイバル #スマホゲーム #シューティング"}
   tiktok:
-    text: {ko: "보스 48초 남기고 터지는 거 실화냐 #슈터서바이벌", en: "48 seconds from the boss. Pain. #ShooterSurvival", ja: "ボスまで48秒で撃沈… #シューターサバイバル"}
+    text: {ko: "보스 48초 남기고 터지는 거 실화냐 #슈터서바이벌", en: "Cleared with 5 shield left. Clutch. #ShooterSurvival", ja: "ボスまであと2分23秒で撃沈… #シューターサバイバル"}
     tags: {ko: "#모바일게임 #게임 #안드로이드게임 #서바이벌", en: "#mobilegame #gaming #androidgame", ja: "#スマホゲーム #ゲーム"}

@@ -401,6 +401,8 @@ def render(short_path, out_root, lang, preview=False, use_voice=True):
     thumb_done = False
     for (st, d, sc) in scenes:
         bgspec = sc.get("bg", {})
+        if any(k in bgspec for k in ("ko", "en", "ja")):  # 언어별 배경: bg: {ko: {...}, en: {...}, ja: {...}}
+            bgspec = bgspec.get(lang) or bgspec.get("ko") or {}
         if "video" in bgspec and resolve(bgspec["video"], base):
             bg = VideoBG(resolve(bgspec["video"], base), d, bgspec.get("start", 0), bgspec.get("fit", "cover"),
                          bgspec.get("speed", 1.0), bgspec.get("end"))

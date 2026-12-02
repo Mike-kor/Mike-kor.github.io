@@ -97,3 +97,29 @@
 - 초월 융합 발동, 섹터 게이트 보스(1-10 최종 보스) 화면
 - 별의 호출(뽑기)·기체 강화 화면, 무한 모드 5분 이후 고속 구간
 - 게임 소리
+
+## 5. 영어·일본어 게임 화면 녹화 (`en/`, `ja/`, 2026-12-03)
+
+- 같은 방법으로 게임 언어만 바꿔 녹화(`--lang=en|ja`). **주의:** 게임은 시작할 때 `user://settings.cfg` 의 언어를 다시 읽으므로, 여러 판을 동시에 돌리면 언어가 섞인다(첫 시도에서 en/ja 가 뒤바뀐 판이 나왔다). 언어별로 `settings.cfg` 를 맞춰 두고, 창이 겹치지 않게(`--position`) 돌릴 것. 가려진 창은 화면 갱신이 멈춰 녹화가 정지 화면이 된다.
+- 일본어판에서도 일부 스킬·기믹 이름은 영어로 나온다(예: TIME WARP, Meteor strike, SUPERNOVA FALL). 게임 원래 번역 상태 그대로.
+- 원본: 맥미니 `/Volumes/ex512/indang-capture-work/shooter-survival/{EN,JA}-*` (프레임 JPG + timeline.jsonl).
+
+### en/ (게임 언어 English)
+| 파일 | 길이 | 원본 판 (프레임) | 내용 · 시각 |
+|---|---|---|---|
+| 01-swarm-endless.mp4 | 10.0초 | EN-endless (8100–8400), 판 시간 3:55–4:06 | 무한 모드 대량 적. 0–4 ★바쁨, 4–5.5 레벨업 카드, 5.5–10 바쁨 |
+| 02-auto-aim.mp4 | 10.0초 | EN-st10 (3780–4080) | 0–1 카드, ★1.0–4.5 밀집 전투, 5.5–7 카드, 7–10 포위 전투 ("They're coming in from every side!") |
+| 03-evolution.mp4 | 7.3초 | EN-st1 (2000–2220) | 0–1 WARNING GATEKEEPER, ★1.0–2.6 레벨업 카드 금색 EVOLVE "MISSILE RAIN · Missile count ×2", ★2.7–4.5 "MISSILE RAIN" 발사 |
+| 05-boss-warning.mp4 | 5.0초 | EN-st1 (1890–2040) | 타이머 00:03→00:00, ★2.5–4.5 "⚠ WARNING ⚠ GATEKEEPER" |
+| 06-clutch-clear.mp4 | 11.6초 | EN-st1 (3100–3447) | 0–1.5 "Shield critical", 1.5–3 카드, ★3–7.4 보스전 실드 19→5/177 "Shield critical", ★**7.5– "MISSION COMPLETE · 1-1 Sol cleared"**, 8.5초쯤 최종: 점수 5,500 · 생존 01:38 · 처치 327 · 코인 245 · "NEW BEST!" |
+| shots/09-menu-hangar.jpg | | EN-st10 60 | 영어 메인 메뉴 |
+
+### ja/ (게임 언어 日本語)
+| 파일 | 길이 | 원본 판 (프레임) | 내용 · 시각 |
+|---|---|---|---|
+| 01-swarm-endless.mp4 | 9.3초 | JA-endless (8780–9060), 4:27–4:37 | ★0–8.5 무한 모드 대량 적("無限サバイバル"), 8.5– 카드(SUPERNOVA FALL 진화) |
+| 02-auto-aim.mp4 | 10.0초 | JA-st10 (2950–3250) | 0–1 전투, 1–2.5 카드, ★2.6–10 HEX司令機 보스·구역 포격 |
+| 03-evolution-crossfire.mp4 | 6.7초 | JA-endless (4840–5040) | ★1.0–2.5 카드 "✦全方位砲火 · 後方砲も追加発射", ★2.5–3.5 "全方位砲火" 발사, 3.5– 대량 전투 |
+| 05-boss-warning.mp4 | 5.0초 | JA-st1 (1935–2085) | ★3.0–4.5 "⚠ WARNING ⚠ ゲートキーパー" |
+| 06-near-death-gameover.mp4 | 12.0초 | JA-st10 (3180–3541) | 0–7.5 "シールド危険", 실드 16→0, 7.5–8 폭발, ★8.0– "任務失敗 · 1-10 BL Ceti" "ボスまであと2:23でした", 9초쯤 최종: スコア 13,572 · 生存 01:36 · 撃破 495 |
+| shots/09-menu-hangar.jpg | | JA-st10 60 | 일본어 메인 메뉴 |
