@@ -1,0 +1,129 @@
+# 눈덩이 대재앙 쇼츠 #1 — "우주까지 다 먹었더니 최종보스가… 엄마?" (욕구 축: 병맛·호기심 / 각도 final-mom + boss-lineup + receipt)
+# 화면은 전부 실제 게임 화면 녹화 (_marketing/captures/snowball-apocalypse, 소리 없음).
+# 01 오프닝은 연출 애니메이션 → "플레이 중 지구를 먹는다"로 말하지 않는다. 후반 맵은 세이브로 강화 맞추고 연 판 → "처음부터 쭉" 표현 금지.
+# 게임 속 글씨는 한국어. en/ja 판도 화면 글씨는 한국어로 보인다.
+id: sb-s001-mom
+game: snowball-apocalypse
+angle: final-mom
+claims: [cold-open-earth, tap-to-roll, swallow-everything, maps-42-bosses, size-units, final-boss-mom, receipt, android-play]
+bgm: {synth: arcade, bpm: 132, volume: 0.8}
+voice_dir: voice
+voice_style:
+  ko: "밝고 상큼한 20대 여성 목소리. 가볍고 통통 튀는 말투, 웃음기 있게 신나서 말한다. 무겁거나 소리치지 않는다."
+  en: "Bright, cheerful young woman. Light, bubbly and playful, smiling while she talks. Not shouty."
+  ja: "明るく軽やかな若い女性の声。楽しそうに、弾むような口調で。叫ばない。"
+
+scenes:
+  - dur: 2.6                       # 0~2초 훅: 지구 "나 아직 할부 남았어!!" → 꿀꺽 직전 (게임 오프닝 연출)
+    bg: {video: ../../../captures/snowball-apocalypse/01-cold-open-earth-mukbang.mp4, start: 0.6, end: 3.4}
+    voice: {ko: "눈덩이가 지구를 먹방 중이래요!", en: "This snowball is eating the Earth on a live stream!", ja: "雪玉が地球を大食いライブ中！"}
+    caption: {ko: "눈덩이가\n지구를 먹방 중", en: "A snowball is\neating the EARTH", ja: "雪玉が\n地球を大食い中"}
+    highlight: ["지구", "EARTH", "地球"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    sub: {ko: "게임 오프닝 장면", en: "In-game opening scene", ja: "ゲームのオープニング"}
+    sfx: [whoosh, pop@1.9]
+    thumbnail: true
+    thumb_at: 1.6
+
+  - dur: 2.2
+    bg: {video: ../../../captures/snowball-apocalypse/02-first-run-sparrow-boss.mp4, start: 0.2, end: 2.4}
+    voice: {ko: "시작은 요만한 눈덩이!", en: "It starts out this tiny!", ja: "最初はこんなに小さいの！"}
+    caption: {ko: "시작은\n주먹만 한 눈덩이", en: "It starts\nfist-sized", ja: "最初は\n拳サイズ"}
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [pop]
+
+  - dur: 2.6
+    bg: {video: ../../../captures/snowball-apocalypse/02-first-run-sparrow-boss.mp4, start: 4.0, end: 7.0}
+    voice: {ko: "탭하면 데굴데굴, 닿는 건 전부 꿀꺽!", en: "Tap to roll, and gulp down everything!", ja: "タップでコロコロ、触れたら全部ゴクン！"}
+    caption: {ko: "탭하면 데굴데굴\n닿는 건 전부 꿀꺽", en: "Tap to roll\nswallow EVERYTHING", ja: "タップでコロコロ\n触れたら全部ゴクン"}
+    highlight: ["꿀꺽", "EVERYTHING", "ゴクン"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh]
+
+  - dur: 2.3
+    bg: {video: ../../../captures/snowball-apocalypse/04-quit-rudolph-boss.mp4, start: 4.0, end: 6.8}
+    voice: {ko: "보스는 퇴사한 루돌프에", en: "Bosses? A reindeer who just quit his job,", ja: "ボスは退職したルドルフに"}
+    caption: {ko: "보스: 퇴사한 루돌프", en: "Boss: Rudolph\nwho just QUIT", ja: "ボス：退職したルドルフ"}
+    pos_y: 1480
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding]
+
+  - dur: 2.3
+    bg: {video: ../../../captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4, start: 7.0, end: 9.6}
+    voice: {ko: "야근하는 대표이사,", en: "a CEO on overtime,", ja: "残業中の社長、"}
+    caption: {ko: "100층 야근 대표이사", en: "A CEO working\novertime on floor 100", ja: "100階の残業社長"}
+    pos_y: 1480
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding]
+
+  - dur: 2.3
+    bg: {video: ../../../captures/snowball-apocalypse/06-earth-boss-crash.mp4, start: 4.5, end: 7.2}
+    voice: {ko: "관리비 밀린 지구까지!", en: "even an Earth behind on its bills!", ja: "管理費滞納の地球まで！"}
+    caption: {ko: "관리비 미납 지구", en: "An Earth that\nwon't pay its bills", ja: "管理費滞納の地球"}
+    pos_y: 1480
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [boom@0.4]
+
+  - dur: 2.2
+    bg: {video: ../../../captures/snowball-apocalypse/07-galaxy-blackhole.mp4, start: 4.0, end: 6.4}
+    voice: {ko: "그렇게 억 광년까지 커지면,", en: "Grow it to light-years wide, and...", ja: "億光年まで大きくなったら…"}
+    caption: {ko: "cm에서\n억 광년까지", en: "From centimeters\nto LIGHT-YEARS", ja: "cmから\n億光年まで"}
+    highlight: ["억 광년", "LIGHT-YEARS", "億光年"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh]
+
+  - dur: 2.8                       # 반전: 최종보스 엄마
+    bg: {video: ../../../captures/snowball-apocalypse/08-final-boss-mom-appears.mp4, start: 4.8, end: 8.0}
+    voice: {ko: "최종보스는… 엄마?! 밥 먹으래요!", en: "the final boss is... Mom?! Dinner time!", ja: "ラスボスは…お母さん！？ご飯だって！"}
+    caption: {ko: "최종보스는\n…엄마?!", en: "The final boss\nis… MOM?!", ja: "ラスボスは\n…お母さん！？"}
+    highlight: ["엄마", "MOM", "お母さん"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    big: {ko: "밥 먹어!", en: "DINNER!", ja: "ご飯よ！"}
+    big_at: 1.5
+    big_y: 1150
+    hide_brand: true
+    sfx: [alarm, boom@1.5]
+
+  - dur: 2.6                       # 영수증 ∞원
+    bg: {video: ../../../captures/snowball-apocalypse/09-final-boss-cleared-receipt-infinity.mp4, start: 9.0, end: 13.6}
+    voice: {ko: "먹은 거 영수증은, 무한대 원!", en: "And the receipt? Infinity dollars!", ja: "食べた物のレシートは、無限円！"}
+    caption: {ko: "먹은 것 영수증\n합계 무한대 원", en: "Receipt total:\nINFINITY", ja: "食べた物レシート\n合計 無限円"}
+    highlight: ["무한대 원", "INFINITY", "無限円"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding@0.6]
+
+  - dur: 3.0                       # 엔드카드: 다운로드 안내만
+    bg: {image: ../../../captures/snowball-apocalypse/shots/13-mom-swallowed.jpg, move: zoom_out, focus: [0.5, 0.45]}
+    pos_y: 1080
+    caption_style: {plate: true}
+    voice: {ko: "눈덩이 대재앙! 구글 플레이에서 받아보세요!", en: "Snowball Apocalypse. Get it on Google Play!", ja: "雪玉アポカリプス！Google Playでどうぞ！"}
+    caption: {ko: "눈덩이 대재앙\n구글 플레이에서!", en: "Snowball Apocalypse\nGet it on Google Play", ja: "雪玉アポカリプス\nGoogle Playで！"}
+    sub: {ko: "굴리고 삼키고 커지는 물리 액션", en: "Roll, swallow, grow · Android", ja: "転がして飲み込んで巨大化 · Android"}
+    cta: {ko: "Google Play  눈덩이 대재앙", en: "Google Play  Snowball Apocalypse", ja: "Google Play · 雪玉アポカリプス"}
+    hide_brand: true
+    sfx: [ding]
+
+upload:
+  youtube:
+    title: {ko: "우주까지 다 먹었더니 최종보스가 엄마 #눈덩이대재앙", en: "Ate the whole universe… final boss was MOM #SnowballApocalypse", ja: "宇宙まで食べたらラスボスがお母さん #雪玉アポカリプス"}
+    text: {ko: "굴리고 삼키고 커지는 물리 액션 '눈덩이 대재앙'\nGoogle Play에서 받기 👉 {link}", en: "Roll, swallow and grow: Snowball Apocalypse (Android)\nGet it on Google Play 👉 {link}", ja: "転がして飲み込んで巨大化『雪玉アポカリプス』（Android）\nGoogle Playで 👉 {link}"}
+    tags: {ko: "#눈덩이대재앙 #병맛게임 #모바일게임 #안드로이드게임 #shorts", en: "#SnowballApocalypse #mobilegame #androidgame #funnygame #shorts", ja: "#雪玉アポカリプス #スマホゲーム #androidゲーム #shorts"}
+  instagram:
+    text: {ko: "우주까지 다 먹었더니 최종보스가… 엄마?!\n눈덩이 대재앙 (Android) · 프로필 링크에서 받기", en: "Ate the universe… final boss: Mom.\nSnowball Apocalypse (Android) · link in bio", ja: "宇宙まで食べたらラスボスはお母さん\n雪玉アポカリプス（Android）・プロフィールのリンクから"}
+    tags: {ko: "#눈덩이대재앙 #병맛게임 #모바일게임 #안드로이드게임", en: "#SnowballApocalypse #mobilegame #androidgame", ja: "#雪玉アポカリプス #スマホゲーム"}
+  tiktok:
+    text: {ko: "최종보스가 엄마인 게임 #눈덩이대재앙", en: "The final boss is your MOM #SnowballApocalypse", ja: "ラスボスがお母さんのゲーム #雪玉アポカリプス"}
+    tags: {ko: "#병맛게임 #모바일게임 #게임", en: "#mobilegame #gaming", ja: "#スマホゲーム #ゲーム"}

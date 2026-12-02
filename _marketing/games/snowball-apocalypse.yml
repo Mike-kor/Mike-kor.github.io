@@ -11,6 +11,7 @@ links:
   play: https://play.google.com/store/apps/details?id=com.indangsoft.drawsnowball
   intro: https://mike-kor.github.io/go/snowball-apocalypse/
 assets:
+  icon: assets/app-icons/snowball-apocalypse.png
   captures: _marketing/captures/snowball-apocalypse/   # 실제 플레이 녹화 (임시 복사본 + 녹화 드라이버, 게임 코드 수정 없음)
   facts_detail: _marketing/captures/snowball-apocalypse/game-facts.md
 
