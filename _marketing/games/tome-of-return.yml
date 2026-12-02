@@ -1,0 +1,85 @@
+# 귀환의 서 — 마케팅용 "확인된 사실" 카드
+# 쇼츠 시나리오(short.yml)의 claims 는 여기 facts 의 id 만 쓸 수 있다. 없는 기능은 홍보하지 않는다.
+# 새 사실을 넣을 땐 source 에 근거(게임 소스 경로, 스토어 문구, 홈페이지 등)를 꼭 적는다.
+id: tome-of-return
+name: {ko: 귀환의 서, en: Tome of Return, ja: 帰還の書}
+status: released            # Google Play 정식 출시
+platform: android
+source_repo: vector-mud     # 맥미니 /Volumes/ex512/github/vector-mud (읽기 전용으로만 참고)
+engine: Godot 4.7.2 (세로 1080x1920, 내부 432x768)
+version_checked: 0.10.1 (23), 2026-12-02
+links:
+  play: https://play.google.com/store/apps/details?id=com.vectormud.afterglow
+  brochure: https://mike-kor.github.io/fun/tome-of-return/
+  intro: https://mike-kor.github.io/go/tome-of-return/
+assets:
+  icon: assets/app-icons/tome-of-return.png
+  art_party: fun/tome-of-return/return-party.webp        # 홍보 일러스트(게임 화면 아님)
+  banner: assets/promotions/tome-of-return-kakao-banner-v1.png
+  captures: _marketing/captures/tome-of-return/  # 실제 플레이 녹화 (맥미니 자동 촬영 모드 + --write-movie, 코드 수정 없음)
+  facts_detail: _marketing/captures/tome-of-return/game-facts.md  # 항목별 근거 파일 경로
+
+facts:
+  - id: classes-3
+    text: 기사·마법사·요정 중 하나를 골라 키운다
+    source: go/tome-of-return/index.html (게임 설명)
+  - id: manual-skills
+    text: 직업마다 다른 수동 스킬이 있다
+    source: go/tome-of-return/index.html ("기사·마법사·요정 직업과 수동 스킬")
+  - id: auto-or-manual
+    text: 직접 전투와 자동 사냥을 자유롭게 바꿀 수 있다
+    source: go/tome-of-return/index.html
+  - id: return-decision
+    text: 물약과 가방 무게를 보고 언제 마을로 귀환할지 직접 정한다
+    source: go/tome-of-return/index.html ("물약·무게를 확인해 귀환")
+  - id: loot-sell-upgrade
+    text: 전리품을 팔고 장비를 강화해 더 위험한 사냥터를 연다
+    source: go/tome-of-return/index.html
+  - id: vertical-fantasy
+    text: 세로 화면 판타지 RPG, 안드로이드(Google Play) 출시
+    source: go/tome-of-return/index.html
+  - id: coupon-menu
+    text: 설정 화면에서 쿠폰을 입력할 수 있다 (Google 계정 연결 필요)
+    source: kits/exam2026/posts.md, game-facts.md
+  - id: upgrade-odds
+    text: 무기는 +6까지 100% 안전, +6→+7 성공 33% / 실패 시 증발 67%, +10 은 성공 8%
+    source: game-facts.md (data/enchant_rules.json), shots/06-enchant-odds-table.jpg (게임 안 확률표)
+  - id: upgrade-fail-vanish
+    text: 강화에 실패하면 장비가 사라지는 연출이 실제로 나온다
+    source: 녹화 02-tutorial 16.0초, 00-highlight 28초, shots/04-enchant-fail-shatter.jpg
+  - id: enchant-marquee
+    text: 누가 고강화에 성공하면 화면 위 전광판에 소식이 뜬다
+    source: shots/05-enchant-success-marquee.jpg
+  - id: bag-auto-return
+    text: "가방 무게 한도(기사 680·요정 610·마법사 570), 설정한 귀환 무게(예 60%)를 넘으면 자동 귀환"
+    source: game-facts.md, shots/07-bag-weight.jpg
+  - id: auto-hunt-lv5
+    text: 자동 사냥은 Lv5부터 (첫 주 이후는 광고나 이용권 필요 → 홍보에서 '무제한 무료 자동' 표현 금지)
+    source: game-facts.md
+  - id: golden-monster
+    text: 황금 몬스터가 나온다
+    source: 녹화 06-golden-monster
+  - id: world-sail
+    text: 세계지도와 배 항해로 지역을 옮긴다 (지역 15곳, 필드 보스 11종)
+    source: game-facts.md, 녹화 08·10
+  - id: fishing
+    text: 마을에서 낚시를 할 수 있다
+    source: 녹화 09-town-fishing
+
+# 홍보 금지 (실제와 다름)
+do_not_claim:
+  - 젬/유료 재화 이벤트 (gem.enabled=false) — 스토어 자료 promo-newgemhere-2026-11 사용 금지
+  - PvP·멀티플레이 (없음)
+  - 무제한 무료 자동 사냥
+  - "가방 98%에서 계속 사냥 (설정한 귀환 무게에서 자동 귀환되므로 사실과 다름)"
+  - "튜토리얼의 강화 실패는 연출상 정해진 실패라서, 방금 직접 굴린 결과처럼 말하지 않는다"
+  - "필드 보스 영상 (현재 UI 녹화 없음, 옛 프로토타입 이미지 04-combat-boss.png 사용 금지)"
+
+# 쇼츠 각도(욕구 축) — 새 쇼츠를 만들 때 하나 골라 쓴다
+angles:
+  - {id: one-more, need: 긴장·욕심, hook: "귀환 무게 넘으면 강제 귀환… 그 전에 한 마리만 더"}
+  - {id: class-pick, need: 정체성·경쟁심, hook: "기사파 vs 마법사파 vs 요정파"}
+  - {id: auto-vs-manual, need: 호기심·비교, hook: "자동 사냥 vs 내 손, 누가 더 벌까"}
+  - {id: upgrade, need: 성장·성취·도박심리, hook: "+7 강화 33%… 누른다 vs 참는다"}
+  - {id: golden, need: 호기심·행운, hook: "황금 몬스터 나오면 다 멈춰"}
+  - {id: coupon-start, need: 이득, hook: "쿠폰으로 시작하는 성장 일지"}
