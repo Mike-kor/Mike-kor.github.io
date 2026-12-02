@@ -15,6 +15,7 @@ _marketing/
 ```
 
 결과물(mp4 등 완성본)은 레포가 아니라 프로젝트 공유폴더 `/mnt/project-files/shorts/<id>/` 에 둡니다.
+렌더가 끝나면 `python3 _marketing/pipeline/build_library.py` 로 **언어별 창고** `/mnt/project-files/shorts-by-language/<ko|en|ja>/<게임>/` 를 갱신합니다(목록은 `INDEX.md`). 다른 곳 홍보용 영상·자막·썸네일·문구는 여기서 꺼내 씁니다.
 실제 플레이 녹화(540x960 압축본)와 스크린샷은 `captures/<게임>/` 에 둡니다. 게임당 30MB 안팎으로 유지하고, 원본 고화질은 맥미니 `~/Movies/indang-shorts-capture/` 에 있습니다.
 `captures/<게임>/game-facts.md` 는 게임 소스에서 확인한 기능·수치(근거 파일 경로 포함), `inventory.md` 는 클립별 타임코드입니다.
 
