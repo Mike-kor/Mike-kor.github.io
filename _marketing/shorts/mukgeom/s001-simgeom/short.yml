@@ -29,7 +29,7 @@ scenes:
 
   - dur: 2.4                       # 심검이 뭔지 (끝판 기술임을 분명히)
     bg: {image: ../../../captures/mukgeom/shots/02-simgeom.jpg, move: zoom_in, focus: [0.5, 0.5], zoom: 1.3}
-    voice: {ko: "그은 선에 걸린 적은 전부 구백 퍼센트. 최종 보스를 넘어야 배우는 기술이에요.", en: "Everything on the line takes 900%. You learn it after the final boss.", ja: "線上の敵は全部900%。ラスボスを越えて覚える技。"}
+    voice: {ko: "그은 선에 걸리면, 전부 구백 퍼센트.", en: "Everything on the line takes 900%.", ja: "線にかかった敵は、全部900%。"}
     caption: {ko: "그은 선에 걸리면\n전부 900%", en: "Anything on the line\ntakes 900%", ja: "線にかかった敵は\n全部900%"}
     highlight: ["900%"]
     sub: {ko: "최종 보스를 넘어야 배우는 '심검'", en: "Unlocked after beating the final boss", ja: "ラスボスを越えて覚える「心剣」"}
@@ -39,7 +39,7 @@ scenes:
 
   - dur: 2.8                       # 46 연속 무쌍 + 황금 요괴
     bg: {video: ../../../captures/mukgeom/09-ember-musang-combo.mp4, start: 10.6, end: 13.4}
-    voice: {ko: "연속 처치 무쌍 찍고 있는데, 황금 요괴가 튀어나옴.", en: "Mid kill-streak, and a golden yogoe pops out.", ja: "無双連続中に、黄金妖怪が出た。"}
+    voice: {ko: "무쌍 찍는 중에, 황금 요괴 등장.", en: "Mid kill-streak, and a golden yogoe pops out.", ja: "無双連続中に、黄金妖怪が出た。"}
     caption: {ko: "연속 처치 무쌍 중에\n황금 요괴 등장", en: "Mid kill-streak…\nGOLDEN monster", ja: "無双の最中に\n黄金妖怪"}
     highlight: ["황금 요괴", "GOLDEN", "黄金妖怪"]
     pos_y: 1500
@@ -48,7 +48,7 @@ scenes:
 
   - dur: 2.6                       # Lv52 천마 강림 (화면 속 붉은 글자가 주인공이라 자막은 위에 작게)
     bg: {video: ../../../captures/mukgeom/05-cheonma-descends.mp4, start: 5.3, end: 8.0}
-    voice: {ko: "레벨 오십이 찍는 순간, 천마 강림.", en: "Hit level 52, and the Heavenly Demon descends.", ja: "レベル52の瞬間、天魔降臨。"}
+    voice: {ko: "레벨 쉰둘 찍는 순간, 천마 강림.", en: "Hit level 52, and the Heavenly Demon descends.", ja: "レベル52の瞬間、天魔降臨。"}
     caption: {ko: "Lv52 찍는 순간\n화면이 멈춤", en: "The moment you hit Lv52\nthe screen freezes", ja: "Lv52の瞬間\n画面が止まる"}
     pos_y: 1500
     caption_style: {plate: true}
@@ -66,7 +66,7 @@ scenes:
 
   - dur: 2.6                       # 제련 증발 (실제 연출)
     bg: {video: ../../../captures/mukgeom/03-enchant-evaporate.mp4, start: 1.2, end: 4.2}
-    voice: {ko: "근데 플러스 칠 제련은 삼십삼 퍼센트. 실패하면, 칼이 증발.", en: "But +7 refining is 33%. Fail, and your sword evaporates.", ja: "でも+7精錬は33%。失敗したら剣が蒸発。"}
+    voice: {ko: "근데 플러스 칠, 실패하면 칼이 증발.", en: "But fail at plus seven, and your sword evaporates.", ja: "でも+7、失敗したら剣が蒸発。"}
     caption: {ko: "+7 제련 성공 33%\n실패하면 칼 증발", en: "+7 refine: 33%\nFail = sword GONE", ja: "+7精錬 成功33%\n失敗で剣が蒸発"}
     highlight: ["33%", "증발", "GONE", "蒸発"]
     pos: top
@@ -98,7 +98,7 @@ scenes:
     bg: {video: ../../../captures/mukgeom/10-saga-scenes.mp4, start: 2.7, end: 3.9}
     pos_y: 1100
     caption_style: {plate: true}
-    voice: {ko: "누름파? 참음파? 댓글로. 묵검, 천마의 길.", en: "Team Refine or Team Keep? Comment below. Mukgeom.", ja: "押す派？我慢派？コメントで。墨剣、天魔の道。"}
+    voice: {ko: "누름파? 참음파? 댓글로! 묵검.", en: "Team Refine or Team Keep? Comment below. Mukgeom.", ja: "押す派？我慢派？コメントで。墨剣、天魔の道。"}
     caption: {ko: "누름파? 참음파?\n댓글로 투표", en: "Team Refine\nor Team Keep?", ja: "押す派？我慢派？\nコメントで"}
     sub: {ko: "천마검 · 혈마공 · 암영, 세 갈래 무협 RPG", en: "Wuxia RPG · 3 martial paths", ja: "天魔剣・血魔功・暗影 三つの道"}
     cta: {ko: "Google Play  묵검: 천마의 길", en: "Google Play  Mukgeom", ja: "Google Play · 墨剣：天魔の道"}
