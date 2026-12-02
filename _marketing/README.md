@@ -67,6 +67,19 @@ _marketing/
 숫자(+7, 33%)는 ko/ja 에서 읽는 소리로 바꿔 합성한다(자막은 그대로). 게임 녹화 속 소리는 BGM 라이선스 확인 전까지 넣지 않는다.
 다음 단계: Suno 내레이션/음악은 차근차근 검토.
 
+## 게시
+
+| 채널 | 방법 |
+|---|---|
+| YouTube Shorts, TikTok | 맥 크롬(Browser 1) 로그인 세션으로 업로드 (API 는 심사 전 비공개로만 올라감) |
+| Instagram Reels, Facebook 페이지 릴스, Threads, X | `pipeline/publish.py` 가 공식 API 로 게시. 토큰은 맥 키체인(service `indang-publish`) |
+
+1. 대표 "올려" → `ledger.csv` status 를 `approved` 로
+2. 완성 mp4 를 `_marketing/publish/<id>.<lang>.mp4` 로 올림 (API 가 raw.githubusercontent 주소로 영상을 가져감)
+3. 맥미니에서 `python3 _marketing/pipeline/publish.py <id> --lang ko` 로 미리보기 → `--go` 로 게시
+4. 키체인 점검 `--check`, IG·Threads 토큰 60일 연장 `--refresh`
+승인 안 된 항목은 스크립트가 거부하고, 토큰 값은 화면·로그에 찍지 않는다.
+
 ## 다른 게임 추가하기
 
 `games/<새게임>.yml` 하나와 `shorts/<새게임>/<id>/short.yml` 만 만들면 같은 렌더러로 바로 돌아갑니다.
