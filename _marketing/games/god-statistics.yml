@@ -10,7 +10,7 @@ version_checked: 0.6.5 (19), HEAD 4059114, 2026-12-03
 links:
   play: https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics
 assets:
-  icon: assets/app-icons/god-statistics.svg   # png 없음, svg 만 있음
+  icon: _marketing/games/icons/god-statistics.png   # svg 를 512px png 로 바꾼 것 (렌더러용)
   captures: _marketing/captures/god-statistics/
   facts_detail: _marketing/captures/god-statistics/game-facts.md
 
