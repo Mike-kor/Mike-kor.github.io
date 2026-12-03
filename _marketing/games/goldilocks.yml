@@ -1,0 +1,99 @@
+# 골디락스 — 마케팅용 "확인된 사실" 카드
+# 쇼츠 시나리오(short.yml)의 claims 는 여기 facts 의 id 만 쓸 수 있다. 없는 기능은 홍보하지 않는다.
+# new_since_0.3.4: true 는 0.3.4 뒤에 새로 생긴 기능 — 핵심 훅은 false 쪽으로 잡는다.
+id: goldilocks
+name: {ko: 골디락스, en: GOLDILOCKS, ja: ゴルディロックス}
+status: released            # Google Play 출시
+platform: android
+source_repo: goldilocks     # Mike-kor/goldilocks (읽기 전용으로만 참고)
+engine: Godot 4.7 (세로 720x1280)
+version_checked: 0.5.0 (12), origin/master 6831317, 2026-12-03
+links:
+  play: https://play.google.com/store/apps/details?id=com.indangsoft.goldilocks
+  intro: https://mike-kor.github.io/go/goldilocks/
+assets:
+  icon: assets/app-icons/goldilocks.png
+  captures: _marketing/captures/goldilocks/   # 실제 플레이 녹화 (임시 복사본 + 녹화 드라이버, 게임 코드 수정 없음)
+  facts_detail: _marketing/captures/goldilocks/game-facts.md
+
+facts:
+  - id: tap-terraform
+    text: 얼어붙은 지구를 탭해서 원소를 캐고 시설을 지어, 온도·대기·물·생태계를 맞추면 생명의 행성이 된다
+    source: game-facts.md (Main.gd:1340, DataModels.gd:202-208), 녹화 04
+    new_since_0.3.4: false
+  - id: frozen-to-green
+    text: 하얗게 언 행성이 파란 바다, 초록 대륙으로 바뀐다
+    source: 녹화 03 4초, 04 0·15초
+    new_since_0.3.4: false
+  - id: life-birth
+    text: "정착하면 '생명 탄생' — \"첫 세포가 깨어났어요 · 새로운 종 N개\", 환경 복원율 100% (골디락스 안정화)"
+    source: LifeCinematic.gd:88-111, ConquestSequence.gd:37-41, 녹화 06·07
+    new_since_0.3.4: false
+  - id: combo
+    text: 연타 콤보 25회면 '공명' 2배, 가끔 행운 x10
+    source: GameState.gd:359-363, 녹화 05
+    new_since_0.3.4: false
+  - id: science-43
+    text: 실제 과학사를 담은 과학 카드 43장 (밀러-유리 실험, 케플러 우주망원경, 온실효과 …)
+    source: data/science_codex.json, 녹화 03
+    new_since_0.3.4: false
+  - id: defense
+    text: 침략 함대를 막는 포탑 4종, 막지 못해 방어막이 0이 되면 '행성 붕괴'
+    source: DefenseSystem.gd:27, Main.gd:1271-1300
+    new_since_0.3.4: false
+  - id: encounters
+    text: 우주 고래·해적·난파선 같은 우주 이벤트 8종 — 선택지로 대응
+    source: EncounterDirector.gd:27-41, 녹화 08
+    new_since_0.3.4: false
+  - id: next-planet
+    text: 지구 다음은 프록시마 b(4.24광년), 바너드별 b
+    source: PlanetGenerator.gd:~69-76, 녹화 07 13초
+    new_since_0.3.4: false
+  - id: cold-open-2699
+    text: "첫 실행: 서기 2699년, 인류 마지막 생존자 사망 확인 — \"IO: 이 행성을 분해하시겠습니까?\""
+    source: ColdOpen.gd:51-65, 녹화 01
+    new_since_0.3.4: true
+  - id: transition-io
+    text: "프롤로그 행성 3개 뒤 지구 교신이 끊기고 — \"이오, 듣고 있니? 우리는 여기까지야. 이제 네가 가.\""
+    source: EpisodeTransition.gd:42-47, 녹화 09·10
+    new_since_0.3.4: true
+  - id: episode2-ai
+    text: 에피소드 2 '지능의 개척' — AI가 되어 태양계를 개척, 시대 7단계 (탄생 → … → 초월), 실제 별 26개로 탐사선
+    source: AICiv.gd:46, 52-75, StarCatalog.gd:10-37, 녹화 11
+    new_since_0.3.4: true
+  - id: solar-flare
+    text: 태양 플레어가 오면 6초 안에 별을 탭해서 차폐막
+    source: Episode2.gd:279, 녹화 11 3초
+    new_since_0.3.4: true
+  - id: earth-choice
+    text: "\"지구를 분해하시겠습니까?\" — 분해(금속·규소) 또는 보존(연구 +30%)을 고른다"
+    source: Episode2.gd:859-908, AICiv.gd:77-78, 녹화 12
+    new_since_0.3.4: true
+  - id: ending
+    text: "엔딩: \"생명이 아니라, 지능이 존재할 수 있는 곳으로.\" \"이제 우리는 어디까지 존재할 수 있는가?\""
+    source: EndingCinematic.gd:37-41, 녹화 13·14
+    new_since_0.3.4: true
+  - id: android-play
+    text: 안드로이드(Google Play) 게임
+    source: export_presets.cfg (com.indangsoft.goldilocks)
+    new_since_0.3.4: false
+
+do_not_claim:
+  - "행성 10,000개 정복 (워프 화면의 \"1 / 10,000\" — 프롤로그는 행성 3개)"
+  - "엔딩 화면의 \"1개의 항성계. 0.0년.\" 숫자 (녹화용 세이브로 엔딩을 바로 연 것)"
+  - 광고 없음 (보상형 광고 있음, 프리미엄 ₩4,900 으로 제거)
+  - 지구 분해 비율 같은 세계 통계를 지금 볼 수 있다 (서버가 열려야 보임)
+  - 일본어·중국어 이야기 완역 (이야기·에피소드 2 는 영어로 대체)
+  - 리더보드·멀티플레이·데일리
+  - 실제 물리를 그대로 시뮬레이션한다
+  - 시설 8종 (실제 14종)
+  - iOS
+  - "\"1인 개발\" 표현"
+  - 녹화의 콜드 오픈·전환·엔딩을 "처음부터 이어서 플레이한 장면"처럼 (전환·지구 선택·엔딩은 세이브로 시작점을 맞춤)
+
+angles:
+  - {id: frozen-earth, need: 성장 쾌감, hook: "얼어붙은 지구를 탭해서 초록 행성으로", new_since_0.3.4: false}
+  - {id: life-birth, need: 감동, hook: "환경 복원율 100% — 첫 세포가 깨어났다", new_since_0.3.4: false}
+  - {id: real-science, need: 호기심, hook: "게임하다 밀러-유리 실험을 배우게 됨", new_since_0.3.4: false}
+  - {id: last-human, need: 소름, hook: "서기 2699년, 인류 마지막 생존자 사망 확인. IO: 지구를 분해할까요?", new_since_0.3.4: true}
+  - {id: earth-choice, need: 선택·토론, hook: "AI인 당신, 지구를 분해한다 / 보존한다?", new_since_0.3.4: true}
