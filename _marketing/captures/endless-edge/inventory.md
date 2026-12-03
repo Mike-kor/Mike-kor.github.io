@@ -51,3 +51,15 @@
 - 21-orhan-not-yet.jpg
 - 22-camp-hub.jpg
 - 23-pasture-bonus.jpg
+
+## 영어 판 (en/)
+같은 파일 이름 (03, 05, 06, 07, 09, 10 + shots/20-dragon-heart.jpg). 게임 언어 en, 녹화 드라이버·인자·시드는 ko 와 같고 자른 구간도 같다. 일본어는 게임에 없어서 ja 판 없음.
+원본: `~/Movies/indang-shorts-capture/endless-edge/` fresh_en · roster_en · warden_en · dragon_en (1280x720, crf 20).
+**서버 전송 막음:** 이번 녹화는 Server 오토로드가 만드는 요청을 모두 죽은 로컬 프록시로 돌려서 아무것도 나가지 않았다 (콜드 오픈 "…Grandfather?" 투표 포함, 로그 NET_BLOCKED).
+- 03: 같은 순간 같은 타임코드. 끝의 "What would you have done?" 화면에 서버 집계 숫자가 없다 (오프라인이라). [Ask a friend] [Go on] 버튼만.
+- 05: 결투가 ko 보다 조금 빨리 끝난다 — en 은 2.5 "PERFECT!" · 3.5 "BREAK! STRIKE! FLAWLESS PARRY BREAK!" · 4.5 "COUNTER!" · 8.5 "STARFALL! VANQUISHED" · 10.5 승리 패널 (A 등급). ko 의 "완벽한 역습!"(6.5) 자리에 en 은 "COUNTER!"/"FLAWLESS PARRY BREAK!".
+- 06: 0 "IRON BRUTE · Hammer of the Ash Pits" 등장 · 6 "PERFECT!" · 10 "STARFALL! 287 ×26.6". ko 의 "무너졌다! 베어라!" 순간은 en 에서 조금 다르게 나온다 (난수로 반응 시간이 다름).
+- 07: ko 와 거의 같은 타임코드 — 3.5 "THE ASHEN WARDEN · Who Weeps at the Iron Gate" · 6.5 "PERFECT COUNTER · PARRY BREAK!" · 12.5 "STARFALL! 518 ×30.6".
+- 09: 3.5 "CINDERWING · The Heart's Watchdog" · 12.5 "553!" (ko 와 같음).
+- 10: en 이 약 1.5초 빠르다 — 4 "PULL! 4/5" · 8 "668!" 기절 · ★11.5 "THE HEART!" (ko 13) · 12.5 "VANQUISHED" · 16 승리 S. ⚠️ "THE HEART!" 글자 오른쪽 끝이 레이드 패널에 가려 "THE HEAR" 처럼 보인다 (게임 화면 그대로).
+- shots/20-dragon-heart.jpg: en 녹화 36.5초 ("THE HEART!", 1280x720).
