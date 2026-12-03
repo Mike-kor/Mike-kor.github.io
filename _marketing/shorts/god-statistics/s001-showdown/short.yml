@@ -20,7 +20,7 @@ scenes:
       en: {video: ../../../captures/god-statistics/en/01-prologue-grandpa-vs-mudang.mp4, start: 7.5, end: 10.5}
       ja: {video: ../../../captures/god-statistics/ja/01-prologue-grandpa-vs-mudang.mp4, start: 4.0, end: 7.0}
     voice: {ko: "사주 할배랑 신점 무당이, 한판 붙었어요!", en: "I flew to Korea for a fortune reading... and walked into a fight!", ja: "韓国で占いに来たら、いきなりケンカが始まった！"}
-    caption: {ko: "사주 할배 vs 신점 무당\n누가 더 잘 맞힐까?", en: "Saju grandpa vs shaman\nWho reads you better?", ja: "四柱じいちゃん vs 巫堂\nどっちが当たる？"}
+    caption: {ko: "사주 할배 vs 신점 무당\n누가 더 잘 맞힐까?", en: "Grandpa vs Shaman\nWho's right?", ja: "四柱じいちゃん vs 巫堂\nどっちが当たる？"}
     highlight: ["vs"]
     pos_y: 330
     caption_style: {plate: true}
@@ -57,8 +57,8 @@ scenes:
   - dur: 2.2
     bg:
       ko: {video: ../../../captures/god-statistics/04-saju-four-pillars.mp4, start: 16.2, end: 19.2}
-      en: {video: ../../../captures/god-statistics/en/04-saju-four-pillars.mp4, start: 23.0, end: 26.2}
-      ja: {video: ../../../captures/god-statistics/ja/04-saju-four-pillars.mp4, start: 19.4, end: 22.6}
+      en: {video: ../../../captures/god-statistics/en/04-saju-four-pillars.mp4, start: 22.4, end: 25.6}
+      ja: {video: ../../../captures/god-statistics/ja/04-saju-four-pillars.mp4, start: 15.6, end: 18.8}
     voice: {ko: "할배는 사주 네 기둥을 쫙 펼치고,", en: "Grandpa lays out your four pillars,", ja: "じいちゃんは四柱をズラッと並べて、"}
     caption: {ko: "할배: 사주 네 기둥", en: "Grandpa: the four pillars", ja: "じいちゃん：四柱"}
     pos_y: 330
@@ -109,8 +109,8 @@ scenes:
       en: {video: ../../../captures/god-statistics/en/11-battle-saju-vs-shrine.mp4, start: 18.0, end: 21.2}
       ja: {video: ../../../captures/god-statistics/ja/11-battle-saju-vs-shrine.mp4, start: 13.6, end: 16.8}
     voice: {ko: "돈, 사랑, 일, 건강! 점수로 맞짱!", en: "Money, love, work, health. Scored head to head!", ja: "お金、恋、仕事、健康！点数で対決！"}
-    caption: {ko: "돈·사랑·일·건강\n점수로 맞짱!", en: "Money·Love·Work·Health\nscore battle!", ja: "お金・恋・仕事・健康\n点数で対決！"}
-    highlight: ["맞짱", "battle", "対決"]
+    caption: {ko: "돈·사랑·일·건강\n점수로 맞짱!", en: "4 rounds of\nSCORE BATTLE!", ja: "お金・恋・仕事・健康\n点数で対決！"}
+    highlight: ["맞짱", "SCORE BATTLE", "対決"]
     pos_y: 330
     caption_style: {plate: true}
     hide_brand: true
