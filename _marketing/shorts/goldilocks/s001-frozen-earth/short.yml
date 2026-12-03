@@ -1,0 +1,122 @@
+# 골디락스 쇼츠 #1 — "꽁꽁 언 지구, 탭으로 살려봄" (욕구 축: 성장 쾌감·감동 / 각도 frozen-earth + life-birth)
+# 화면은 전부 실제 게임 녹화 (_marketing/captures/goldilocks, 소리 없음). 0.3.4 때부터 있던 장면(A 구역)만 쓴다.
+# 워프 화면의 "1 / 10,000" 은 쓰지 않는다(프롤로그 행성 3개). 게임 화면 글씨는 한국어.
+id: gl-s001-frozen-earth
+game: goldilocks
+angle: frozen-earth
+claims: [tap-terraform, frozen-to-green, combo, science-43, life-birth, android-play]
+bgm: {synth: fantasy, bpm: 120, volume: 0.8}
+voice_dir: voice
+voice_style:
+  ko: "밝고 상큼한 20대 여성 목소리. 가볍고 통통 튀는 말투, 웃음기 있게 신나서 말한다. 무겁거나 소리치지 않는다."
+  en: "Bright, cheerful young woman. Light, bubbly and playful, smiling while she talks. Not shouty."
+  ja: "明るく軽やかな若い女性の声。楽しそうに、弾むような口調で。叫ばない。"
+
+scenes:
+  - dur: 2.6                       # 0~2초 훅: 하얗게 얼어붙은 지구
+    bg: {video: ../../../captures/goldilocks/02-intro-to-frozen-earth.mp4, start: 5.5, end: 8.3, zoom: 1.25, focus: [0.5, 0.42]}
+    voice: {ko: "꽁꽁 얼어붙은 지구, 탭으로 살려볼까요?", en: "The Earth is frozen solid. Can you tap it back to life?", ja: "カチコチに凍った地球、タップで生き返らせる？"}
+    caption: {ko: "꽁꽁 언 지구\n탭으로 살려봄", en: "Frozen Earth…\nTAP it back to life", ja: "凍った地球を\nタップで蘇らせる"}
+    highlight: ["탭으로", "TAP", "タップ"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [whoosh]
+    thumbnail: true
+    thumb_at: 1.2
+
+  - dur: 2.4
+    bg: {video: ../../../captures/goldilocks/03-science-codex-cards.mp4, start: 4.0, end: 6.6, zoom: 1.5, focus: [0.5, 0.36]}
+    voice: {ko: "톡톡 탭해서 원소 캐고, 시설 짓고!", en: "Tap, tap, mine elements, build stuff!", ja: "トントン叩いて元素を掘って、施設を建てて！"}
+    caption: {ko: "톡톡 탭해서\n원소 캐고 시설 짓고", en: "Tap to mine\nand build", ja: "タップで採掘\n施設を建てる"}
+    pos_y: 1500
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [pop, pop@0.6, pop@1.2]
+
+  - dur: 2.6
+    bg: {video: ../../../captures/goldilocks/05-combo-x10-x25.mp4, start: 7.4, end: 10.8, zoom: 1.5, focus: [0.5, 0.36]}
+    voice: {ko: "연타 콤보 터지면 공명 두 배!", en: "Chain the taps, and resonance doubles it!", ja: "連打コンボで共鳴、2倍！"}
+    caption: {ko: "연타 25콤보\n공명 2배", en: "25-tap combo:\nRESONANCE x2", ja: "連打25コンボ\n共鳴で2倍"}
+    highlight: ["2배", "x2", "2倍"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    big: {ko: "x25", en: "x25", ja: "x25"}
+    big_at: 2.6
+    big_y: 260
+    hide_brand: true
+    sfx: [pop, pop@0.4, pop@0.8, ding@2.6]
+
+  - dur: 2.3
+    bg: {video: ../../../captures/goldilocks/04-thaw-to-green.mp4, start: 3.6, end: 6.2, zoom: 1.5, focus: [0.5, 0.36]}
+    voice: {ko: "얼음 녹고 바다가 생기더니,", en: "The ice melts into oceans,", ja: "氷が溶けて海ができて、"}
+    caption: {ko: "얼음이 녹아\n바다가 생기고", en: "Ice melts\ninto OCEANS", ja: "氷が溶けて\n海が生まれ"}
+    pos_y: 1500
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh]
+
+  - dur: 2.3
+    bg: {video: ../../../captures/goldilocks/04-thaw-to-green.mp4, start: 14.5, end: 17.2, zoom: 1.5, focus: [0.5, 0.36]}
+    voice: {ko: "대륙이 초록초록!", en: "and the continents turn green!", ja: "大陸がみどりに！"}
+    caption: {ko: "대륙이\n초록으로", en: "Continents\nturn GREEN", ja: "大陸が\n緑に"}
+    highlight: ["초록", "GREEN", "緑"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding]
+
+  - dur: 2.4
+    bg: {image: ../../../captures/goldilocks/shots/07-miller-urey-card.jpg, move: zoom_in, focus: [0.5, 0.4], zoom: 1.2}
+    voice: {ko: "진짜 과학 카드도 모이고요,", en: "You collect real science cards too,", ja: "本物の科学カードも集まるよ、"}
+    caption: {ko: "진짜 과학 카드 43장", en: "43 real science cards", ja: "本物の科学カード43枚"}
+    sub: {ko: "밀러-유리 실험 (1953)", en: "e.g. the Miller–Urey experiment (1953)", ja: "例：ミラー＝ユーリーの実験（1953）"}
+    pos_y: 1500
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding@0.3]
+
+  - dur: 2.8                       # 감동 포인트: 생명 탄생
+    bg: {video: ../../../captures/goldilocks/06-life-birth.mp4, start: 4.3, end: 7.6}
+    voice: {ko: "그러다 드디어, 첫 세포가 깨어나요!", en: "And then, the very first cell wakes up!", ja: "そしてついに、最初の細胞が目覚める！"}
+    caption: {ko: "생명 탄생!\n첫 세포가 깨어남", en: "LIFE is born!\nThe first cell wakes", ja: "生命誕生！\n最初の細胞が目覚めた"}
+    highlight: ["생명 탄생", "LIFE", "生命誕生"]
+    pos_y: 1480
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh, ding@1.2]
+
+  - dur: 2.6
+    bg: {video: ../../../captures/goldilocks/07-goldilocks-100-warp.mp4, start: 2.6, end: 5.6, zoom: 1.3, focus: [0.5, 0.33]}
+    voice: {ko: "환경 복원율 백 퍼센트, 살아났다!", en: "Restoration one hundred percent. It's alive!", ja: "環境復元率100パーセント、生き返った！"}
+    caption: {ko: "환경 복원율\n100%", en: "Restoration\n100%", ja: "環境復元率\n100%"}
+    highlight: ["100%"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    big: {ko: "살아났다!", en: "ALIVE!", ja: "復活！"}
+    big_at: 1.6
+    big_y: 300
+    hide_brand: true
+    sfx: [boom@1.6]
+
+  - dur: 3.0                       # 엔드카드: 다운로드 안내만
+    bg: {image: ../../../captures/goldilocks/shots/10-green-earth.jpg, move: zoom_in, focus: [0.5, 0.36], zoom: 1.3}
+    pos_y: 1080
+    caption_style: {plate: true}
+    voice: {ko: "골디락스! 구글 플레이에서 받아보세요!", en: "Goldilocks. Get it on Google Play!", ja: "ゴルディロックス！Google Playでどうぞ！"}
+    caption: {ko: "골디락스\n구글 플레이에서!", en: "GOLDILOCKS\nGet it on Google Play", ja: "ゴルディロックス\nGoogle Playで！"}
+    sub: {ko: "얼어붙은 행성을 생명의 별로", en: "Bring a frozen planet to life · Android", ja: "凍った星を命の星へ · Android"}
+    cta: {ko: "Google Play  골디락스", en: "Google Play  GOLDILOCKS", ja: "Google Play · ゴルディロックス"}
+    hide_brand: true
+    sfx: [ding]
+
+upload:
+  youtube:
+    title: {ko: "꽁꽁 언 지구를 탭으로 살려봄 #골디락스", en: "I tapped a frozen Earth back to life #Goldilocks", ja: "凍った地球をタップで蘇らせた #ゴルディロックス"}
+    text: {ko: "얼어붙은 행성을 생명의 별로, 행성 개척 게임 '골디락스'\nGoogle Play에서 받기 👉 {link}", en: "Bring a frozen planet back to life: GOLDILOCKS (Android)\nGet it on Google Play 👉 {link}", ja: "凍った星を命の星へ『ゴルディロックス』（Android）\nGoogle Playで 👉 {link}"}
+    tags: {ko: "#골디락스 #우주게임 #방치형게임 #안드로이드게임 #shorts", en: "#Goldilocks #spacegame #idlegame #androidgame #shorts", ja: "#ゴルディロックス #宇宙ゲーム #放置ゲーム #androidゲーム #shorts"}
+  instagram:
+    text: {ko: "꽁꽁 언 지구, 탭으로 살려봄 🌍\n골디락스 (Android) · 프로필 링크에서 받기", en: "Tapped a frozen Earth back to life 🌍\nGOLDILOCKS (Android) · link in bio", ja: "凍った地球をタップで蘇らせた 🌍\nゴルディロックス（Android）・プロフィールのリンクから"}
+    tags: {ko: "#골디락스 #우주게임 #모바일게임 #안드로이드게임", en: "#Goldilocks #spacegame #mobilegame #androidgame", ja: "#ゴルディロックス #宇宙ゲーム #スマホゲーム"}
+  tiktok:
+    text: {ko: "얼어붙은 지구 살리기 #골디락스", en: "Reviving a frozen Earth #Goldilocks", ja: "凍った地球を蘇らせる #ゴルディロックス"}
+    tags: {ko: "#우주게임 #모바일게임 #게임", en: "#spacegame #mobilegame #gaming", ja: "#宇宙ゲーム #スマホゲーム #ゲーム"}

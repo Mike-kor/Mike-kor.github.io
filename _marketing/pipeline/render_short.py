@@ -156,8 +156,9 @@ class ImageBG:
 class VideoBG:
     """실제 플레이 녹화 클립. 세로로 꽉 채우거나(cover) 흐린 배경 위에 얹는다(fit)."""
 
-    def __init__(self, path, dur, start=0.0, fit="cover", speed=1.0, end=None):
-        """end: 원본 클립에서 여기까지만 쓰고, 장면이 더 길면 마지막 프레임에서 멈춘다(다음 장면 내용이 새어 나오지 않게)."""
+    def __init__(self, path, dur, start=0.0, fit="cover", speed=1.0, end=None, zoom=1.0, focus=(0.5, 0.5)):
+        """end: 원본 클립에서 여기까지만 쓰고, 장면이 더 길면 마지막 프레임에서 멈춘다(다음 장면 내용이 새어 나오지 않게).
+        zoom/focus: cover 에서 화면을 zoom 배 확대해 focus(가로·세로 0~1) 근처를 잘라 보여 준다(작은 UI·행성 키우기)."""
         self.dur = dur
         length = dur * speed + 0.5
         if end is not None:
@@ -168,6 +169,11 @@ class VideoBG:
                     f"eq=brightness=-0.18[bg];[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
                     f"[bg][fg]overlay=(W-w)/2:(H-h)/2"),
         }[fit]
+        if fit == "cover" and zoom and zoom > 1.0:
+            zw, zh = int(W * zoom) // 2 * 2, int(H * zoom) // 2 * 2
+            fx, fy = focus
+            vf += (f",scale={zw}:{zh},crop={W}:{H}:{max(0, min(zw - W, int(zw * fx - W / 2)))}:"
+                   f"{max(0, min(zh - H, int(zh * fy - H / 2)))}")
         if speed != 1.0:
             vf = f"setpts=PTS/{speed}," + vf
         cmd = ["ffmpeg", "-v", "error", "-ss", str(start), "-i", str(path), "-t", str(length),
@@ -405,7 +411,8 @@ def render(short_path, out_root, lang, preview=False, use_voice=True):
             bgspec = bgspec.get(lang) or bgspec.get("ko") or {}
         if "video" in bgspec and resolve(bgspec["video"], base):
             bg = VideoBG(resolve(bgspec["video"], base), d, bgspec.get("start", 0), bgspec.get("fit", "cover"),
-                         bgspec.get("speed", 1.0), bgspec.get("end"))
+                         bgspec.get("speed", 1.0), bgspec.get("end"), bgspec.get("zoom", 1.0),
+                         tuple(bgspec.get("focus", (0.5, 0.5))))
         elif "image" in bgspec or "fallback_image" in bgspec:
             img = resolve(bgspec.get("image") or bgspec.get("fallback_image"), base) or resolve(bgspec.get("fallback_image", ""), base)
             if "video" in bgspec:  # 실제 플레이 녹화가 아직 없으면 일러스트로 대체하고 화면에 표시
