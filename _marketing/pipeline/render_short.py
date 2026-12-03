@@ -437,7 +437,7 @@ def render(short_path, out_root, lang, preview=False, use_voice=True):
                              plate=(10, 14, 26, 170) if cs.get("plate") else None)
         sub = text_block(tr(sc["sub"], lang), lang, 50, kind="body", stroke=7,
                          plate=(10, 14, 26, 170) if sc.get("caption_style", {}).get("plate") else None) if sc.get("sub") else None
-        big = text_block(tr(sc["big"], lang), lang, 190 if lang != "ja" else 150, color="#ffd477", stroke=14) if sc.get("big") else None
+        big = text_block(tr(sc["big"], lang), lang, sc.get("big_size", 190 if lang != "ja" else 150), color="#ffd477", stroke=14) if sc.get("big") else None
         note = text_block(tr(sc["note"], lang), lang, 30, kind="body", stroke=4, color="#d7dbe6") if sc.get("note") else None
         nframes = int(round(d * FPS))
         for i in range(nframes):
