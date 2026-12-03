@@ -1,0 +1,121 @@
+# 집값의 신 쇼츠 #1 — "돌아가신 할아버지가 꿈에 나와서: 죽어 보니까… 부동산이 보이더라" (욕구 축: 웃음·성장 / 각도 ghost-grandpa + flip)
+# 화면은 전부 실제 게임 녹화(세이브 없는 새 게임 한 판, 돈·속도 조작 없음).
+# 프롤로그의 자살 소재(한강·-92%·"한 달만 더 살아 봐라")는 쓰지 않는다. 금액·개월은 이 녹화 한 판 그대로, 일반화 금지.
+# 게임은 한국어 전용 → en/ja 엔드카드에 표기.
+id: am-s001-ghost-grandpa
+game: apt-market
+angle: ghost-grandpa
+claims: [ghost-grandpa, buy-reno-sell, news-events, brag-card, grandpa-jokes, city-clear, 100-cities, android-play]
+bgm: {synth: arcade, bpm: 128, volume: 0.8}
+voice_dir: voice
+voice_style:
+  ko: "밝고 상큼한 20대 여성 목소리. 가볍고 통통 튀는 말투, 웃음기 있게 신나서 말한다. 무겁거나 소리치지 않는다."
+  en: "Bright, cheerful young woman. Light, bubbly and playful, smiling while she talks. Not shouty."
+  ja: "明るく軽やかな若い女性の声。楽しそうに、弾むような口調で。叫ばない。"
+
+scenes:
+  - dur: 2.8                       # 0~2초 훅: 유령 할아버지 "죽어 보니까… 부동산이 보이더라"
+    bg: {video: ../../../captures/apt-market/02-grandpa-ghost-one-more-month.mp4, start: 5.8, end: 9.2, zoom: 1.15, focus: [0.5, 0.55]}
+    voice: {ko: "돌아가신 할아버지가 꿈에 나와서, 부동산이 보인대요!", en: "My late grandpa shows up in a dream... and says he can see real estate now!", ja: "亡くなったおじいちゃんが夢に出てきて、不動産が見えるって！"}
+    caption: {ko: "돌아가신 할아버지가\n꿈에 나와서 한 말", en: "My late grandpa\nappeared and said…", ja: "亡くなった祖父が\n夢に出てきて一言"}
+    pos_y: 480
+    caption_style: {plate: true}
+    big: {ko: "부동산 보임", en: "HOUSES!", ja: "不動産！"}
+    big_at: 1.0
+    big_y: 1680
+    sfx: [whoosh, pop@1.0]
+    thumbnail: true
+    thumb_at: 1.8
+
+  - dur: 2.4
+    bg: {video: ../../../captures/apt-market/05-buy-grandpa-pick-loan.mp4, start: 4.6, end: 7.6, zoom: 1.3, focus: [0.5, 0.42]}
+    voice: {ko: "할아버지가 찍어준 집, 대출 끼고 사고,", en: "Buy the house grandpa picks, with a loan,", ja: "おじいちゃんが選んだ家をローンで買って、"}
+    caption: {ko: "할애비 점지 집\n대출 끼고 사기", en: "Grandpa's pick\nbuy it on a loan", ja: "祖父のお告げの家を\nローンで購入"}
+    highlight: ["점지", "Grandpa's pick", "お告げ"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding@1.6]
+
+  - dur: 2.0
+    bg: {video: ../../../captures/apt-market/06-reno-reno-sell-profit.mp4, start: 6.6, end: 8.8, zoom: 1.3, focus: [0.5, 0.42]}
+    voice: {ko: "싹 고쳐서,", en: "fix it up,", ja: "リフォームして、"}
+    caption: {ko: "싹 고치고", en: "Renovate", ja: "リフォーム"}
+    pos_y: 1560
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [pop, pop@0.5]
+
+  - dur: 2.2
+    bg: {video: ../../../captures/apt-market/06-reno-reno-sell-profit.mp4, start: 20.4, end: 23.0, zoom: 1.3, focus: [0.5, 0.3]}
+    voice: {ko: "팔았더니 돈이 들어와요!", en: "sell it, and cash comes in!", ja: "売ったらお金が入ってくる！"}
+    caption: {ko: "팔았더니\n+995만", en: "Sold it:\n+9.95M won", ja: "売ったら\n+995万ウォン"}
+    highlight: ["+995만", "+9.95M", "+995万"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding@0.4]
+
+  - dur: 2.3
+    bg: {video: ../../../captures/apt-market/08-subway-news-brag-card.mp4, start: 10.6, end: 13.4, zoom: 1.3, focus: [0.5, 0.42]}
+    voice: {ko: "지하철 개통 뉴스 뜨면, 집값이 들썩!", en: "News: a subway line is coming! Prices jump!", ja: "地下鉄開通のニュースで、家の値段がグイッ！"}
+    caption: {ko: "지하철 개통 확정!\n집값 들썩", en: "SUBWAY coming!\nprices jump", ja: "地下鉄開通確定！\n値段が上がる"}
+    highlight: ["지하철", "SUBWAY", "地下鉄"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [alarm]
+
+  - dur: 2.6                       # 큰 한 방: 자랑 카드
+    bg: {video: ../../../captures/apt-market/08-subway-news-brag-card.mp4, start: 4.6, end: 7.8, zoom: 1.2, focus: [0.5, 0.4]}
+    voice: {ko: "한 방에 사천이백만 원 넘게 벌고 자랑 카드까지!", en: "Over forty-two million won in one flip, and a brag card!", ja: "一発で4200万ウォン超え、自慢カードまで！"}
+    caption: {ko: "한 방에 +4271만\n자랑 카드 발급", en: "One flip: +42.71M won\nBRAG CARD", ja: "一発で+4271万\n自慢カード"}
+    highlight: ["+4271만", "+42.71M", "+4271万"]
+    pos_y: 1600
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [boom@0.3, ding@1.0]
+
+  - dur: 2.4
+    bg: {image: ../../../captures/apt-market/shots/19-grandpa-tax-joke.jpg, move: zoom_in, focus: [0.5, 0.45]}
+    voice: {ko: "근데 할아버지 왈, 세금 냈지? 저승에서도 다 본다!", en: "But grandpa says: Paid your taxes? I can see everything from up here!", ja: "でもおじいちゃん曰く、税金払った？あの世から全部見てるぞ！"}
+    caption: {ko: "할아버지 한마디", en: "Grandpa's warning", ja: "おじいちゃんの一言"}
+    sub: {ko: "\"세금 냈지? 저승에서도 다 본다.\"", en: "\"Paid your taxes? I see everything from the afterlife.\"", ja: "「税金払った？あの世から全部見てるぞ」"}
+    pos_y: 1640
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [pop]
+
+  - dur: 2.6
+    bg: {video: ../../../captures/apt-market/09-seoul-clear-to-busan.mp4, start: 9.4, end: 12.4, zoom: 1.3, focus: [0.5, 0.42]}
+    voice: {ko: "그렇게 서울 클리어! 다음은 부산이에요!", en: "Seoul cleared! Next stop, Busan!", ja: "ソウル、クリア！次は釜山！"}
+    caption: {ko: "서울 클리어!\n다음은 부산", en: "Seoul CLEARED\nnext: Busan", ja: "ソウルクリア！\n次は釜山"}
+    highlight: ["클리어", "CLEARED", "クリア"]
+    pos_y: 1600
+    caption_style: {plate: true}
+    sub: {ko: "도시 100곳까지", en: "100 cities to go", ja: "全100都市"}
+    hide_brand: true
+    sfx: [ding, boom@0.4]
+
+  - dur: 3.0                       # 엔드카드: 다운로드 안내만
+    bg: {image: ../../../captures/apt-market/shots/04-ghost-real-estate.jpg, move: zoom_in, focus: [0.5, 0.45]}
+    pos_y: 1080
+    caption_style: {plate: true}
+    voice: {ko: "집값의 신, 한 달만 더! 구글 플레이에서 받아보세요!", en: "God of Housing Prices. Get it on Google Play!", ja: "家の値段の神！Google Playでどうぞ！"}
+    caption: {ko: "집값의 신\n한 달만 더", en: "God of\nHousing Prices", ja: "家の値段の神\nあと一ヶ月"}
+    sub: {ko: "부동산 투자 시뮬레이션 · 구글 플레이", en: "Real-estate sim · Android · Korean only", ja: "不動産投資シミュレーション · Android · 韓国語のみ"}
+    cta: {ko: "Google Play  집값의 신", en: "Google Play  God of Housing Prices", ja: "Google Play · 家の値段の神"}
+    hide_brand: true
+    sfx: [ding]
+
+upload:
+  youtube:
+    title: {ko: "돌아가신 할아버지가 꿈에 나와서 \"죽어 보니까 부동산이 보이더라\" #집값의신", en: "My late grandpa's ghost picks my houses #realestategame", ja: "亡き祖父の霊が「死んだら不動産が見えた」 #不動産ゲーム"}
+    text: {ko: "할아버지 유령이 찍어 주는 집, 사고 고치고 팔고! 부동산 시뮬레이션 '집값의 신: 한 달만 더'\nGoogle Play에서 받기 👉 {link}", en: "A ghost grandpa picks the houses: buy, renovate, sell. (Android, Korean-language game)\nGet it on Google Play 👉 {link}", ja: "幽霊のおじいちゃんが選ぶ家を買って直して売る！（Android・韓国語のゲーム）\nGoogle Playで 👉 {link}"}
+    tags: {ko: "#집값의신 #부동산게임 #시뮬레이션 #안드로이드게임 #shorts", en: "#realestategame #simulation #androidgame #koreangame #shorts", ja: "#不動産ゲーム #シミュレーション #androidゲーム #韓国ゲーム #shorts"}
+  instagram:
+    text: {ko: "돌아가신 할아버지가 꿈에 나와서: \"죽어 보니까… 부동산이 보이더라.\"\n집값의 신: 한 달만 더 (Android) · 프로필 링크에서 받기", en: "Ghost grandpa: \"Now that I'm dead… I can see real estate.\"\n(Android, Korean-language) · link in bio", ja: "亡き祖父「死んでみたら…不動産が見えた」\n（Android・韓国語）・プロフィールのリンクから"}
+    tags: {ko: "#집값의신 #부동산게임 #모바일게임 #안드로이드게임", en: "#realestategame #mobilegame #androidgame", ja: "#不動産ゲーム #スマホゲーム"}
+  tiktok:
+    text: {ko: "할아버지 유령이 찍어준 집 샀더니 #집값의신", en: "Bought the house my ghost grandpa picked #realestategame", ja: "幽霊の祖父が選んだ家を買ったら #不動産ゲーム"}
+    tags: {ko: "#부동산게임 #모바일게임 #게임", en: "#mobilegame #gaming", ja: "#スマホゲーム #ゲーム"}
