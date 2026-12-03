@@ -1,0 +1,128 @@
+# 엔드리스 엣지 쇼츠 #1 — "백 년 만에 온 소년: …할아버지?" (욕구 축: 소름·선택 → 손맛 / 각도 grandfather + perfect-parry + dragon-heart)
+# 게임이 가로 전용 → 녹화(854x480)를 가운데 띠로 1.5배 키워 놓고(fit + zoom) 위아래에 자막.
+# 서버 투표 숫자는 쓰지 않는다. 보스·용 녹화는 레벨 맞춰 바로 붙은 판, 용 약점은 게임 내장 레이드 자동 진행.
+# 게임에 일본어가 없다 → ja 판 엔드카드에 "英語・韓国語対応" 표기.
+id: ee-s001-grandfather
+game: endless-edge
+angle: grandfather
+claims: [cold-open-grandfather, swipe-parry, perfect-counter, red-dodge, break-execute, combos, bosses, dragon-raid, 37th-captain, android-play]
+bgm: {synth: fantasy, bpm: 124, volume: 0.8}
+voice_dir: voice
+voice_style:
+  ko: "밝고 상큼한 20대 여성 목소리. 가볍고 통통 튀는 말투, 웃음기 있게 신나서 말한다. 무겁거나 소리치지 않는다."
+  en: "Bright, cheerful young woman. Light, bubbly and playful, smiling while she talks. Not shouty."
+  ja: "明るく軽やかな若い女性の声。楽しそうに、弾むような口調で。叫ばない。"
+
+scenes:
+  - dur: 2.6                       # 0~2초 훅: "…할아버지?"
+    bg: {video: ../../../captures/endless-edge/03-grandfather-strike-or-lower.mp4, start: 5.4, end: 7.9, fit: fit, zoom: 1.5}
+    voice: {ko: "백 년 만에 온 소년이, 나보고 할아버지래요!", en: "A boy walks in after a hundred years... and calls me Grandpa?!", ja: "百年ぶりに来た少年が、わたしを「おじいちゃん」って！"}
+    caption: {ko: "백 년 만에 온 소년이\n나한테 한 말", en: "First visitor in 100 years\nsays to me…", ja: "百年ぶりの少年が\n私に言った一言"}
+    pos: top
+    caption_style: {plate: true}
+    big: {ko: "...할아버지?", en: "...Grandpa?", ja: "おじいちゃん？"}
+    big_at: 0.9
+    big_y: 1600
+    sfx: [whoosh, boom@0.9]
+    thumbnail: true
+    thumb_at: 1.6
+
+  - dur: 2.4
+    bg: {video: ../../../captures/endless-edge/03-grandfather-strike-or-lower.mp4, start: 9.2, end: 12.0, fit: fit, zoom: 1.5}
+    voice: {ko: "벨까요, 칼을 내릴까요?", en: "Strike him, or lower the blade?", ja: "斬る？それとも剣を下ろす？"}
+    caption: {ko: "벤다\nvs 칼을 내린다", en: "Strike\nor lower the blade?", ja: "斬る\nか、剣を下ろすか"}
+    highlight: ["벤다", "Strike", "斬る"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [alarm]
+
+  - dur: 2.4
+    bg: {video: ../../../captures/endless-edge/05-duel-perfect-counter.mp4, start: 4.3, end: 6.9, fit: fit, zoom: 1.5}
+    voice: {ko: "빛나는 쪽으로 쓱 그으면, 완벽한 역습!", en: "Swipe toward the glow: perfect counter!", ja: "光る方へスッと振れば、完璧な逆襲！"}
+    caption: {ko: "빛나는 쪽으로 쓱\n완벽한 역습!", en: "Swipe toward the glow\nPERFECT COUNTER", ja: "光る方へスッ\n完璧な逆襲！"}
+    highlight: ["완벽한 역습", "PERFECT COUNTER", "完璧な逆襲"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh, ding@1.4]
+
+  - dur: 2.0
+    bg: {video: ../../../captures/endless-edge/06-iron-brute-red-dodge-break.mp4, start: 1.3, end: 3.5, fit: fit, zoom: 1.5}
+    voice: {ko: "빨간 공격은 피하고!", en: "Red attacks? Dodge!", ja: "赤い攻撃はかわして！"}
+    caption: {ko: "빨간 공격은\n회피!", en: "RED attack?\nDodge it!", ja: "赤い攻撃は\n回避！"}
+    highlight: ["빨간", "RED", "赤い"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh]
+
+  - dur: 2.2
+    bg: {video: ../../../captures/endless-edge/06-iron-brute-red-dodge-break.mp4, start: 9.0, end: 11.6, fit: fit, zoom: 1.5}
+    voice: {ko: "다 막아내면, 무너졌다, 베어라!", en: "Block them all, and he breaks. Cut him down!", ja: "全部受けきったら、崩れた！斬れ！"}
+    caption: {ko: "연속 공격 다 막으면\n패리 붕괴", en: "Block the whole chain\nGUARD BREAK", ja: "連撃を全部受けたら\nパリィ崩し"}
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [boom@0.9]
+
+  - dur: 2.2
+    bg: {video: ../../../captures/endless-edge/07-boss-ashen-warden-entrance.mp4, start: 2.8, end: 5.4, fit: fit, zoom: 1.5}
+    voice: {ko: "보스 잿빛 파수꾼한테는,", en: "Against the boss, the Ashen Warden,", ja: "ボスの灰色の番人には、"}
+    caption: {ko: "보스\n잿빛 파수꾼", en: "Boss:\nThe Ashen Warden", ja: "ボス\n灰色の番人"}
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [alarm]
+
+  - dur: 2.2
+    bg: {video: ../../../captures/endless-edge/07-boss-ashen-warden-entrance.mp4, start: 11.6, end: 14.2, fit: fit, zoom: 1.5}
+    voice: {ko: "별똥비 콤보 서른 배!", en: "a Stardust combo at thirty times!", ja: "流れ星コンボ30倍！"}
+    caption: {ko: "콤보 '별똥비'\n×30.6", en: "Stardust combo\nx30.6", ja: "コンボ「流れ星」\nx30.6"}
+    highlight: ["×30.6", "x30.6"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [boom@0.8]
+
+  - dur: 2.2
+    bg: {video: ../../../captures/endless-edge/09-dragon-raid-weak-points.mp4, start: 3.0, end: 5.6, fit: fit, zoom: 1.5}
+    voice: {ko: "용 레이드는 날개 찢고,", en: "In the dragon raid, rip its wings,", ja: "ドラゴンレイドは翼を裂いて、"}
+    caption: {ko: "용 레이드\n재날개", en: "Dragon raid:\nAshwing", ja: "ドラゴンレイド\n灰翼"}
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh]
+
+  - dur: 2.4
+    bg: {video: ../../../captures/endless-edge/10-dragon-raid-sky-heart.mp4, start: 12.2, end: 15.0, fit: fit, zoom: 1.5}
+    voice: {ko: "심장까지 올라가서 싹둑!", en: "then climb up and strike the heart!", ja: "心臓まで登って、ズバッ！"}
+    caption: {ko: "심장까지 올라가\n벤다!", en: "Climb up and\nstrike the HEART", ja: "心臓まで登って\n斬る！"}
+    highlight: ["심장", "HEART", "心臓"]
+    pos: top
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [boom@0.8]
+
+  - dur: 3.0                       # 엔드카드: 다운로드 안내만
+    bg: {image: ../../../captures/endless-edge/shots/20-dragon-heart.jpg, move: zoom_in, focus: [0.5, 0.5], zoom: 1.6}
+    pos: top
+    caption_style: {plate: true}
+    voice: {ko: "엔드리스 엣지, 서른일곱 번째 선장! 구글 플레이에서 만나요!", en: "Endless Edge: The 37th Captain. Get it on Google Play!", ja: "エンドレスエッジ！Google Playでどうぞ！"}
+    caption: {ko: "엔드리스 엣지\n37번째 선장", en: "Endless Edge\nThe 37th Captain", ja: "Endless Edge\nThe 37th Captain"}
+    sub: {ko: "스와이프 검투 액션 · 구글 플레이", en: "Swipe sword-duel action · Android", ja: "スワイプ剣闘アクション・Android（英語・韓国語対応）"}
+    cta: {ko: "Google Play  엔드리스 엣지", en: "Google Play  Endless Edge", ja: "Google Play · Endless Edge"}
+    hide_brand: true
+    sfx: [ding]
+
+upload:
+  youtube:
+    title: {ko: "백 년 만에 온 소년이 \"…할아버지?\" 벤다 vs 칼을 내린다 #엔드리스엣지", en: "After 100 years, a boy calls me \"…Grandpa?\" #EndlessEdge", ja: "百年ぶりの少年「…おじいちゃん？」斬る？下ろす？ #EndlessEdge"}
+    text: {ko: "스와이프 검투 액션 '엔드리스 엣지: 37번째 선장'\nGoogle Play에서 받기 👉 {link}", en: "Swipe sword-duel action: Endless Edge – The 37th Captain (Android)\nGet it on Google Play 👉 {link}", ja: "スワイプ剣闘アクション『Endless Edge』（Android・英語/韓国語）\nGoogle Playで 👉 {link}"}
+    tags: {ko: "#엔드리스엣지 #검투 #액션게임 #안드로이드게임 #shorts", en: "#EndlessEdge #swordfighting #actiongame #androidgame #shorts", ja: "#EndlessEdge #剣戟 #アクションゲーム #androidゲーム #shorts"}
+  instagram:
+    text: {ko: "백 년 만에 온 소년이 묻는다. \"…할아버지?\"\n엔드리스 엣지 (Android) · 프로필 링크에서 받기", en: "After 100 years, a boy asks: \"…Grandpa?\"\nEndless Edge (Android) · link in bio", ja: "百年ぶりの少年「…おじいちゃん？」\nEndless Edge（Android）・プロフィールのリンクから"}
+    tags: {ko: "#엔드리스엣지 #액션게임 #모바일게임 #안드로이드게임", en: "#EndlessEdge #actiongame #mobilegame #androidgame", ja: "#EndlessEdge #アクションゲーム #スマホゲーム"}
+  tiktok:
+    text: {ko: "벤다 vs 칼을 내린다, 너라면? #엔드리스엣지", en: "Strike or lower the blade? #EndlessEdge", ja: "斬る？下ろす？ #EndlessEdge"}
+    tags: {ko: "#액션게임 #모바일게임 #게임", en: "#actiongame #mobilegame #gaming", ja: "#アクションゲーム #スマホゲーム #ゲーム"}

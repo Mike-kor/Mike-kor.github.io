@@ -56,7 +56,7 @@ _marketing/
 
 ## 시나리오에 쓰는 연출 키
 
-`bg.video`(+`start`, `end`: 그 시점 이후는 정지 화면, `zoom`·`focus`: 확대해서 일부만) / `bg.image`(+`move` zoom_in·zoom_out·pan_left·pan_right, `focus`, `zoom`) / `caption`·`sub`·`big`(+`big_at`) / `highlight` / `pos`·`pos_y` / `caption_style.plate` / `choice`(투표 버튼) / `meter`(게이지) / `cta` / `note` / `sfx`(whoosh·ding·boom·alarm·pop, `boom@1.5` 처럼 시점 지정) / `hide_brand` / `thumbnail`.
+`bg.video`(+`start`, `end`: 그 시점 이후는 정지 화면, `zoom`·`focus`: 확대해서 일부만, `fit: fit` 이면 가로 영상을 가운데 띠로) / `bg.image`(+`move` zoom_in·zoom_out·pan_left·pan_right, `focus`, `zoom`) / `caption`·`sub`·`big`(+`big_at`) / `highlight` / `pos`·`pos_y` / `caption_style.plate` / `choice`(투표 버튼) / `meter`(게이지) / `cta` / `note` / `sfx`(whoosh·ding·boom·alarm·pop, `boom@1.5` 처럼 시점 지정) / `hide_brand` / `thumbnail`.
 모든 문구는 `{ko, en, ja}` 로 쓰면 언어별로 렌더됩니다.
 `bg` 도 `{ko: {video: …}, en: {video: …}, ja: {video: …}}` 로 쓰면 언어별 게임 화면(게임 안 언어로 녹화한 클립)을 씁니다. 빠진 언어는 ko 를 씁니다.
 

@@ -169,6 +169,13 @@ class VideoBG:
                     f"eq=brightness=-0.18[bg];[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
                     f"[bg][fg]overlay=(W-w)/2:(H-h)/2"),
         }[fit]
+        if fit == "fit" and zoom and zoom > 1.0:   # 가로 영상: 가운데 띠로 놓되 zoom 배 키워 양옆을 잘라 낸다
+            fw = int(W * zoom) // 2 * 2
+            fx = focus[0]
+            vf = vf.replace(f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg]",
+                            f"[b]scale={fw}:-2,crop={W}:ih:{max(0, min(fw - W, int(fw * fx - W / 2)))}:0[fg]")
+            if focus[1] != 0.5:   # 띠의 세로 위치 (0~1)
+                vf = vf.replace("overlay=(W-w)/2:(H-h)/2", f"overlay=(W-w)/2:(H-h)*{focus[1]}")
         if fit == "cover" and zoom and zoom > 1.0:
             zw, zh = int(W * zoom) // 2 * 2, int(H * zoom) // 2 * 2
             fx, fy = focus
