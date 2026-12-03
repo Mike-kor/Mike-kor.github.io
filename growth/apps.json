@@ -53,7 +53,13 @@
     "email": "슈터서바이벌 문의",
     "storeShort": "자동 조준 생존 슈터! 무기를 진화시키고 네온 전장과 보스를 돌파하세요.",
     "icon": "/assets/app-icons/shooter-survival.png",
-    "shareTitle": "슈터서바이벌"
+    "shareTitle": "슈터서바이벌",
+    "partnerBadge": {
+      "href": "https://www.mangomarket.ai.kr/service/shooter-survival?ref=shooter-survival",
+      "image": "https://www.mangomarket.ai.kr/assets/badge.svg?v=46",
+      "alt": "검은망고에서 만나보세요",
+      "ariaLabel": "검은망고에서 슈터서바이벌 보기"
+    }
   },
   {
     "slug": "goldilocks",
