@@ -81,7 +81,7 @@ _marketing/
 2. 완성 mp4 를 `_marketing/publish/<id>.<lang>.mp4` 로 올림 (API 가 raw.githubusercontent 주소로 영상을 가져감)
 3. 맥미니에서 `python3 _marketing/pipeline/publish.py <id> --lang ko` 로 미리보기 → `--go` 로 게시
 4. 키체인 점검 `--check`, IG·Threads 토큰 60일 연장 `--refresh`
-**언어별 게시**: ko·en·ja 는 각각 따로 올린다. 영상·제목·설명·태그 모두 그 언어(`<id>.<lang>.mp4`, `upload.<lang>.md`)로.
+**언어별 게시**: ko·en·ja 는 각각 따로 올린다. **영상 속 게임 화면도 그 언어여야 한다**(게임이 그 언어를 지원 안 하면 그 언어판은 만들지도 올리지도 않는다). 영상·제목·설명·태그 모두 그 언어(`<id>.<lang>.mp4`, `upload.<lang>.md`)로.
 - API 채널: `--lang ko`, `--lang en`, `--lang ja` 를 차례로 실행. 대장 칸에 `ko:URL en:URL ja:URL` 로 쌓인다.
 - YouTube: 언어마다 쇼츠 1개씩. 스튜디오 '자세히 보기 → 언어 및 자막'에서 **동영상 언어**를 그 언어(한국어/English/日本語)로 맞추고, 제목·설명은 `upload.<lang>.md` 의 youtube 블록을 쓴다.
 - TikTok: 언어별로 올리되 문구는 `upload.<lang>.md` 의 tiktok 블록.
