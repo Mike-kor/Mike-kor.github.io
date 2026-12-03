@@ -1,6 +1,7 @@
 # 묵검 쇼츠 #1 v2 — "손가락으로 쓱, 화면이 통째로 싹둑" (욕구 축: 쾌감·로망)
 # v2(대표 피드백): 목소리 밝고 가볍게, 댓글 투표 빼고 구글 플레이 다운로드로 마무리, 최종 보스·전설 드랍 추가.
 # 화면은 전부 실제 게임 녹화 (_marketing/captures/mukgeom). 게임 소리는 넣지 않는다.
+# 언어별 게임 화면: en/ja 는 게임 언어를 영어·일본어로 둔 재녹화(captures/mukgeom/en, ja). ja 09 구간엔 황금 요괴가 없어 3번 장면 대사를 무쌍·레벨업으로 바꿈.
 id: mk-s001-simgeom
 game: mukgeom
 angle: simgeom
@@ -15,7 +16,10 @@ voice_style:
 
 scenes:
   - dur: 3.5                       # 0~2초 훅: 적 떼 → 묵혼 각성 → 무쌍 → 심검 섬광
-    bg: {video: ../../../captures/mukgeom/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
+    bg:
+      ko: {video: ../../../captures/mukgeom/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
+      en: {video: ../../../captures/mukgeom/en/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
+      ja: {video: ../../../captures/mukgeom/ja/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
     voice: {ko: "손가락으로 쓱! 화면이 통째로 싹둑!", en: "One little swipe, and the whole screen goes snip!", ja: "指でスーッ！画面ごとスパッ！"}
     caption: {ko: "손가락 한 번 그었더니\n화면이 통째로 베임", en: "One swipe…\nthe WHOLE screen got cut", ja: "指で一回なぞったら\n画面ごと斬れた"}
     highlight: ["통째로", "WHOLE", "画面ごと"]
@@ -29,7 +33,10 @@ scenes:
     thumb_at: 2.95
 
   - dur: 2.2
-    bg: {image: ../../../captures/mukgeom/shots/02-simgeom.jpg, move: zoom_in, focus: [0.5, 0.5], zoom: 1.3}
+    bg:
+      ko: {image: ../../../captures/mukgeom/shots/02-simgeom.jpg, move: zoom_in, focus: [0.5, 0.5], zoom: 1.3}
+      en: {image: ../../../captures/mukgeom/en/shots/02-simgeom.jpg, move: zoom_in, focus: [0.5, 0.5], zoom: 1.3}
+      ja: {image: ../../../captures/mukgeom/ja/shots/02-simgeom.jpg, move: zoom_in, focus: [0.5, 0.5], zoom: 1.3}
     voice: {ko: "선에 걸리면 전부 구백 퍼센트!", en: "Anything on the line takes 900%!", ja: "線に入ったら全部900%！"}
     caption: {ko: "그은 선에 걸리면\n전부 900%", en: "Anything on the line\ntakes 900%", ja: "線にかかった敵は\n全部900%"}
     highlight: ["900%"]
@@ -39,16 +46,22 @@ scenes:
     sfx: [ding]
 
   - dur: 2.6
-    bg: {video: ../../../captures/mukgeom/09-ember-musang-combo.mp4, start: 10.6, end: 13.4}
-    voice: {ko: "무쌍 찍다가 황금 요괴까지!", en: "Mid kill-streak, a golden monster!", ja: "無双中に黄金妖怪まで！"}
-    caption: {ko: "연속 처치 무쌍 중에\n황금 요괴 등장", en: "Mid kill-streak…\nGOLDEN monster", ja: "無双の最中に\n黄金妖怪"}
-    highlight: ["황금 요괴", "GOLDEN", "黄金妖怪"]
+    bg:
+      ko: {video: ../../../captures/mukgeom/09-ember-musang-combo.mp4, start: 10.6, end: 13.4}
+      en: {video: ../../../captures/mukgeom/en/09-ember-musang-combo.mp4, start: 10.0, end: 12.8}
+      ja: {video: ../../../captures/mukgeom/ja/09-ember-musang-combo.mp4, start: 17.0, end: 20.2}
+    voice: {ko: "무쌍 찍다가 황금 요괴까지!", en: "Mid kill-streak, a golden monster!", ja: "無双が止まらない、そのままレベルアップ！"}
+    caption: {ko: "연속 처치 무쌍 중에\n황금 요괴 등장", en: "Mid kill-streak…\nGOLDEN monster", ja: "連続撃破で無双\nそのままLvアップ"}
+    highlight: ["황금 요괴", "GOLDEN", "無双"]
     pos_y: 1500
     caption_style: {plate: true}
     sfx: [whoosh, ding@1.0]
 
   - dur: 2.4
-    bg: {video: ../../../captures/mukgeom/05-cheonma-descends.mp4, start: 5.3, end: 8.0}
+    bg:
+      ko: {video: ../../../captures/mukgeom/05-cheonma-descends.mp4, start: 5.3, end: 8.0}
+      en: {video: ../../../captures/mukgeom/en/05-cheonma-descends.mp4, start: 5.3, end: 8.0}
+      ja: {video: ../../../captures/mukgeom/ja/05-cheonma-descends.mp4, start: 5.3, end: 8.0}
     voice: {ko: "레벨 쉰둘 되면, 천마 강림!", en: "Hit level 52, and boom, Heavenly Demon!", ja: "レベル52で、天魔降臨！"}
     caption: {ko: "Lv52 찍는 순간\n천마 강림", en: "Hit Lv52…\nthe Heavenly Demon descends", ja: "Lv52の瞬間\n天魔降臨"}
     pos_y: 1500
@@ -57,7 +70,10 @@ scenes:
     sfx: [boom@0.5]
 
   - dur: 2.4                       # 제련 증발 (실제 연출)
-    bg: {video: ../../../captures/mukgeom/03-enchant-evaporate.mp4, start: 1.2, end: 4.2}
+    bg:
+      ko: {video: ../../../captures/mukgeom/03-enchant-evaporate.mp4, start: 1.2, end: 4.2}
+      en: {video: ../../../captures/mukgeom/en/03-enchant-evaporate.mp4, start: 1.2, end: 4.2}
+      ja: {video: ../../../captures/mukgeom/ja/03-enchant-evaporate.mp4, start: 1.2, end: 4.2}
     voice: {ko: "플러스 칠 실패하면, 칼이 뿅 증발!", en: "Fail at plus seven? Poof, sword's gone!", ja: "+7失敗したら、剣がポンッと蒸発！"}
     caption: {ko: "+7 제련 성공 33%\n실패하면 칼 증발", en: "+7 refine: 33%\nFail = sword GONE", ja: "+7精錬 成功33%\n失敗で剣が蒸発"}
     highlight: ["33%", "증발", "GONE", "蒸発"]
@@ -67,7 +83,10 @@ scenes:
     sfx: [whoosh, boom@1.3]
 
   - dur: 2.2
-    bg: {video: ../../../captures/mukgeom/04-enchant-bless-jump.mp4, start: 2.5, end: 4.7}
+    bg:
+      ko: {video: ../../../captures/mukgeom/04-enchant-bless-jump.mp4, start: 2.5, end: 4.7}
+      en: {video: ../../../captures/mukgeom/en/04-enchant-bless-jump.mp4, start: 2.5, end: 4.7}
+      ja: {video: ../../../captures/mukgeom/ja/04-enchant-bless-jump.mp4, start: 2.5, end: 4.7}
     voice: {ko: "근데 운 좋으면 한 번에 플러스 이!", en: "But sometimes you jump two levels!", ja: "でも運がよければ一気に+2！"}
     caption: {ko: "축복 제련석이면\n가끔 단번에 +2", en: "Blessed stone:\nsometimes +2 at once", ja: "祝福の精錬石なら\nたまに一気に+2"}
     highlight: ["+2"]
@@ -77,7 +96,10 @@ scenes:
     sfx: [ding@0.5]
 
   - dur: 2.2                       # 최종 보스 출현 (실제 녹화, 출현 시각은 당겨 촬영 → 난이도·타이밍 표현 금지)
-    bg: {video: ../../../captures/mukgeom/11-final-boss-appears.mp4, start: 1.0, end: 3.0}
+    bg:
+      ko: {video: ../../../captures/mukgeom/11-final-boss-appears.mp4, start: 1.0, end: 3.0}
+      en: {video: ../../../captures/mukgeom/en/11-final-boss-appears.mp4, start: 1.0, end: 3.0}
+      ja: {video: ../../../captures/mukgeom/ja/11-final-boss-appears.mp4, start: 1.0, end: 3.0}
     voice: {ko: "끝판왕 전대 천마도 나오고!", en: "Then the final boss shows up!", ja: "ラスボスの先代天魔も登場！"}
     caption: {ko: "끝판왕\n전대 천마의 잔영", en: "Final boss:\nThe Former Heavenly Demon", ja: "ラスボス\n先代天魔の残影"}
     pos_y: 1500
@@ -86,7 +108,10 @@ scenes:
     sfx: [alarm]
 
   - dur: 2.8                       # 마지막 일격 → 전설! 천마의 관
-    bg: {video: ../../../captures/mukgeom/12-final-boss-kill-legend.mp4, start: 4.8, end: 7.8}
+    bg:
+      ko: {video: ../../../captures/mukgeom/12-final-boss-kill-legend.mp4, start: 4.8, end: 7.8}
+      en: {video: ../../../captures/mukgeom/en/12-final-boss-kill-legend.mp4, start: 4.8, end: 7.8}
+      ja: {video: ../../../captures/mukgeom/ja/12-final-boss-kill-legend.mp4, start: 4.8, end: 7.8}
     voice: {ko: "잡으면 전설, 천마의 관!", en: "Beat it, and grab a legendary crown!", ja: "倒せば伝説、天魔の冠！"}
     caption: {ko: "잡으면\n전설 '천마의 관'", en: "Beat it:\nLEGENDARY crown", ja: "倒せば\n伝説「天魔の冠」"}
     highlight: ["전설", "LEGENDARY", "伝説"]
@@ -96,7 +121,10 @@ scenes:
     sfx: [boom@0.3, ding@2.3]
 
   - dur: 3.2                       # 엔드카드: 다운로드 안내만
-    bg: {image: ../../../captures/mukgeom/shots/15-final-boss-legend-crown.jpg, move: zoom_out, focus: [0.5, 0.4]}
+    bg:
+      ko: {image: ../../../captures/mukgeom/shots/15-final-boss-legend-crown.jpg, move: zoom_out, focus: [0.5, 0.4]}
+      en: {image: ../../../captures/mukgeom/en/shots/15-final-boss-legend-crown.jpg, move: zoom_out, focus: [0.5, 0.4]}
+      ja: {image: ../../../captures/mukgeom/ja/shots/15-final-boss-legend-crown.jpg, move: zoom_out, focus: [0.5, 0.4]}
     pos_y: 1080
     caption_style: {plate: true}
     voice: {ko: "묵검, 천마의 길. 구글 플레이에서 받아보세요!", en: "Mukgeom. Get it on Google Play!", ja: "墨剣、天魔の道。Google Playでどうぞ！"}
