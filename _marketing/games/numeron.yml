@@ -1,0 +1,63 @@
+# NUMERON — 마케팅용 "확인된 사실" 카드
+# 쇼츠 시나리오(short.yml)의 claims 는 여기 facts 의 id 만 쓸 수 있다. 없는 기능은 홍보하지 않는다.
+id: numeron
+name: {ko: "NUMERON", en: "NUMERON: Vector Survival", ja: "NUMERON"}   # 게임 안 이름은 영문 NUMERON 하나 (한글·일본어 표기 없음)
+status: released            # Google Play
+platform: android
+source_repo: numeron   # Mike-kor/numeron (읽기 전용으로만 참고)
+engine: Godot 4.x (세로 1080x1920 기준, 화면 비율 expand)
+version_checked: 1.9.3 (24), origin/master 5f933c0, 2026-12-04
+languages: [ko, en, ja, zh, es, ru, id, hi, fr, de, pt, vi, th, tr]   # 녹화는 ko/en/ja
+links:
+  play: https://play.google.com/store/apps/details?id=com.mikekor.numeron
+assets:
+  icon: assets/app-icons/numeron.png
+  captures: _marketing/captures/numeron/
+  facts_detail: _marketing/captures/numeron/game-facts.md
+
+facts:
+  - id: math-survival
+    text: 코어로 다가오는 숫자 도형을 이어 TARGET 을 만들면 네온 폭발 — 실시간 산수 서바이벌
+    source: README.md, main.gd, 녹화 03·06
+  - id: my-star
+    text: "처음 켜면 \"당신이 태어난 해는?\" — 그해 출발한 빛이 오늘 지구에 닿는 '내 별'을 찾아 준다 (예: 1990 → Denebola 35.9광년)"
+    source: MyStar.gd, LocalizationExtra MYSTAR_*, 녹화 01
+  - id: light-years-puzzle
+    text: "첫 퍼즐이 '올해 − 태어난 해 = 내 별까지 광년' (2026 − 1990 = 36)"
+    source: TutorialDirector.gd:333-353, 녹화 02
+  - id: chain-combo-fever
+    text: 숫자 두세 개를 이어 수식을 만들고, 연속으로 맞히면 콤보·피버(OVERDRIVE)
+    source: main.gd, 녹화 03·06·09
+  - id: dyson-sphere
+    text: 항성마다 수식을 채우면 다이슨 스피어 건설 완료, 다음 별로 워프
+    source: GalaxyManager.gd:244-250, 녹화 04
+  - id: real-stars
+    text: Sol, Proxima Centauri, Barnard's Star, Wolf 359 같은 실제 별을 따라 은하를 정복한다 (실제 별 155개, 그 뒤는 생성 항성)
+    source: data/real_stars_catalog.json, 녹화 05·06·08
+  - id: boss-every-5
+    text: 5번째 별마다 점령자 보스 — 격자를 부숴 탈환하고 이야기 한 장이 열린다
+    source: GalaxyManager.gd:20,40-43, 녹화 05·07
+  - id: endless-mode
+    text: 무한 모드 — 기록 갱신, 중간에 스킬 카드(체인 볼트·나노 쉴드 등) 고르기
+    source: Progression.gd:21-45, 녹화 09
+  - id: fair-targets
+    text: 필드 숫자로 만들 수 없는 TARGET 은 나오지 않는다
+    source: README.md 2-5, MathGenerator.gd
+  - id: languages
+    text: 14개 언어 (한·영·일·중 등), 처음엔 폰 언어를 따른다
+    source: LocalizationManager.gd:9, 1030-1039
+
+do_not_claim:
+  - 실제 별 10,000개 (실제 목록은 155개, 총 10,000은 생성 포함)
+  - 내 별 빛이 정확히 태어난 해에 출발 (가까운 별이면 '태어날 무렵')
+  - 그 별이 실제로 꺼지고 있다는 천문 사실 (게임 연출)
+  - 온라인 대전·전 세계 실시간 랭킹 (랭킹은 이 기기 기록)
+  - 완전 오프라인 / 광고 없음 / 전부 무료
+  - 녹화 속 점수·콤보 속도 (봇 플레이)
+  - 워프 화면·항성 정보 창까지 완전 번역 (워프 화면은 en/ja 에서 한국어, 별 설명은 ko 에서 영어)
+
+angles:
+  - {id: my-star, need: 자기 이야기·감성, hook: "태어난 해를 넣었더니… 내 별빛이 지금 지구에 도착했대"}
+  - {id: light-years, need: 놀라움, hook: "2026 − 1990 = 36. 내 나이가 곧 내 별까지 거리"}
+  - {id: math-explosion, need: 쾌감, hook: "구구단만 알면 은하를 터뜨린다"}
+  - {id: boss, need: 도전, hook: "다섯 번째 별마다 누군가 먼저 와 있었다"}
