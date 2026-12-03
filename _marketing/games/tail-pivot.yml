@@ -1,0 +1,57 @@
+# 말랑펫 — 마케팅용 "확인된 사실" 카드
+# 쇼츠 시나리오(short.yml)의 claims 는 여기 facts 의 id 만 쓸 수 있다. 없는 기능은 홍보하지 않는다.
+id: tail-pivot
+name: {ko: 말랑펫, en: Mallang Pet, ja: マルランペット}
+status: released            # Google Play
+platform: android
+source_repo: tail-pivot   # Mike-kor/tail-pivot (읽기 전용으로만 참고)
+engine: Godot 4.x (세로 720x1280)
+version_checked: 0.6.0 (18), origin/main 35f35c2, 2026-12-03
+links:
+  play: https://play.google.com/store/apps/details?id=com.mikekor.tailpivot
+assets:
+  icon: assets/app-icons/tail-pivot.png
+  captures: _marketing/captures/tail-pivot/
+  facts_detail: _marketing/captures/tail-pivot/game-facts.md
+
+facts:
+  - id: wordless-pet
+    text: 글을 몰라도 하는 유아용 말랑 고양이 펫 — 쓰다듬고, 간식 끌어다 먹이고, 옷 입히기
+    source: game-facts.md, 녹화 07·10
+  - id: wordless-story
+    text: "첫 실행 그림동화 「별이 된 엄마」 — 글 없이 11장면, 장면마다 아이가 톡 눌러야 넘어간다"
+    source: wordless_prologue.gd:4-21,40, 녹화 01·04·06
+  - id: connect-star
+    text: 손가락으로 별 다섯 점을 이으면 엄마별이 되고, 별씨앗이 아기 머리에 앉아 '나만의 별 색'이 정해진다 (8색 중 하나)
+    source: wordless_prologue.gd:63, star_magic.gd:9-18, 녹화 02·03
+  - id: circle-star-rain
+    text: 펫 둘레를 손가락으로 빙글빙글 돌리면 별비가 쏟아지고, 떨어지는 별을 톡톡 잡는다 (하루 3번)
+    source: star_rain_layer.gd, star_magic.gd:22-26, 녹화 06·08
+  - id: constellations
+    text: 잡은 별로 엄마별이 그려 둔 동물 별자리 8개를 밝힌다 (고양이·물고기·하트·토끼·새·곰·고래·엄마별)
+    source: star_magic.gd:34-51, 녹화 08·09
+  - id: dress-up
+    text: 모은 코인으로 모자·리본·왕관 같은 옷을 사 입힌다
+    source: game_catalog.gd:102-236, 녹화 10
+  - id: no-ads-accounts
+    text: 광고·분석·계정 없음, 인터넷 없이 된다
+    source: research (iap_bridge.gd:27-40, 네트워크 코드 없음)
+  - id: android-play
+    text: 안드로이드(Google Play) 앱
+    source: com.mikekor.tailpivot
+
+do_not_claim:
+  - 보석 상점·보상형 광고 (출시 빌드에서 작동 안 함)
+  - 진짜 AR
+  - 22개 언어 완전 번역 (전체 번역은 ko/en/ja/es/fr/th)
+  - 온라인 친구·멀티플레이 (친구 코드는 오프라인)
+  - 엔딩 / 이기고 지기
+  - 무지개·황금 별 보장 (8%·3% 확률)
+  - 별비 무제한 (하루 3번)
+  - 녹화 속 별 색·이름을 누구나 같게
+
+angles:
+  - {id: mama-star, need: 감동, hook: "이사 가며 버려진 엄마 고양이… 엄마는 별이 됐다"}
+  - {id: my-star-color, need: 자랑, hook: "너는 무슨 색 별 나왔어? 별 다섯 개 이으면 나만의 별 색"}
+  - {id: star-rain, need: 체험, hook: "펫 둘레를 빙글빙글 돌렸더니 별비가 쏟아졌다"}
+  - {id: toddler-wordless, need: 부모 안심, hook: "글 몰라도 혼자 하는 아기 펫 — 광고도 계정도 없음"}
