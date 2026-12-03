@@ -42,3 +42,27 @@
 - 42-battle-round1.jpg
 - 44-battle-score.jpg
 - 46-battle-verdict-gate.jpg
+
+## 언어별 판 (en/, ja/) — 새 다국어 버전 5ee40b7
+같은 파일 이름 (01, 02, 04, 08, 09, 11, 12 + shots/40-home-battle.jpg). 녹화: 세이브 없는 새 시작, 언어를 en / ja 로 고른 것과 같은 새 세이브(language.cfg), 로그인 "나중에", 공유 안 함, 엽전 지급 없음, 서버로 아무것도 안 보냄 (HTTP 요청 자체가 0건).
+입력: 이름 Emma (en) / ゆい (ja), 1995-05-15 양력, 미시(13:30–15:30), 남. 사주는 "더 파고들기" 한 번 뒤 "여기까지" — 위 ko 판과 같은 흐름.
+원본: 맥미니 `~/Movies/indang-shorts-capture/god-statistics/` en_5ee40b7.mp4 (660초) / ja_5ee40b7.mp4 (500초).
+
+**영어는 대사가 길어서 장면이 늦게 오고 클립도 길다.** 장면 내용(★ 순간)은 ko 판과 같은 자리.
+
+| 클립 | en 원본 구간 (길이) | ja 원본 구간 (길이) | 다른 점 |
+|---|---|---|---|
+| 01-prologue-grandpa-vs-mudang | 7–41.5 (34.5s) | 6–29 (23s) | 외국 손님 프롤로그: en "You flew all the way to Korea after one too many K-dramas", ja "韓ドラにハマって、とうとう韓国まで来てしまった". "사주가 지도면 신점은 오늘 날씨" 줄은 en 32초쯤 / ja 21초쯤 |
+| 02-name-birth-hour-hot-sun | 45–64.5 (19.5s) | 32–50 (18s) | 시 버튼이 Rat hour… / 子の刻…. 끝 "fiery Sun" / 「熱い太陽」 |
+| 04-saju-four-pillars | 96–127.5 (31.5s) | 74–99 (25s) | 네 기둥 글자는 같음 (乙未 丙午 辛巳 乙亥), 아래 설명만 번역 |
+| 08-ohbanggi-flags | 241–270.5 (29.5s) | 179–204 (25s) | 점수 "69 out of 100" / 「69点」 은 en 26초 · ja 22초쯤 |
+| 09-shrine-coins-charm | 346–404.5 (58.5s) | 258–302 (44s) | 엽전 100닢 고르는 순간 en 6초 / ja 5.6초 (클립 첫 장면은 "This year, watch your fire" / 「今年は火の用心」). 부적 勅令 財 en 46초 / ja 35초. 끝은 엽전 200닢 질문 |
+| 11-battle-saju-vs-shrine | 433.3–495.5 (62s) | 328.9–375 (46s) | 홈 "VS Halbae vs. Mudang face-off" / 「ハルベと巫堂の対決」 → 1라운드 돈 → 2라운드 사랑 시작 |
+| 12-battle-health-verdict | 553–594.5 (41.5s) | 407–437.5 (30.5s) | 4라운드 건강 사주 98 vs 신점 89 → 판정 앞 엽전 문 (en ₩5,500/month, ja 月5,500ウォン — 가격은 원화 그대로) |
+
+shots/40-home-battle.jpg: en 433.3초, ja 328.9초 (홈, 맞짱판 열린 화면).
+
+### 섞임 검사 (클립마다 12장씩 훑음)
+- 위 en/ja 클립 안에는 한글 없음.
+- ⚠️ 클립 밖: 신당 쌀 의식 화면 아래 안내 "눌러서 쌀을 뿌려라" 는 en/ja 에서도 한국어 (rite_canvas.gd:57). en 233–238초, ja 172–178초. 08 클립 바로 앞이라 안 들어감 — 더 앞을 쓰려면 이 구간 피할 것.
+- ⚠️ **ko 는 이번에 새로 안 찍음**: 5ee40b7 에서 언어를 ko 로 두면 대사·버튼 상당수가 영어로 나옴 (ko 번역표가 없어 Godot 기본 대체 언어 en 으로 감). 위 ko 클립·스크린샷은 이전 버전 4059114 녹화 그대로 둠.

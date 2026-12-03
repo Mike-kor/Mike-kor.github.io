@@ -5,8 +5,9 @@ name: {ko: 신과 통계, en: God & Statistics, ja: 神と統計}
 status: released            # Google Play
 platform: android
 source_repo: god-statistics   # Mike-kor/god-statistics (읽기 전용으로만 참고)
-engine: Godot 4.7 (세로 720x1280)
-version_checked: 0.6.5 (19), HEAD 4059114, 2026-12-03
+engine: Godot 4.7 (세로 720x1280 기준, 화면 비율 expand)
+languages: [ko, en, ja]   # loc.gd — 단 5ee40b7 의 ko 모드는 글 상당수가 영어로 나옴 (game-facts.md ⚠️)
+version_checked: origin/main 5ee40b7 (project.godot 표기 0.6.5 / 19 그대로, 다국어 커밋 얹힘), 2026-12-03  # 이전 4059114
 links:
   play: https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics
 assets:
@@ -43,15 +44,28 @@ facts:
     text: 처음 오면 엽전 300닢을 준다
     source: prologue_room.gd:53, 녹화 03 4초
   - id: korean-android
-    text: 한국어 안드로이드 앱 (Google Play)
+    text: 안드로이드 앱 (Google Play)
     source: export_presets.cfg
+  - id: three-languages
+    text: 한국어·영어·일본어로 볼 수 있다. 처음엔 폰 언어를 따르고 설정에서 바꿀 수 있다
+    source: loc.gd:25-37, app_root.gd:507-511 (5ee40b7 — 아직 출시 버전에 들어갔는지 확인 안 됨)
+  - id: foreign-guest
+    text: 영어·일본어로 하면 '서울 골목 점집을 찾아온 외국 손님'으로 맞아 준다 (프롤로그가 따로 있음)
+    source: 녹화 en/ja 01 (5ee40b7)
+  - id: foreign-clock
+    text: 외국 손님은 태어난 시각을 그 나라 시계 그대로 본다 (한국 서머타임 보정 안 함)
+    source: intake.gd:86, saju_engine.gd:327
 
 do_not_claim:
   - 완전 오프라인 (구글 로그인·쿠폰·공유·도전장 코드는 온라인)
   - 항상 같은 결과 (무작위 요소 있음)
   - 진짜 AI 점술 (정해진 대사 묶음 조합)
   - 글꼴이 기기 설정을 따라감
-  - 영어·일본어 등 다른 언어 지원
+  - 영어·일본어 다국어 버전이 이미 Play 에 나와 있다 (5ee40b7 은 출시 확인 안 됨 — 올라간 뒤에만)
+  - 한국어 화면이 지금 버전에서 멀쩡하다 (5ee40b7 ko 모드는 글이 영어로 섞임)
+  - 영어·일본어 화면 100% 번역 (신당 의식 안내 한 줄은 한국어)
+  - 한·영·일 말고 다른 언어
+  - 해외 가격·달러/엔 결제 (가격 글은 원화)
   - 공짜로 끝까지 (단계마다 엽전 100닢·광고 1편·구독 중 선택)
   - 녹화 속 점수(69점, 사주 98 vs 신점 90, 건강 89)를 누구나 받는 결과처럼
   - 맞짱판 최종 판정 장면 (녹화에선 엽전이 떨어져 못 봄)
