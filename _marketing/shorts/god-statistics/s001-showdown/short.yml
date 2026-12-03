@@ -1,11 +1,11 @@
 # 신과 통계 쇼츠 #1 — "사주 할배 vs 신점 무당, 누가 더 잘 맞히나 맞짱" (욕구 축: 웃음·호기심 / 각도 grandpa-vs-mudang + hot-sun + samjae)
-# 언어: ko 만 만든다 (게임 화면이 한국어뿐 — 설명 언어와 화면 언어가 맞아야 함, 2026-12-03 대표). 렌더는 --langs ko
+# 언어: ko/en/ja. ko 화면은 4059114(한국어판) 녹화, en/ja 화면은 5ee40b7 다국어판을 그 나라 말로 다시 찍음 (2026-12-03). 설명 언어 = 게임 화면 언어
 # 화면은 전부 실제 앱 녹화(새 시작, 로그인 안 함, 엽전 지급 없음). 녹화 속 점수는 이 한 판 결과 — 일반화 금지.
-# 맞짱 최종 판정은 녹화에 없다 → "누가 이길까?"로 끝내고 결과를 말하지 않는다. 앱은 한국어 전용 → en/ja 표기.
+# 맞짱 최종 판정은 결과를 말하지 않고 "누가 이길까?"로 끝낸다. en/ja는 외국 손님 프롤로그(foreign-guest)를 훅으로 쓴다.
 id: gs-s001-showdown
 game: god-statistics
 angle: grandpa-vs-mudang
-claims: [two-fortune-tellers, grandpa-vs-mudang-line, one-word-type, four-pillars, shrine-rituals, charms, battle, newyear-2027, korean-android]
+claims: [two-fortune-tellers, grandpa-vs-mudang-line, one-word-type, four-pillars, shrine-rituals, charms, battle, newyear-2027, korean-android, three-languages, foreign-guest]
 bgm: {synth: fantasy, bpm: 120, volume: 0.8}
 voice_dir: voice
 voice_style:
@@ -15,9 +15,12 @@ voice_style:
 
 scenes:
   - dur: 2.6                       # 0~2초 훅: 할배와 무당이 티격태격 "어허! 할배는 빠지시오!"
-    bg: {video: ../../../captures/god-statistics/01-prologue-grandpa-vs-mudang.mp4, start: 6.2, end: 9.2}
-    voice: {ko: "사주 할배랑 신점 무당이, 한판 붙었어요!", en: "A fortune-telling grandpa and a shaman... are fighting it out!", ja: "四柱推命のじいちゃんと巫女さんが、ガチ対決！"}
-    caption: {ko: "사주 할배 vs 신점 무당\n누가 더 잘 맞힐까?", en: "Fortune grandpa vs shaman\nWho reads you better?", ja: "四柱じいちゃん vs 巫女\nどっちが当たる？"}
+    bg:
+      ko: {video: ../../../captures/god-statistics/01-prologue-grandpa-vs-mudang.mp4, start: 6.2, end: 9.2}
+      en: {video: ../../../captures/god-statistics/en/01-prologue-grandpa-vs-mudang.mp4, start: 7.5, end: 10.5}
+      ja: {video: ../../../captures/god-statistics/ja/01-prologue-grandpa-vs-mudang.mp4, start: 4.0, end: 7.0}
+    voice: {ko: "사주 할배랑 신점 무당이, 한판 붙었어요!", en: "I flew to Korea for a fortune reading... and walked into a fight!", ja: "韓国で占いに来たら、いきなりケンカが始まった！"}
+    caption: {ko: "사주 할배 vs 신점 무당\n누가 더 잘 맞힐까?", en: "Saju grandpa vs shaman\nWho reads you better?", ja: "四柱じいちゃん vs 巫堂\nどっちが当たる？"}
     highlight: ["vs"]
     pos_y: 330
     caption_style: {plate: true}
@@ -26,9 +29,12 @@ scenes:
     thumb_at: 1.0
 
   - dur: 2.5
-    bg: {video: ../../../captures/god-statistics/01-prologue-grandpa-vs-mudang.mp4, start: 17.6, end: 21.0}
-    voice: {ko: "사주가 지도면, 신점은 오늘 날씨래요!", en: "She says: astrology's the map, but I'm today's weather!", ja: "「四柱が地図なら、神占いは今日の天気！」だって"}
-    caption: {ko: "\"사주가 지도면\n신점은 오늘 날씨요!\"", en: "\"Astrology's the map,\nI'm today's WEATHER!\"", ja: "「四柱が地図なら\n神占は今日の天気！」"}
+    bg:
+      ko: {video: ../../../captures/god-statistics/01-prologue-grandpa-vs-mudang.mp4, start: 17.6, end: 21.0}
+      en: {video: ../../../captures/god-statistics/en/01-prologue-grandpa-vs-mudang.mp4, start: 30.5, end: 33.5}
+      ja: {video: ../../../captures/god-statistics/ja/01-prologue-grandpa-vs-mudang.mp4, start: 19.5, end: 22.5}
+    voice: {ko: "사주가 지도면, 신점은 오늘 날씨래요!", en: "She says: saju is the map, but I'm today's weather!", ja: "「四柱が地図なら、神占いは今日の天気！」だって"}
+    caption: {ko: "\"사주가 지도면\n신점은 오늘 날씨요!\"", en: "\"Saju is the map,\nI'm today's WEATHER!\"", ja: "「四柱が地図なら\n神占は今日の天気！」"}
     highlight: ["오늘 날씨", "WEATHER", "今日の天気"]
     pos_y: 330
     caption_style: {plate: true}
@@ -36,17 +42,23 @@ scenes:
     sfx: [pop]
 
   - dur: 2.4
-    bg: {video: ../../../captures/god-statistics/02-name-birth-hour-hot-sun.mp4, start: 15.8, end: 18.8}
-    voice: {ko: "생일 넣었더니, 자네는 뜨거운 태양일세!", en: "Enter your birthday: You, my friend, are a blazing sun!", ja: "誕生日を入れたら、「君は燃える太陽じゃ！」"}
-    caption: {ko: "생일 넣었더니\n\"자네는 뜨거운 태양\"", en: "Birthday in…\n\"You're a BLAZING SUN\"", ja: "誕生日を入れたら\n「君は燃える太陽」"}
-    highlight: ["뜨거운 태양", "BLAZING SUN", "燃える太陽"]
+    bg:
+      ko: {video: ../../../captures/god-statistics/02-name-birth-hour-hot-sun.mp4, start: 15.8, end: 18.8}
+      en: {video: ../../../captures/god-statistics/en/02-name-birth-hour-hot-sun.mp4, start: 15.6, end: 19.4}
+      ja: {video: ../../../captures/god-statistics/ja/02-name-birth-hour-hot-sun.mp4, start: 13.6, end: 17.4}
+    voice: {ko: "생일 넣었더니, 자네는 뜨거운 태양일세!", en: "I entered my birthday. Grandpa says: you're a fiery Sun!", ja: "誕生日を入れたら、「おぬしは熱い太陽じゃ！」"}
+    caption: {ko: "생일 넣었더니\n\"자네는 뜨거운 태양\"", en: "Birthday in...\n\"You're a FIERY SUN\"", ja: "誕生日を入れたら\n「おぬしは熱い太陽」"}
+    highlight: ["뜨거운 태양", "FIERY SUN", "熱い太陽"]
     pos_y: 330
     caption_style: {plate: true}
     hide_brand: true
     sfx: [ding@0.8]
 
   - dur: 2.2
-    bg: {video: ../../../captures/god-statistics/04-saju-four-pillars.mp4, start: 16.2, end: 19.2}
+    bg:
+      ko: {video: ../../../captures/god-statistics/04-saju-four-pillars.mp4, start: 16.2, end: 19.2}
+      en: {video: ../../../captures/god-statistics/en/04-saju-four-pillars.mp4, start: 23.0, end: 26.2}
+      ja: {video: ../../../captures/god-statistics/ja/04-saju-four-pillars.mp4, start: 19.4, end: 22.6}
     voice: {ko: "할배는 사주 네 기둥을 쫙 펼치고,", en: "Grandpa lays out your four pillars,", ja: "じいちゃんは四柱をズラッと並べて、"}
     caption: {ko: "할배: 사주 네 기둥", en: "Grandpa: the four pillars", ja: "じいちゃん：四柱"}
     pos_y: 330
@@ -55,35 +67,47 @@ scenes:
     sfx: [pop, pop@0.3, pop@0.6, pop@0.9]
 
   - dur: 2.2
-    bg: {video: ../../../captures/god-statistics/08-ohbanggi-flags.mp4, start: 3.4, end: 6.6}
-    voice: {ko: "무당은 깃발을 뽑으래요!", en: "the shaman makes you pull a flag!", ja: "巫女さんは旗を引けって！"}
-    caption: {ko: "무당: 오방기 뽑기", en: "Shaman: pick a flag", ja: "巫女：五方旗を引く"}
+    bg:
+      ko: {video: ../../../captures/god-statistics/08-ohbanggi-flags.mp4, start: 3.4, end: 6.6}
+      en: {video: ../../../captures/god-statistics/en/08-ohbanggi-flags.mp4, start: 3.4, end: 6.6}
+      ja: {video: ../../../captures/god-statistics/ja/08-ohbanggi-flags.mp4, start: 4.4, end: 7.6}
+    voice: {ko: "무당은 깃발을 뽑으래요!", en: "the shaman makes you pull a flag!", ja: "巫堂さんは旗を引けって！"}
+    caption: {ko: "무당: 오방기 뽑기", en: "Shaman: pick a flag", ja: "巫堂：五方旗を引く"}
     pos_y: 330
     caption_style: {plate: true}
     hide_brand: true
     sfx: [whoosh]
 
   - dur: 2.4
-    bg: {video: ../../../captures/god-statistics/09-shrine-coins-charm.mp4, start: 17.2, end: 20.4}
-    voice: {ko: "그러더니, 너 이천이십칠 년 날삼재다!", en: "Then: You! Bad luck year in twenty twenty-seven!", ja: "そして、「お前、2027年は厄年だ！」"}
-    caption: {ko: "\"너, 2027년\n날삼재다!\"", en: "\"YOU! 2027 is your\nbad-luck year!\"", ja: "「お前、2027年は\n厄年だ！」"}
-    highlight: ["날삼재", "bad-luck", "厄年"]
+    bg:
+      ko: {video: ../../../captures/god-statistics/09-shrine-coins-charm.mp4, start: 17.2, end: 20.4}
+      en: {video: ../../../captures/god-statistics/en/09-shrine-coins-charm.mp4, start: 21.5, end: 24.5}
+      ja: {video: ../../../captures/god-statistics/ja/09-shrine-coins-charm.mp4, start: 15.5, end: 18.5}
+    voice: {ko: "그러더니, 너 이천이십칠 년 날삼재다!", en: "Then: twenty twenty-seven is your samjae! Three bad-luck years!", ja: "そして、「あんた、2027年は三災だよ！」"}
+    caption: {ko: "\"너, 2027년\n날삼재다!\"", en: "\"2027 is your\nSAMJAE!\"", ja: "「2027年は\n三災だよ！」"}
+    highlight: ["날삼재", "SAMJAE", "三災"]
     pos_y: 330
     caption_style: {plate: true}
     hide_brand: true
     sfx: [alarm]
 
   - dur: 2.2
-    bg: {video: ../../../captures/god-statistics/09-shrine-coins-charm.mp4, start: 36.2, end: 39.4}
-    voice: {ko: "부적까지 써줘요!", en: "and writes you a charm!", ja: "お札まで書いてくれる！"}
-    caption: {ko: "부적까지\n받았음", en: "Got a CHARM\ntoo", ja: "お札まで\nもらった"}
+    bg:
+      ko: {video: ../../../captures/god-statistics/09-shrine-coins-charm.mp4, start: 36.2, end: 39.4}
+      en: {video: ../../../captures/god-statistics/en/09-shrine-coins-charm.mp4, start: 45.5, end: 48.7}
+      ja: {video: ../../../captures/god-statistics/ja/09-shrine-coins-charm.mp4, start: 35.2, end: 38.4}
+    voice: {ko: "부적까지 써줘요!", en: "and draws you a lucky charm!", ja: "お札まで書いてくれる！"}
+    caption: {ko: "부적까지\n받았음", en: "Got a lucky\nCHARM too", ja: "お札まで\nもらった"}
     pos_y: 330
     caption_style: {plate: true}
     hide_brand: true
     sfx: [ding@0.3]
 
   - dur: 2.4
-    bg: {video: ../../../captures/god-statistics/11-battle-saju-vs-shrine.mp4, start: 21.4, end: 24.6}
+    bg:
+      ko: {video: ../../../captures/god-statistics/11-battle-saju-vs-shrine.mp4, start: 21.4, end: 24.6}
+      en: {video: ../../../captures/god-statistics/en/11-battle-saju-vs-shrine.mp4, start: 18.0, end: 21.2}
+      ja: {video: ../../../captures/god-statistics/ja/11-battle-saju-vs-shrine.mp4, start: 13.6, end: 16.8}
     voice: {ko: "돈, 사랑, 일, 건강! 점수로 맞짱!", en: "Money, love, work, health. Scored head to head!", ja: "お金、恋、仕事、健康！点数で対決！"}
     caption: {ko: "돈·사랑·일·건강\n점수로 맞짱!", en: "Money·Love·Work·Health\nscore battle!", ja: "お金・恋・仕事・健康\n点数で対決！"}
     highlight: ["맞짱", "battle", "対決"]
@@ -93,7 +117,10 @@ scenes:
     sfx: [boom@0.3]
 
   - dur: 2.4
-    bg: {video: ../../../captures/god-statistics/12-battle-health-verdict.mp4, start: 23.0, end: 26.4}
+    bg:
+      ko: {video: ../../../captures/god-statistics/12-battle-health-verdict.mp4, start: 23.0, end: 26.4}
+      en: {video: ../../../captures/god-statistics/en/12-battle-health-verdict.mp4, start: 33.6, end: 37.0}
+      ja: {video: ../../../captures/god-statistics/ja/12-battle-health-verdict.mp4, start: 23.6, end: 27.0}
     voice: {ko: "과연 최종 승자는 누구일까요?", en: "So who wins in the end?", ja: "最後に勝つのは、どっち？"}
     caption: {ko: "최종 승자는?", en: "Who wins?", ja: "最終勝者は？"}
     pos_y: 330
@@ -102,23 +129,26 @@ scenes:
     sfx: [whoosh]
 
   - dur: 3.0                       # 엔드카드: 다운로드 안내만
-    bg: {image: ../../../captures/god-statistics/shots/40-home-battle.jpg, move: zoom_in, focus: [0.5, 0.4]}
+    bg:
+      ko: {image: ../../../captures/god-statistics/shots/40-home-battle.jpg, move: zoom_in, focus: [0.5, 0.4]}
+      en: {image: ../../../captures/god-statistics/en/shots/40-home-battle.jpg, move: zoom_in, focus: [0.5, 0.4]}
+      ja: {image: ../../../captures/god-statistics/ja/shots/40-home-battle.jpg, move: zoom_in, focus: [0.5, 0.4]}
     pos_y: 1080
     caption_style: {plate: true}
     voice: {ko: "신과 통계! 구글 플레이에서 직접 확인해 보세요!", en: "God and Statistics. Find out on Google Play!", ja: "神と統計！Google Playで確かめて！"}
     caption: {ko: "신과 통계\n구글 플레이에서!", en: "God & Statistics\nGet it on Google Play", ja: "神と統計\nGoogle Playで！"}
-    sub: {ko: "사주 vs 신점 운세 앱 · 2027 신년운세", en: "Korean fortune-telling app · Android · Korean only", ja: "韓国の占いアプリ · Android · 韓国語のみ"}
+    sub: {ko: "사주 vs 신점 운세 앱 · 2027 신년운세", en: "Korean saju & shaman fortunes · Android", ja: "韓国の四柱推命と神占い · Android"}
     cta: {ko: "Google Play  신과 통계", en: "Google Play  God & Statistics", ja: "Google Play · 神と統計"}
     hide_brand: true
     sfx: [ding]
 
 upload:
   youtube:
-    title: {ko: "사주 할배 vs 신점 무당, 누가 더 잘 맞히나 맞짱 #신과통계", en: "Fortune grandpa vs shaman: who reads you better? #fortunetelling", ja: "四柱じいちゃん vs 巫女、どっちが当たる？ #占い"}
-    text: {ko: "사주와 신점을 맞붙이는 운세 앱 '신과 통계' · 2027 정미년 신년운세\nGoogle Play에서 받기 👉 {link}", en: "A Korean fortune-telling app where astrology and a shaman go head to head (Android, Korean-language)\nGet it on Google Play 👉 {link}", ja: "四柱推命と神占いが対決する韓国の占いアプリ（Android・韓国語）\nGoogle Playで 👉 {link}"}
+    title: {ko: "사주 할배 vs 신점 무당, 누가 더 잘 맞히나 맞짱 #신과통계", en: "Saju grandpa vs shaman: who reads you better? #fortunetelling", ja: "四柱じいちゃん vs 巫堂、どっちが当たる？ #占い"}
+    text: {ko: "사주와 신점을 맞붙이는 운세 앱 '신과 통계' · 2027 정미년 신년운세\nGoogle Play에서 받기 👉 {link}", en: "A Korean fortune-telling app where a saju grandpa and a shaman go head to head (Android, English supported)\nGet it on Google Play 👉 {link}", ja: "四柱推命と神占いが対決する韓国の占いアプリ（Android・日本語対応）\nGoogle Playで 👉 {link}"}
     tags: {ko: "#신과통계 #사주 #신점 #2027신년운세 #shorts", en: "#fortunetelling #saju #korean #androidapp #shorts", ja: "#占い #四柱推命 #韓国 #androidアプリ #shorts"}
   instagram:
-    text: {ko: "사주 할배 vs 신점 무당, 누가 더 잘 맞힐까?\n신과 통계 (Android) · 프로필 링크에서 받기", en: "Fortune grandpa vs shaman: who's right?\nGod & Statistics (Android, Korean) · link in bio", ja: "四柱じいちゃん vs 巫女、どっちが当たる？\n神と統計（Android・韓国語）・プロフィールのリンクから"}
+    text: {ko: "사주 할배 vs 신점 무당, 누가 더 잘 맞힐까?\n신과 통계 (Android) · 프로필 링크에서 받기", en: "Saju grandpa vs shaman: who's right?\nGod & Statistics (Android) · link in bio", ja: "四柱じいちゃん vs 巫堂、どっちが当たる？\n神と統計（Android・日本語対応）・プロフィールのリンクから"}
     tags: {ko: "#신과통계 #사주 #신점 #운세", en: "#fortunetelling #saju #korean", ja: "#占い #四柱推命 #韓国"}
   tiktok:
     text: {ko: "사주 vs 신점 맞짱, 누가 이김? #신과통계", en: "Astrology vs shaman, who wins? #fortunetelling", ja: "四柱 vs 神占、どっちが勝つ？ #占い"}
