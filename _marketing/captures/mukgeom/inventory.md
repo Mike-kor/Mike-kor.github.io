@@ -209,5 +209,8 @@
   - 05: 천마 강림이 ko 와 같은 5.9 근처 ("Heavenly Demon Realm · THE HEAVENLY DEMON DESCENDS" / "天魔の境地 · 天魔降臨"). 그 뒤 싸우는 적이 다르다 (en 교룡 혈족 전사, ja 화염 이무기).
   - 11: 보스 출현 1.2 근처 ("Field boss appears!" / "フィールドボス出現！"). 그 뒤 전투 숫자는 다르다.
   - 12: 전설 드랍이 en ≈6.0, ja ≈6.9 (ko 7.1–7.8). "Legendary! Heavenly Demon's Crown" / "伝説! 天魔の冠".
+  - 09: 본 대본(17분)은 전투 난수 때문에 장면 순서가 ko 와 다르다. 화염곡 구간에서 같은 흐름(연속 무쌍 → LEVEL UP Lv25)을 골랐다.
+    - en (원본 483–518초): ★11 "Golden beast!" · 15–19 "39–42 in a row — Unstoppable!" · ★25 "LEVEL UP! Lv 25" + "49 in a row".
+    - ja (원본 497–532초): 3 "墨魂覚醒！" · 12 "墨魂覚醒！" · ★19.5 "LEVEL UP! Lv 25" + "54連続 無双！". ⚠️ ja 판에는 황금 요괴가 이 구간에 안 나왔다 (난수).
   - shots/02-simgeom.jpg, shots/15-final-boss-legend-crown.jpg 는 같은 순간을 en/ja 녹화에서 뽑았다.
 - 원본: 맥미니 `~/Movies/indang-shorts-capture/mukgeom/source/` 의 `*_en.mp4`, `*_ja.mp4` (432×768, crf 12).
