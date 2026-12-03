@@ -14,7 +14,10 @@ voice_style:
 
 scenes:
   - dur: 2.8                       # 0~2초 훅: 이삿짐 트럭, 상자째 남겨진 엄마 고양이
-    bg: {video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4, start: 6.0, end: 9.2}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4, start: 6.0, end: 9.2}
+      en: {video: ../../../captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4, start: 6.0, end: 9.2}
+      ja: {video: ../../../captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4, start: 6.0, end: 9.2}
     voice: {ko: "이사 가는 날, 엄마 고양이만 두고 갔대요…", en: "On moving day... they left the mama cat behind.", ja: "引っ越しの日、ママ猫だけ置いていかれたの…"}
     caption: {ko: "이사 가는 날\n엄마 고양이만 남겨졌다", en: "Moving day…\nmama cat was LEFT BEHIND", ja: "引っ越しの日\nママ猫だけ置き去りに"}
     highlight: ["남겨졌다", "LEFT BEHIND", "置き去り"]
@@ -25,7 +28,10 @@ scenes:
     thumb_at: 1.5
 
   - dur: 2.2
-    bg: {video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4, start: 10.4, end: 13.0}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4, start: 10.4, end: 13.0}
+      en: {video: ../../../captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4, start: 10.4, end: 13.0}
+      ja: {video: ../../../captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4, start: 10.4, end: 13.0}
     voice: {ko: "비 오는 밤, 혼자서,", en: "Alone, on a rainy night,", ja: "雨の夜、ひとりぼっちで、"}
     caption: {ko: "비 오는 밤\n혼자", en: "A rainy night,\nall alone", ja: "雨の夜\nひとりぼっち"}
     pos_y: 330
@@ -33,7 +39,10 @@ scenes:
     hide_brand: true
 
   - dur: 2.4
-    bg: {video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4, start: 21.6, end: 24.8}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4, start: 21.6, end: 24.8}
+      en: {video: ../../../captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4, start: 21.6, end: 24.8}
+      ja: {video: ../../../captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4, start: 21.6, end: 24.8}
     voice: {ko: "상자 안에서 아기가 태어났어요!", en: "a baby kitten was born in the box!", ja: "箱の中で赤ちゃんが生まれたよ！"}
     caption: {ko: "상자 안에서\n아기 탄생", en: "A baby is born\nin the box", ja: "箱の中で\n赤ちゃん誕生"}
     pos_y: 330
@@ -42,7 +51,10 @@ scenes:
     sfx: [ding@0.6]
 
   - dur: 2.6
-    bg: {video: ../../../captures/tail-pivot/02-connect-star-mama-star-lilac.mp4, start: 1.8, end: 6.4, speed: 1.6}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/02-connect-star-mama-star-lilac.mp4, start: 1.8, end: 6.4, speed: 1.6}
+      en: {video: ../../../captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4, start: 1.8, end: 6.4, speed: 1.6}
+      ja: {video: ../../../captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4, start: 1.8, end: 6.4, speed: 1.6}
     voice: {ko: "별 다섯 개를 이으면, 엄마는 별이 돼요.", en: "Connect five stars, and mama becomes a star.", ja: "星を五つつなぐと、ママはお星さまに。"}
     caption: {ko: "손가락으로 별 다섯 개\n엄마는 별이 됐다", en: "Connect 5 stars…\nmama becomes a STAR", ja: "指で星を5つ\nママはお星さまに"}
     highlight: ["별이 됐다", "STAR", "お星さま"]
@@ -52,7 +64,10 @@ scenes:
     sfx: [pop, pop@0.5, pop@1.0, pop@1.5, ding@2.0]
 
   - dur: 2.4
-    bg: {video: ../../../captures/tail-pivot/02-connect-star-mama-star-lilac.mp4, start: 10.6, end: 13.6}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/02-connect-star-mama-star-lilac.mp4, start: 10.6, end: 13.6}
+      en: {video: ../../../captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4, start: 10.6, end: 13.6}
+      ja: {video: ../../../captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4, start: 10.6, end: 13.6}
     voice: {ko: "아기 머리에, 나만의 별 색이 딱!", en: "And the baby gets its very own star color!", ja: "赤ちゃんの頭に、自分だけの星の色がポン！"}
     caption: {ko: "나만의 별 색\n너는 무슨 색?", en: "Your own star color…\nwhat's yours?", ja: "自分だけの星の色\nきみは何色？"}
     highlight: ["무슨 색", "what's yours", "何色"]
@@ -62,7 +77,10 @@ scenes:
     sfx: [ding@0.4]
 
   - dur: 2.0
-    bg: {video: ../../../captures/tail-pivot/04-umbrella-blanket-milk.mp4, start: 5.2, end: 7.6}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/04-umbrella-blanket-milk.mp4, start: 5.2, end: 7.6}
+      en: {video: ../../../captures/tail-pivot/en/04-umbrella-blanket-milk.mp4, start: 5.2, end: 7.6}
+      ja: {video: ../../../captures/tail-pivot/ja/04-umbrella-blanket-milk.mp4, start: 5.2, end: 7.6}
     voice: {ko: "우산도 씌워 주고,", en: "Give it an umbrella,", ja: "傘をさしてあげて、"}
     caption: {ko: "우산 씌워 주기", en: "Umbrella for baby", ja: "傘をさしてあげる"}
     pos_y: 330
@@ -71,7 +89,10 @@ scenes:
     sfx: [pop]
 
   - dur: 2.6
-    bg: {video: ../../../captures/tail-pivot/08-circle-pet-star-rain-card.mp4, start: 0.6, end: 4.2}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/08-circle-pet-star-rain-card.mp4, start: 0.6, end: 4.2}
+      en: {video: ../../../captures/tail-pivot/en/08-circle-pet-star-rain-card.mp4, start: 0.6, end: 4.2}
+      ja: {video: ../../../captures/tail-pivot/ja/08-circle-pet-star-rain-card.mp4, start: 0.6, end: 4.2}
     voice: {ko: "빙글빙글 돌리면, 별비가 쏟아져요!", en: "Draw circles around it, and stars rain down!", ja: "くるくる回すと、星の雨が降ってくる！"}
     caption: {ko: "펫 둘레 빙글빙글\n별비가 쏟아짐", en: "Circle the pet…\nit RAINS STARS", ja: "ペットのまわりをくるくる\n星の雨"}
     highlight: ["별비", "RAINS STARS", "星の雨"]
@@ -81,7 +102,10 @@ scenes:
     sfx: [whoosh, ding@1.0, ding@1.6]
 
   - dur: 2.4
-    bg: {video: ../../../captures/tail-pivot/09-cat-constellation-complete.mp4, start: 13.2, end: 16.0}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/09-cat-constellation-complete.mp4, start: 13.2, end: 16.0}
+      en: {video: ../../../captures/tail-pivot/en/09-cat-constellation-complete.mp4, start: 13.2, end: 16.0}
+      ja: {video: ../../../captures/tail-pivot/ja/09-cat-constellation-complete.mp4, start: 13.2, end: 16.0}
     voice: {ko: "모은 별로 고양이 별자리 완성!", en: "Collect them to light up a cat constellation!", ja: "集めた星で、ねこ座が完成！"}
     caption: {ko: "고양이 별자리\n완성!", en: "Cat constellation\nCOMPLETE", ja: "ねこ座\n完成！"}
     pos_y: 1640
@@ -90,7 +114,10 @@ scenes:
     sfx: [ding, boom@0.6]
 
   - dur: 2.2
-    bg: {video: ../../../captures/tail-pivot/10-wardrobe-crown.mp4, start: 21.6, end: 24.4}
+    bg:
+      ko: {video: ../../../captures/tail-pivot/10-wardrobe-crown.mp4, start: 21.6, end: 24.4}
+      en: {video: ../../../captures/tail-pivot/en/10-wardrobe-crown.mp4, start: 21.6, end: 24.4}
+      ja: {video: ../../../captures/tail-pivot/ja/10-wardrobe-crown.mp4, start: 21.6, end: 24.4}
     voice: {ko: "왕관까지 씌워 주면, 너무 귀엽죠?", en: "Add a little crown. So cute, right?", ja: "王冠もかぶせたら、かわいすぎ！"}
     caption: {ko: "왕관 쓴\n말랑펫", en: "Crowned\nMallang Pet", ja: "王冠の\nマルランペット"}
     pos_y: 330
@@ -99,7 +126,10 @@ scenes:
     sfx: [pop]
 
   - dur: 3.0                       # 엔드카드: 다운로드 안내만
-    bg: {image: ../../../captures/tail-pivot/shots/15-prologue-star-rain.jpg, move: zoom_in, focus: [0.5, 0.5]}
+    bg:
+      ko: {image: ../../../captures/tail-pivot/shots/15-prologue-star-rain.jpg, move: zoom_in, focus: [0.5, 0.5]}
+      en: {image: ../../../captures/tail-pivot/en/shots/15-prologue-star-rain.jpg, move: zoom_in, focus: [0.5, 0.5]}
+      ja: {image: ../../../captures/tail-pivot/ja/shots/15-prologue-star-rain.jpg, move: zoom_in, focus: [0.5, 0.5]}
     pos_y: 1080
     caption_style: {plate: true}
     voice: {ko: "말랑펫! 구글 플레이에서 만나요!", en: "Mallang Pet. Get it on Google Play!", ja: "マルランペット！Google Playでどうぞ！"}
