@@ -61,6 +61,8 @@ _marketing/
 모든 문구는 `{ko, en, ja}` 로 쓰면 언어별로 렌더됩니다.
 `bg` 도 `{ko: {video: …}, en: {video: …}, ja: {video: …}}` 로 쓰면 언어별 게임 화면(게임 안 언어로 녹화한 클립)을 씁니다. 빠진 언어는 ko 를 씁니다.
 
+`pipeline/lang_bg.py <short.yml>` 는 배경을 언어별(`captures/<게임>/en/`, `ja/`)로 나눠 준다(같은 파일 이름으로 재녹화했을 때).
+
 ## 음성
 
 내레이션은 맥미니의 Qwen3-TTS(VoiceDesign 1.7B, Apache-2.0)로 만듭니다.
