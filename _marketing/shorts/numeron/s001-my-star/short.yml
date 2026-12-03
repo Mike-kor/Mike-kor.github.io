@@ -1,0 +1,143 @@
+# NUMERON 쇼츠 #1 — "태어난 해를 넣었더니 내 별이 나왔다" (욕구 축: 자기 이야기·감성 → 쾌감 / 각도 my-star + light-years + math-explosion + boss)
+# 언어: ko/en/ja — 1.9.3 (5f933c0) 를 언어별로 녹화. 설명 언어 = 게임 화면 언어. en/ja 는 한국어 고정 화면(워프 카드·정복 패널) 앞뒤로 자름
+# 내 별: '태어날 무렵 출발한 빛' 정도로만 말하고, 실제로 별이 꺼진다는 천문 사실처럼 말하지 않는다 (게임 연출).
+# 점수·콤보 속도는 녹화 봇 플레이라 숫자를 말하지 않는다.
+id: nm-s001-my-star
+game: numeron
+angle: my-star
+claims: [my-star, light-years-puzzle, math-survival, chain-combo-fever, dyson-sphere, boss-every-5]
+bgm: {synth: fantasy, bpm: 120, volume: 0.8}
+voice_dir: voice
+voice_style:
+  ko: "밝고 상큼한 20대 여성 목소리. 처음엔 살짝 신비롭게 속삭이듯, 뒤로 갈수록 통통 튀게 신나서 말한다. 소리치지 않는다."
+  en: "Bright young woman. Starts a little hushed and wondering, then bubbly and excited. Not shouty."
+  ja: "明るい若い女性の声。最初は少し神秘的にささやくように、後半は弾むように楽しく。叫ばない。"
+
+scenes:
+  - dur: 2.6
+    bg:
+      ko: {video: ../../../captures/numeron/01-my-star-birth-year.mp4, start: 0.3, end: 3.3}
+      en: {video: ../../../captures/numeron/en/01-my-star-birth-year.mp4, start: 0.3, end: 3.3}
+      ja: {video: ../../../captures/numeron/ja/01-my-star-birth-year.mp4, start: 0.3, end: 3.3}
+    voice: {ko: "태어난 해를 넣었더니...", en: "I typed in the year I was born...", ja: "生まれた年を入れたら..."}
+    caption: {ko: "태어난 해를\n넣었더니...", en: "I entered my\nbirth year...", ja: "生まれた年を\n入れたら..."}
+    pos_y: 1440
+    caption_style: {plate: true}
+    sfx: [whoosh]
+
+  - dur: 2.4
+    bg:
+      ko: {video: ../../../captures/numeron/01-my-star-birth-year.mp4, start: 4.6, end: 7.6}
+      en: {video: ../../../captures/numeron/en/01-my-star-birth-year.mp4, start: 4.6, end: 7.6}
+      ja: {video: ../../../captures/numeron/ja/01-my-star-birth-year.mp4, start: 4.6, end: 7.6}
+    voice: {ko: "그해 출발한 별빛을 거슬러 날아가요!", en: "and flew back along that year's starlight!", ja: "その年に出発した星の光を、さかのぼって！"}
+    caption: {ko: "그해 출발한 별빛을\n거슬러 올라가면", en: "Chasing the light\nfrom that year", ja: "その年の星の光を\nさかのぼると"}
+    pos_y: 1400
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [whoosh@0.2]
+
+  - dur: 3.4
+    bg:
+      ko: {video: ../../../captures/numeron/01-my-star-birth-year.mp4, start: 8.0, end: 11.8}
+      en: {video: ../../../captures/numeron/en/01-my-star-birth-year.mp4, start: 8.0, end: 11.8}
+      ja: {video: ../../../captures/numeron/ja/01-my-star-birth-year.mp4, start: 8.0, end: 11.8}
+    voice: {ko: "내 별은 데네볼라, 35.9광년! 근데 그 빛이 꺼지고 있대요!", en: "My star: Denebola, 35.9 light years. But its light is fading!", ja: "私の星はデネボラ、35.9光年。でも、その光が消えかけてる！"}
+    caption: {ko: "내 별 Denebola\n근데 빛이 꺼지고 있대", en: "My star: Denebola\n...and it's FADING", ja: "私の星 Denebola\n光が消えかけてる！"}
+    highlight: ["꺼지고", "FADING", "消えかけてる"]
+    pos_y: 200
+    caption_style: {plate: true}
+    hide_brand: true
+    thumbnail: true
+    thumb_at: 1.2
+    sfx: [ding@0.2, alarm@1.6]
+
+  - dur: 3.2
+    bg:
+      ko: {video: ../../../captures/numeron/02-light-years-tutorial.mp4, start: 12.2, end: 16.0}
+      en: {video: ../../../captures/numeron/en/02-light-years-tutorial.mp4, start: 12.2, end: 16.0}
+      ja: {video: ../../../captures/numeron/ja/02-light-years-tutorial.mp4, start: 12.2, end: 16.0}
+    voice: {ko: "첫 문제가 2026 빼기 1990. 내 나이가 곧 내 별까지 거리!", en: "First puzzle: 2026 minus 1990. My age is the distance to my star!", ja: "最初の問題は2026ひく1990。私の年齢が、星までの距離！"}
+    caption: {ko: "2026 - 1990 = 36\n내 나이 = 별까지 거리", en: "2026 - 1990 = 36\nage = light years", ja: "2026 - 1990 = 36\n年齢 = 星までの距離"}
+    highlight: ["36"]
+    pos_y: 1250
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [pop, ding@1.2]
+
+  - dur: 2.4
+    bg:
+      ko: {video: ../../../captures/numeron/03-first-star-combo.mp4, start: 3.0, end: 6.4}
+      en: {video: ../../../captures/numeron/en/03-first-star-combo.mp4, start: 3.0, end: 6.4}
+      ja: {video: ../../../captures/numeron/ja/03-first-star-combo.mp4, start: 3.0, end: 6.4}
+    voice: {ko: "숫자를 이어서 타깃을 맞히면, 펑!", en: "Link numbers to hit the target. Boom!", ja: "数字をつないでターゲットを作ると、ドカン！"}
+    caption: {ko: "숫자 이어서\nTARGET 맞히면 펑!", en: "Link numbers,\nhit the TARGET!", ja: "数字をつないで\nTARGETを作れ！"}
+    highlight: ["TARGET"]
+    pos_y: 1450
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [pop@0.3, boom@1.4]
+
+  - dur: 2.2
+    bg:
+      ko: {video: ../../../captures/numeron/06-fever-wolf-359.mp4, start: 6.4, end: 9.4}
+      en: {video: ../../../captures/numeron/en/06-fever-wolf-359.mp4, start: 6.4, end: 9.4}
+      ja: {video: ../../../captures/numeron/ja/06-fever-wolf-359.mp4, start: 6.4, end: 9.4}
+    voice: {ko: "연속으로 맞히면 피버!", en: "Keep the streak going: fever!", ja: "連続正解でフィーバー！"}
+    caption: {ko: "연속 정답\n피버 폭발!", en: "Streak it\nFEVER!", ja: "連続正解で\nフィーバー！"}
+    highlight: ["피버", "FEVER", "フィーバー"]
+    pos_y: 1450
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [boom@0.4]
+
+  - dur: 2.4
+    bg:
+      ko: {video: ../../../captures/numeron/04-dyson-sphere-built.mp4, start: 0.6, end: 4.6}
+      en: {video: ../../../captures/numeron/en/04-dyson-sphere-built.mp4, start: 0.6, end: 4.6}
+      ja: {video: ../../../captures/numeron/ja/04-dyson-sphere-built.mp4, start: 0.6, end: 4.6}
+    voice: {ko: "별을 다 채우면 다이슨 스피어 완성!", en: "Fill the star and build a Dyson sphere!", ja: "星を埋めたら、ダイソン球の完成！"}
+    caption: {ko: "다이슨 스피어\n건설 완료!", en: "Dyson sphere\nCOMPLETE!", ja: "ダイソン球\n完成！"}
+    pos_y: 250
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [ding@0.5]
+
+  - dur: 2.8
+    bg:
+      ko: {video: ../../../captures/numeron/05-boss-barnards-star.mp4, start: 17.8, end: 20.8}
+      en: {video: ../../../captures/numeron/en/05-boss-barnards-star.mp4, start: 17.8, end: 20.8}
+      ja: {video: ../../../captures/numeron/ja/05-boss-barnards-star.mp4, start: 17.8, end: 20.8}
+    voice: {ko: "다섯 번째 별마다 보스가 먼저 와 있어요!", en: "Every fifth star, a boss got there first!", ja: "5番目の星ごとに、ボスが先に来ている！"}
+    caption: {ko: "5번째 별마다\n보스 등장!", en: "Every 5th star:\nBOSS!", ja: "5つ目の星ごとに\nボス出現！"}
+    highlight: ["보스", "BOSS", "ボス"]
+    pos_y: 1450
+    caption_style: {plate: true}
+    hide_brand: true
+    sfx: [alarm, boom@2.0]
+
+  - dur: 3.0
+    bg:
+      ko: {image: ../../../captures/numeron/shots/10-title-my-star.jpg, move: zoom_in, focus: [0.5, 0.4]}
+      en: {image: ../../../captures/numeron/en/shots/10-title-my-star.jpg, move: zoom_in, focus: [0.5, 0.4]}
+      ja: {image: ../../../captures/numeron/ja/shots/10-title-my-star.jpg, move: zoom_in, focus: [0.5, 0.4]}
+    voice: {ko: "뉴메론! 구글 플레이에서 내 별을 찾아보세요!", en: "NUMERON. Find your star on Google Play!", ja: "NUMERON！Google Playで、あなたの星を探して！"}
+    caption: {ko: "NUMERON\n구글 플레이에서!", en: "NUMERON\nGet it on Google Play", ja: "NUMERON\nGoogle Playで！"}
+    pos_y: 1080
+    caption_style: {plate: true}
+    sub: {ko: "숫자 퍼즐 서바이벌 · 내 별 찾기", en: "Math puzzle survival · find your star · Android", ja: "数字パズル・サバイバル · あなたの星 · Android"}
+    cta: {ko: "Google Play  NUMERON", en: "Google Play  NUMERON", ja: "Google Play · NUMERON"}
+    hide_brand: true
+    sfx: [ding]
+
+upload:
+  youtube:
+    title: {ko: "태어난 해를 넣었더니 내 별이 나왔다 #NUMERON", en: "I typed my birth year and found MY star #numeron", ja: "生まれた年を入れたら、私の星が見つかった #NUMERON"}
+    text: {ko: "태어난 해의 별빛을 찾아 떠나는 숫자 퍼즐 서바이벌 'NUMERON'\nGoogle Play에서 받기 👉 {link}", en: "A math puzzle survival game that starts with the star whose light left when you were born (Android)\nGet it on Google Play 👉 {link}", ja: "生まれた年の星の光を追いかける数字パズル・サバイバル「NUMERON」（Android・日本語対応）\nGoogle Playで 👉 {link}"}
+    tags: {ko: "#NUMERON #숫자퍼즐 #내별찾기 #모바일게임 #shorts", en: "#numeron #mathgame #puzzlegame #androidgame #shorts", ja: "#NUMERON #パズルゲーム #計算ゲーム #スマホゲーム #shorts"}
+  instagram:
+    text: {ko: "태어난 해를 넣었더니 내 별이 나왔다\nNUMERON (Android) · 프로필 링크에서 받기", en: "I typed my birth year and found my star\nNUMERON (Android) · link in bio", ja: "生まれた年を入れたら、私の星が見つかった\nNUMERON（Android）・プロフィールのリンクから"}
+    tags: {ko: "#NUMERON #숫자퍼즐 #모바일게임", en: "#numeron #mathgame #puzzlegame", ja: "#NUMERON #パズルゲーム #スマホゲーム"}
+  tiktok:
+    text: {ko: "태어난 해 넣으면 내 별이 나옴 #NUMERON", en: "Your birth year = your star? #numeron", ja: "生まれた年で自分の星がわかる #NUMERON"}
+    tags: {ko: "#숫자퍼즐 #게임", en: "#mathgame #gaming", ja: "#パズル #ゲーム"}
