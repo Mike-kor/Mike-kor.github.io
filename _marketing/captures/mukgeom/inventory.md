@@ -197,3 +197,17 @@
 | 13-saga-silver-mask.jpg | 10 · 1.5초 | 사연 「은빛 가면의 끝」 붉은 달과 은빛 가면 |
 | 14-final-boss-appears.jpg | 11 · 1.6초 | **"필드 보스 출현!"** 전대 천마의 잔영, 로그 "왕좌가 무너지고 시간이 멈춘다…" |
 | 15-final-boss-legend-crown.jpg | 12 · 7.3초 | **"전설! 천마의 관"** (최종 보스 처치 직후) |
+
+## 영어·일본어 판 (en/, ja/)
+같은 파일 이름 (01, 03, 04, 05, 09, 11, 12 + shots/02-simgeom.jpg, shots/15-final-boss-legend-crown.jpg). 540×960, 게임 소리 포함(ko 와 같은 인코딩).
+- 녹화: ko 와 같은 복사본·드라이버·인자에 `lang=en` / `lang=ja` 를 더했다. 게임의 내장 캡처 대본(01·09)이 주인공 이름을 한국어("아린")로 만들어서, en/ja 녹화에서는 게임 자체 번역(Arin / アリン)으로 바꿔 보이게 했다 (복사본 드라이버). 서버는 캡처 모드라 부르지 않는다.
+- 11·12 천마고탑: 탑은 매일 21:00–21:40(한국 시각)만 열린다. 이번 녹화는 낮이라 세션 시계(`Session.now_unix`, 테스트용 고정값)를 21:02로 맞춰 들어갔다. ko 녹화는 실제 21:02에 찍었다.
+- 전투·제련은 난수라서 장면 순서가 조금씩 다르다. 아래는 ko 클립과 다른 점.
+  - 01: 같은 순간 같은 타임코드 (내장 대본, 시드 고정). "Heart Sword!" / "心剣!" 6.15–6.65.
+  - 03: en·ja 는 첫 시도에 바로 증발이 나왔다. 대장간 시트 → 부적 읽기 → 3.0 근처 파편 → "Refine failed… the gear evaporated" / "精錬失敗… 装備が蒸発した". 타임코드는 ko 와 ±0.5초.
+  - 04: 축복 섬광이 en ≈3.3, ja ≈3.7 (ko 3.0). "Blessed! +2 at once" / "祝福！一気に+2".
+  - 05: 천마 강림이 ko 와 같은 5.9 근처 ("Heavenly Demon Realm · THE HEAVENLY DEMON DESCENDS" / "天魔の境地 · 天魔降臨"). 그 뒤 싸우는 적이 다르다 (en 교룡 혈족 전사, ja 화염 이무기).
+  - 11: 보스 출현 1.2 근처 ("Field boss appears!" / "フィールドボス出現！"). 그 뒤 전투 숫자는 다르다.
+  - 12: 전설 드랍이 en ≈6.0, ja ≈6.9 (ko 7.1–7.8). "Legendary! Heavenly Demon's Crown" / "伝説! 天魔の冠".
+  - shots/02-simgeom.jpg, shots/15-final-boss-legend-crown.jpg 는 같은 순간을 en/ja 녹화에서 뽑았다.
+- 원본: 맥미니 `~/Movies/indang-shorts-capture/mukgeom/source/` 의 `*_en.mp4`, `*_ja.mp4` (432×768, crf 12).
