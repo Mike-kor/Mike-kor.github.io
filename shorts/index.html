@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111813">
+<title>게임 쇼츠 모음 | INDANG SOFT</title><meta name="description" content="INDANG SOFT Android 게임 유튜브 쇼츠 모음. 30초 영상으로 게임을 먼저 보고, 마음에 들면 Google Play에서 받으세요."><link rel="canonical" href="https://mike-kor.github.io/shorts/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="INDANG SOFT"><meta property="og:title" content="30초로 보는 게임들 | INDANG SOFT"><meta property="og:description" content="유튜브 쇼츠로 먼저 보고, 마음에 들면 받으세요."><meta property="og:url" content="https://mike-kor.github.io/shorts/"><meta property="og:image" content="https://i.ytimg.com/vi/-ZE6OAFLwpM/hqdefault.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/indang-succulent.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111813;color:#eef3ea;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+a{color:inherit}header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+.brand{display:flex;gap:8px;align-items:center;text-decoration:none}.brand img{width:28px}
+main{max-width:1100px;margin:0 auto;padding:10px 20px 60px}h1{font-size:clamp(28px,6vw,46px);margin:.2em 0}
+.eyebrow{letter-spacing:.15em;font-size:12px;opacity:.7}.lead{opacity:.8;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{background:#1b241d;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{position:relative;aspect-ratio:9/16;background:#26322a center/cover no-repeat;display:block}
+.thumb .play{position:absolute;inset:auto 12px 12px auto;background:#ff0033;color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;text-decoration:none}
+.soon .thumb{filter:grayscale(1) brightness(.5)}.soon .thumb::after{content:attr(data-soon);position:absolute;inset:0;display:grid;place-items:center;font-weight:700;font-size:18px}
+.body{padding:12px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}.body h2{font-size:16px;margin:0}
+.hook{font-size:13px;opacity:.75;margin:0;flex:1}.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs a{font-size:12px;border:1px solid #4b5c4f;border-radius:999px;padding:3px 9px;text-decoration:none}
+.soon .langs a{pointer-events:none;opacity:.4}.game{font-size:13px;font-weight:700;color:#b9f27c}
+footer{text-align:center;opacity:.6;font-size:12px;padding:30px}
+</style></head><body>
+<header><a class="brand" href="/"><img src="/assets/indang-succulent.svg" alt=""><span>INDANG <b>SOFT</b></span></a><a href="/#worlds">모든 게임 ↗</a></header>
+<main><p class="eyebrow">YOUTUBE SHORTS <i>·</i> ANDROID GAMES</p><h1>30초로 먼저 보고,<br>마음에 들면 받으세요.</h1><p class="lead">새 쇼츠는 매일 하나씩 공개됩니다. 공개 전 영상은 회색으로 보여요.</p>
+<div class="grid" id="grid"></div></main>
+<footer>INDANG SOFT · Android</footer>
+<script>
+// live: 공개 시각(KST). 이 시각 전에는 "공개 예정"으로 표시
+const S=[
+{app:"tome-of-return",name:"귀환의 서",hook:"+7 강화 33%… 이거 누르는 사람 있음?",live:"2026-12-02T20:00",v:{ko:"-ZE6OAFLwpM",en:"-O8MggihQ-8",ja:"G0WCis3LLaE"}},
+{app:"mukgeom",name:"묵검: 천마의 길",hook:"한 번 그었더니 화면이 통째로 베임",live:"2026-12-04T20:00",v:{ko:"kzTt1dxiWjs"}},
+{app:"shooter-survival",name:"슈터서바이벌",hook:"이거 몇 분 버틸 수 있음?",live:"2026-12-05T21:00",v:{ko:"z34H9CSISK4",en:"GltwTPjScII",ja:"TTnZb2w1mQE"}},
+{app:"snowball-apocalypse",name:"눈덩이 대재앙",hook:"우주까지 다 먹었더니 최종보스가 엄마",live:"2026-12-06T21:00",v:{ko:"PoGr05HKBiE"}},
+{app:"goldilocks",name:"골디락스",hook:"꽁꽁 언 지구를 탭으로 살려봄",live:"2026-12-07T21:00",v:{ko:"L2nc-PrC2YQ"}},
+{app:"endless-edge",name:"끝없는 칼날: 37번째 선장",hook:"100년 만에 들은 한마디, \"…할아버지?\"",live:"2026-12-08T21:00",v:{en:"CG36Ohk48bM"}},
+{app:"apt-market",name:"집값의 신: 한 달만 더",hook:"돌아가신 할아버지가 꿈에서 집을 찍어줌",live:"2026-12-09T21:00",v:{ko:"bi8UKXanB-A"}},
+{app:"god-statistics",name:"신과 통계",hook:"사주 할배 vs 신점 무당, 누가 맞힐까",live:"2026-12-10T21:00",v:{ko:"eKezw8fD-UQ"}},
+{app:"tail-pivot",name:"말랑펫",hook:"남겨진 엄마 고양이는 별이 됐다",live:"2026-12-11T21:00",v:{ko:"ws8ax1y2XE4",en:"A-NnRjkA9Hc",ja:"AQbH7YbgmtA"}},
+{app:"mukgeom",name:"Mukgeom (English)",hook:"One swipe cut the whole screen",live:"2026-12-12T21:00",v:{en:"nwFSsiqOLzQ"}}
+];
+const L={ko:"한국어",en:"English",ja:"日本語"},now=Date.now(),g=document.getElementById("grid");
+S.sort((a,b)=>{const la=Date.parse(a.live+"+09:00")<=now,lb=Date.parse(b.live+"+09:00")<=now;return la!==lb?(la?-1:1):(la?b.live.localeCompare(a.live):a.live.localeCompare(b.live))});
+for(const s of S){const t=Date.parse(s.live+"+09:00"),live=t<=now,first=Object.values(s.v)[0],d=new Date(t),u=id=>"https://youtube.com/shorts/"+id;
+const c=document.createElement("article");c.className="card"+(live?"":" soon");c.id=s.app;
+c.innerHTML=`<a class="thumb" href="${live?u(first):"#"}" target="_blank" rel="noopener" data-soon="${d.getMonth()+1}/${d.getDate()} 공개" style="background-image:url(https://i.ytimg.com/vi/${first}/hqdefault.jpg)">${live?'<span class="play">▶ 쇼츠 보기</span>':""}</a>
+<div class="body"><h2>${s.name}</h2><p class="hook">${s.hook}</p><div class="langs">${Object.entries(s.v).map(([k,id])=>`<a href="${u(id)}" target="_blank" rel="noopener">${L[k]}</a>`).join("")}</div><a class="game" href="/go/${s.app}/">게임 보기·받기 →</a></div>`;
+g.append(c)}
+</script></body></html>
