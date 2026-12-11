@@ -1,0 +1,254 @@
+# 슈터 서바이벌 스토어 트레일러 (내레이션 없음, 게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
+# en/ja 는 게임 언어를 바꿔 찍은 녹화, 장면 구성은 ko 와 같고 클립만 다름.
+id: ss-t001-trailer
+game: shooter-survival
+angle: how-long
+claims:
+- auto-aim
+- levelup-pick-3
+- weapon-evolution
+- final-boss-timer
+- campaign-100
+- endless-mode
+- ships-171
+- android-play
+bgm:
+  synth: fantasy
+  bpm: 128
+  volume: 0.85
+scenes:
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/shooter-survival/01-swarm-endless.mp4
+      start: 0
+      end: 3.5
+    en:
+      video: ../../../captures/shooter-survival/en/01-swarm-endless.mp4
+      start: 0
+      end: 3.5
+    ja:
+      video: ../../../captures/shooter-survival/ja/01-swarm-endless.mp4
+      start: 0
+      end: 3.5
+  caption:
+    ko: '화면 가득
+
+      몰려오는 적'
+    en: 'Enemies fill
+
+      the WHOLE screen'
+    ja: '画面を埋め尽くす
+
+      敵の大群'
+  highlight:
+  - 화면 가득
+  - WHOLE
+  - 大群
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+  thumbnail: true
+  thumb_at: 2.0
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/shooter-survival/07-streak-swarm.mp4
+      start: 2
+      end: 5.5
+    en:
+      video: ../../../captures/shooter-survival/en/02-auto-aim.mp4
+      start: 1
+      end: 4.5
+    ja:
+      video: ../../../captures/shooter-survival/ja/02-auto-aim.mp4
+      start: 3
+      end: 6.5
+  caption:
+    ko: '조준은 자동
+
+      너는 피하기만'
+    en: 'Auto-aim.
+
+      You just DODGE.'
+    ja: '照準はオート
+
+      避けるだけ'
+  pos: top
+  caption_style:
+    plate: true
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/shooter-survival/08-evolution.mp4
+      start: 1.4
+      end: 4.4
+    en:
+      video: ../../../captures/shooter-survival/en/03-evolution.mp4
+      start: 1.0
+      end: 4.0
+    ja:
+      video: ../../../captures/shooter-survival/ja/03-evolution-crossfire.mp4
+      start: 1.0
+      end: 4.0
+  caption:
+    ko: '레벨업마다
+
+      카드 3장 중 하나'
+    en: 'Level up:
+
+      pick 1 of 3 cards'
+    ja: 'レベルアップで
+
+      3枚から1枚'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - ding@0.6
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/shooter-survival/08-evolution.mp4
+      start: 3.2
+      end: 6.2
+    en:
+      video: ../../../captures/shooter-survival/en/03-evolution.mp4
+      start: 2.7
+      end: 5.7
+    ja:
+      video: ../../../captures/shooter-survival/ja/03-evolution-crossfire.mp4
+      start: 2.5
+      end: 5.5
+  caption:
+    ko: '무기를 키우면
+
+      진화!'
+    en: 'Max a weapon…
+
+      it EVOLVES'
+    ja: '武器を育てれば
+
+      進化！'
+  highlight:
+  - 진화!
+  - EVOLVES
+  - 進化！
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@0.3
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/shooter-survival/03-boss-warning.mp4
+      start: 3
+      end: 6.5
+    en:
+      video: ../../../captures/shooter-survival/en/05-boss-warning.mp4
+      start: 1.5
+      end: 5.0
+    ja:
+      video: ../../../captures/shooter-survival/ja/05-boss-warning.mp4
+      start: 1.5
+      end: 5.0
+  caption:
+    ko: '타이머 0
+
+      최종 보스 등장'
+    en: 'Timer hits zero:
+
+      FINAL BOSS'
+    ja: 'タイマー0で
+
+      ラスボス登場'
+  pos_y: 1500
+  caption_style:
+    plate: true
+  sfx:
+  - alarm
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/shooter-survival/04-near-death-gameover.mp4
+      start: 9.5
+      end: 13.5
+    en:
+      video: ../../../captures/shooter-survival/en/06-clutch-clear.mp4
+      start: 3.4
+      end: 7.4
+    ja:
+      video: ../../../captures/shooter-survival/ja/06-near-death-gameover.mp4
+      start: 3.5
+      end: 7.5
+  caption:
+    ko: '실드 위험!
+
+      버틸 수 있을까?'
+    en: 'Shield critical…
+
+      can you hold on?'
+    ja: 'シールド危険！
+
+      耐えられる？'
+  highlight:
+  - 실드 위험!
+  - critical…
+  - シールド危険！
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - alarm@1.0
+- dur: 3.8
+  bg:
+    ko:
+      image: ../../../captures/shooter-survival/shots/09-menu-hangar.jpg
+      move: zoom_out
+    en:
+      image: ../../../captures/shooter-survival/en/shots/09-menu-hangar.jpg
+      move: zoom_out
+    ja:
+      image: ../../../captures/shooter-survival/ja/shots/09-menu-hangar.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: 슈터 서바이벌
+    en: Shooter Survival
+    ja: シューターサバイバル
+  sub:
+    ko: 100스테이지 · 무한 생존 · 기체 171종
+    en: 100 stages · Endless mode · 171 ships
+    ja: 100ステージ・無限サバイバル・機体171種
+  cta:
+    ko: Google Play  슈터 서바이벌
+    en: Google Play  Shooter Survival
+    ja: Google Play · シューターサバイバル
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: 슈터 서바이벌 — 공식 트레일러 (탄막 로그라이트)
+      en: Shooter Survival — Official Trailer (Bullet-hell Roguelite)
+      ja: シューターサバイバル — 公式トレーラー（弾幕ローグライト）
+    text:
+      ko: '조준은 자동, 너는 피하기만! ''슈터 서바이벌''
+
+        Google Play에서 받기 👉 {link}'
+      en: 'Auto-aim bullet-hell roguelite: Shooter Survival
+
+        Get it on Google Play 👉 {link}'
+      ja: 'オート照準の弾幕ローグライト『シューターサバイバル』
+
+        Google Playで 👉 {link}'
+    tags:
+      ko: '#슈터서바이벌 #탄막 #로그라이트 #안드로이드게임'
+      en: '#ShooterSurvival #bullethell #roguelite #androidgame'
+      ja: '#シューターサバイバル #弾幕 #ローグライト #androidゲーム'

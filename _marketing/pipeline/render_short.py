@@ -86,6 +86,9 @@ def wrap(text, f, max_w, draw):
 def text_block(text, lang, size, color="#ffffff", kind="display", max_w=W - 140,
                stroke=10, stroke_color="#111522", hl=None, hl_color="#ffd477", plate=None):
     """외곽선 있는 자막 이미지. hl 에 들어간 줄은 강조색."""
+    if kind == "display" and lang != "ja":  # BlackHanSans 에 '…' 글자가 없어 빈칸으로 나옴
+        text = text.replace("…", "...")
+        hl = [h.replace("…", "...") for h in hl] if hl else hl
     f = font(kind, lang, size, 900 if kind == "body" else None)
     tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     lines = wrap(text, f, max_w, tmp)

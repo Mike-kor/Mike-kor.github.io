@@ -1,0 +1,279 @@
+# 뉴메론 스토어 트레일러 (내레이션 없음, 게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
+# en/ja 는 같은 봇·시드 녹화라 타임코드가 ko 와 거의 같다. 한국어로 박힌 워프 카드·정복 패널 장면은 쓰지 않는다.
+id: nm-t001-trailer
+game: numeron
+angle: my-star
+claims:
+- my-star
+- light-years-puzzle
+- math-survival
+- chain-combo-fever
+- dyson-sphere
+- boss-every-5
+- endless-mode
+- real-stars
+bgm:
+  synth: fantasy
+  bpm: 112
+  volume: 0.85
+scenes:
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/numeron/01-my-star-birth-year.mp4
+      start: 0.3
+      end: 3.8
+    en:
+      video: ../../../captures/numeron/en/01-my-star-birth-year.mp4
+      start: 0.3
+      end: 3.8
+    ja:
+      video: ../../../captures/numeron/ja/01-my-star-birth-year.mp4
+      start: 0.3
+      end: 3.8
+  caption:
+    ko: 당신이 태어난 해는?
+    en: 'What year
+
+      were you born?'
+    ja: 'あなたが
+
+      生まれた年は？'
+  pos_y: 1500
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+  thumbnail: true
+  thumb_at: 2.0
+- dur: 3.6
+  bg:
+    ko:
+      video: ../../../captures/numeron/01-my-star-birth-year.mp4
+      start: 6.2
+      end: 9.8
+    en:
+      video: ../../../captures/numeron/en/01-my-star-birth-year.mp4
+      start: 6.2
+      end: 9.8
+    ja:
+      video: ../../../captures/numeron/ja/01-my-star-birth-year.mp4
+      start: 6.2
+      end: 9.8
+  caption:
+    ko: '그해 떠난 별빛이
+
+      오늘 밤 지구에'
+    en: 'Starlight that left that year
+
+      reaches Earth tonight'
+    ja: 'その年に旅立った星の光が
+
+      今夜、地球に届く'
+  highlight:
+  - 오늘 밤
+  - tonight
+  - 今夜
+  pos_y: 1500
+  caption_style:
+    plate: true
+  sfx:
+  - ding@0.8
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/numeron/02-light-years-tutorial.mp4
+      start: 11.0
+      end: 14.5
+    en:
+      video: ../../../captures/numeron/en/02-light-years-tutorial.mp4
+      start: 11.0
+      end: 14.5
+    ja:
+      video: ../../../captures/numeron/ja/02-light-years-tutorial.mp4
+      start: 11.0
+      end: 14.5
+  caption:
+    ko: '올해 − 태어난 해
+
+      = 내 별까지 광년'
+    en: 'This year − birth year
+
+      = light-years to YOUR star'
+    ja: '今年 − 生まれた年
+
+      = 自分の星までの光年'
+  pos_y: 1500
+  caption_style:
+    plate: true
+  sfx:
+  - pop@1.0
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/numeron/03-first-star-combo.mp4
+      start: 3.0
+      end: 6.4
+    en:
+      video: ../../../captures/numeron/en/03-first-star-combo.mp4
+      start: 3.0
+      end: 6.4
+    ja:
+      video: ../../../captures/numeron/ja/03-first-star-combo.mp4
+      start: 3.0
+      end: 6.4
+  caption:
+    ko: '숫자를 이어 TARGET을
+
+      만들면 폭발!'
+    en: 'Link numbers to hit
+
+      the TARGET: BOOM'
+    ja: '数字をつないでTARGET
+
+      作れば大爆発！'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@1.2
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/numeron/04-dyson-sphere-built.mp4
+      start: 0.5
+      end: 3.9
+    en:
+      video: ../../../captures/numeron/en/04-dyson-sphere-built.mp4
+      start: 0.5
+      end: 3.9
+    ja:
+      video: ../../../captures/numeron/ja/04-dyson-sphere-built.mp4
+      start: 0.5
+      end: 3.9
+  caption:
+    ko: '다이슨 스피어
+
+      건설 완료!'
+    en: 'Dyson Sphere
+
+      complete!'
+    ja: 'ダイソン球
+
+      建設完了！'
+  highlight:
+  - 건설 완료!
+  - complete!
+  - 建設完了！
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - ding@0.5
+- dur: 3.8
+  bg:
+    ko:
+      video: ../../../captures/numeron/05-boss-barnards-star.mp4
+      start: 8.5
+      end: 12.3
+    en:
+      video: ../../../captures/numeron/en/05-boss-barnards-star.mp4
+      start: 8.5
+      end: 12.3
+    ja:
+      video: ../../../captures/numeron/ja/05-boss-barnards-star.mp4
+      start: 8.5
+      end: 12.3
+  caption:
+    ko: '5번째 별마다
+
+      점령자 보스'
+    en: 'Every 5th star:
+
+      an occupier BOSS'
+    ja: '5つ目の星ごとに
+
+      占領者ボス'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - alarm
+- dur: 3.6
+  bg:
+    ko:
+      video: ../../../captures/numeron/09-endless-mode.mp4
+      start: 20.0
+      end: 23.6
+    en:
+      video: ../../../captures/numeron/en/09-endless-mode.mp4
+      start: 20.0
+      end: 23.6
+    ja:
+      video: ../../../captures/numeron/ja/09-endless-mode.mp4
+      start: 20.0
+      end: 23.6
+  caption:
+    ko: '무한 모드
+
+      갈수록 빨라진다'
+    en: 'Endless mode:
+
+      faster and faster'
+    ja: '無限モード
+
+      どんどん速く'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/numeron/shots/11-galaxy-map.jpg
+      move: zoom_out
+    en:
+      image: ../../../captures/numeron/en/shots/11-galaxy-map.jpg
+      move: zoom_out
+    ja:
+      image: ../../../captures/numeron/ja/shots/11-galaxy-map.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: NUMERON
+    en: NUMERON
+    ja: NUMERON
+  sub:
+    ko: 실제 별을 따라 은하 정복 · 산수 서바이벌
+    en: Real stars · Math survival · Conquer the galaxy
+    ja: 実在の星をめぐる・算数サバイバル
+  cta:
+    ko: Google Play  뉴메론
+    en: Google Play  NUMERON
+    ja: Google Play · NUMERON
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: 뉴메론(NUMERON) — 공식 트레일러 (숫자 퍼즐)
+      en: NUMERON — Official Trailer (Number Puzzle)
+      ja: NUMERON — 公式トレーラー（数字パズル）
+    text:
+      ko: '태어난 해를 넣으면 내 별을 찾아 주는 숫자 퍼즐 ''뉴메론''
+
+        Google Play에서 받기 👉 {link}'
+      en: 'Find the star whose light left the year you were born: NUMERON
+
+        Get it on Google Play 👉 {link}'
+      ja: '生まれた年から『自分の星』を見つける数字パズル NUMERON
+
+        Google Playで 👉 {link}'
+    tags:
+      ko: '#뉴메론 #숫자퍼즐 #수학게임 #안드로이드게임'
+      en: '#NUMERON #numberpuzzle #mathgame #androidgame'
+      ja: '#NUMERON #数字パズル #算数ゲーム #androidゲーム'

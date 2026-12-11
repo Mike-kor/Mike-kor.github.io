@@ -1,0 +1,242 @@
+# 엔드리스 엣지 스토어 트레일러 (내레이션 없음, 게임 소리 없음 · 자체 합성 BGM). 게임에 일본어 없음 → ko/en.
+# 가로 게임이라 가로판은 pipeline/landscape_trailer.py 로 화면 가득 렌더(소리는 세로판 것을 씀).
+id: ee-t001-trailer
+game: endless-edge
+angle: grandfather
+claims:
+- cold-open-grandfather
+- swipe-parry
+- perfect-counter
+- break-execute
+- red-dodge
+- combos
+- bosses
+- dragon-raid
+- 37th-captain
+- android-play
+bgm:
+  synth: fantasy
+  bpm: 100
+  volume: 0.85
+scenes:
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/endless-edge/03-grandfather-strike-or-lower.mp4
+      start: 7
+      end: 11
+      fit: fit
+    en:
+      video: ../../../captures/endless-edge/en/03-grandfather-strike-or-lower.mp4
+      start: 7
+      end: 11
+      fit: fit
+  caption:
+    ko: '"…할아버지?"'
+    en: '"…Grandfather?"'
+  sub:
+    ko: 벨 것인가, 칼을 내릴 것인가
+    en: Strike, or lower your blade?
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@0.4
+  thumbnail: true
+  thumb_at: 2.5
+  land_pos: top
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/endless-edge/05-duel-perfect-counter.mp4
+      start: 4.5
+      end: 8
+      fit: fit
+    en:
+      video: ../../../captures/endless-edge/en/05-duel-perfect-counter.mp4
+      start: 2.0
+      end: 5.5
+      fit: fit
+  caption:
+    ko: '빛나는 쪽으로 그어
+
+      막아라'
+    en: 'Swipe toward the glow
+
+      to PARRY'
+  highlight:
+  - 막아라
+  - PARRY
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+  - boom@2.0
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/endless-edge/06-iron-brute-red-dodge-break.mp4
+      start: 8
+      end: 11.5
+      fit: fit
+    en:
+      video: ../../../captures/endless-edge/en/06-iron-brute-red-dodge-break.mp4
+      start: 1.5
+      end: 5
+      fit: fit
+  caption:
+    ko: '연속 공격을 다 받으면
+
+      패리 붕괴'
+    en: 'Block the whole chain:
+
+      PARRY BREAK'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@1.2
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/endless-edge/07-boss-ashen-warden-entrance.mp4
+      start: 2.5
+      end: 6
+      fit: fit
+    en:
+      video: ../../../captures/endless-edge/en/07-boss-ashen-warden-entrance.mp4
+      start: 2.5
+      end: 6
+      fit: fit
+  caption:
+    ko: '보스
+
+      ''잿빛 파수꾼'''
+    en: 'Boss:
+
+      The Ashen Warden'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - alarm
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/endless-edge/07-boss-ashen-warden-entrance.mp4
+      start: 10.5
+      end: 14
+      fit: fit
+    en:
+      video: ../../../captures/endless-edge/en/07-boss-ashen-warden-entrance.mp4
+      start: 10.5
+      end: 14
+      fit: fit
+  caption:
+    ko: '방향을 바꿔 그으면
+
+      콤보 ×30'
+    en: 'Change direction:
+
+      combo up to ×30'
+  highlight:
+  - ×30
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@2.0
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/endless-edge/09-dragon-raid-weak-points.mp4
+      start: 2.5
+      end: 6
+      fit: fit
+    en:
+      video: ../../../captures/endless-edge/en/09-dragon-raid-weak-points.mp4
+      start: 2.5
+      end: 6
+      fit: fit
+  caption:
+    ko: '용 ''재날개''
+
+      레이드'
+    en: 'Dragon raid:
+
+      Cinderwing'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - alarm
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/endless-edge/10-dragon-raid-sky-heart.mp4
+      start: 11
+      end: 14.5
+      fit: fit
+    en:
+      video: ../../../captures/endless-edge/en/10-dragon-raid-sky-heart.mp4
+      start: 9.5
+      end: 13
+      fit: fit
+  caption:
+    ko: '하늘로 올라
+
+      심장을 벤다'
+    en: 'Ride the sky,
+
+      strike the HEART'
+  highlight:
+  - 심장을 벤다
+  - HEART
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@1.8
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/endless-edge/shots/20-dragon-heart.jpg
+      move: zoom_out
+    en:
+      image: ../../../captures/endless-edge/en/shots/20-dragon-heart.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: '엔드리스 엣지
+
+      37번째 선장'
+    en: 'Endless Edge
+
+      The 37th Captain'
+  sub:
+    ko: 스와이프 패리 액션
+    en: Swipe-to-parry sword action
+  cta:
+    ko: Google Play  엔드리스 엣지
+    en: Google Play  Endless Edge
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: '엔드리스 엣지: 37번째 선장 — 공식 트레일러'
+      en: 'Endless Edge: The 37th Captain — Official Trailer'
+    text:
+      ko: '스와이프로 막고 베는 검술 액션 ''엔드리스 엣지''
+
+        Google Play에서 받기 👉 {link}'
+      en: 'Swipe to parry, break, and strike: Endless Edge
+
+        Get it on Google Play 👉 {link}'
+    tags:
+      ko: '#엔드리스엣지 #검술액션 #모바일액션 #안드로이드게임'
+      en: '#EndlessEdge #swordfighting #actiongame #androidgame'

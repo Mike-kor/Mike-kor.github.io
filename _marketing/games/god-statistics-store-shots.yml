@@ -1,0 +1,36 @@
+# 신과 통계 스토어 스크린샷 문구 (en/ja). 문구는 games/god-statistics.yml facts 안에서만. 프레임은 0.7.1 출시판 en/ja 녹화.
+# ko 는 0.7.1 에서 한국어 모드 글이 영어로 섞여 나와 새로 만들지 않음 (스토어 ko 스샷 5장 유지).
+game: god-statistics
+name: {en: "God & Statistics", ja: "神と統計"}
+theme: {bg: "#2a0f14", top: "#5a1a22", bot: "#2a0f14", name: "#e8c27a", title: "#fff3e0", stroke: "#2a0f14", sub: "#ffcf5a", frame: "#e8c27a"}
+shots:
+  - file: 01-grandpa-vs-shaman
+    clip: {en: _marketing/captures/god-statistics/en/01-prologue-grandpa-vs-mudang.mp4, ja: _marketing/captures/god-statistics/ja/01-prologue-grandpa-vs-mudang.mp4}
+    at: {en: 29.6, ja: 20.5}
+    title: {en: "Four Pillars vs. Spirit Reading", ja: "四柱推命 vs 神占い"}
+    sub: {en: "Two Korean fortune tellers bicker over your fate", ja: "韓国の占い師ふたりが、あなたの運勢で大げんか"}
+  - file: 02-one-word-type
+    clip: {en: _marketing/captures/god-statistics/en/02-name-birth-hour-hot-sun.mp4, ja: _marketing/captures/god-statistics/ja/02-name-birth-hour-hot-sun.mp4}
+    at: {en: 18.5, ja: 17.1}
+    title: {en: "\"You're a Fiery Sun!\"", ja: "「おぬしは熱い太陽じゃ！」"}
+    sub: {en: "Enter your name and birthday, get your type", ja: "名前と生年月日で、ひと言タイプ診断"}
+  - file: 03-four-pillars
+    clip: {en: _marketing/captures/god-statistics/en/04-saju-four-pillars.mp4, ja: _marketing/captures/god-statistics/ja/04-saju-four-pillars.mp4}
+    at: {en: 26.8, ja: 18.8}
+    title: {en: "Open your Four Pillars one by one", ja: "四本の柱を一つずつ開く"}
+    sub: {en: "Year, month, day and hour of your birth", ja: "生まれた年・月・日・時の四柱推命"}
+  - file: 04-five-flags
+    clip: {en: _marketing/captures/god-statistics/en/08-ohbanggi-flags.mp4, ja: _marketing/captures/god-statistics/ja/08-ohbanggi-flags.mp4}
+    at: {en: 4.4, ja: 6.2}
+    title: {en: "Draw the shaman's five-color flags", ja: "巫女の五色の旗を引く"}
+    sub: {en: "Pick the two that call to you", ja: "心ひかれる旗を二本"}
+  - file: 05-charm
+    clip: {en: _marketing/captures/god-statistics/en/09-shrine-coins-charm.mp4, ja: _marketing/captures/god-statistics/ja/09-shrine-coins-charm.mp4}
+    at: {en: 50.9, ja: 37.3}
+    title: {en: "A Korean charm, written for you", ja: "あなただけの韓国のお札"}
+    sub: {en: "The shaman brushes one of 10 charms", ja: "巫女が10種のお札から一枚書いてくれる"}
+  - file: 06-showdown
+    clip: {en: _marketing/captures/god-statistics/en/12-battle-health-verdict.mp4, ja: _marketing/captures/god-statistics/ja/12-battle-health-verdict.mp4}
+    at: {en: 35.3, ja: 22.9}
+    title: {en: "Who reads you better? Showdown!", ja: "どっちが当たる？ 対決！"}
+    sub: {en: "Money, love, work, health: 4 rounds", ja: "お金・恋・仕事・健康の4ラウンド"}

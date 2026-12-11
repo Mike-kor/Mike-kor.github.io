@@ -1,0 +1,261 @@
+# 신과 통계 스토어 트레일러 (내레이션 없음, 게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
+# ko 는 이전 버전(4059114) 녹화 — 0.7.1 ko 모드는 글이 영어로 섞여 나옴. 점수 숫자는 버전마다 달라 자막에 안 씀.
+id: gs-t001-trailer
+game: god-statistics
+angle: grandpa-vs-mudang
+claims:
+- two-fortune-tellers
+- one-word-type
+- four-pillars
+- shrine-rituals
+- charms
+- battle
+- korean-android
+- three-languages
+bgm:
+  synth: fantasy
+  bpm: 110
+  volume: 0.8
+scenes:
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/god-statistics/01-prologue-grandpa-vs-mudang.mp4
+      start: 17
+      end: 20.5
+    en:
+      video: ../../../captures/god-statistics/en/01-prologue-grandpa-vs-mudang.mp4
+      start: 29.6
+      end: 33.1
+    ja:
+      video: ../../../captures/god-statistics/ja/01-prologue-grandpa-vs-mudang.mp4
+      start: 17.8
+      end: 21.3
+  caption:
+    ko: '사주 할배 vs
+
+      신점 무당'
+    en: 'Four Pillars
+
+      vs. Spirit Reading'
+    ja: '四柱推命 vs
+
+      神占い'
+  highlight:
+  - vs
+  - vs.
+  pos_y: 300
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+  thumbnail: true
+  thumb_at: 2.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/god-statistics/02-name-birth-hour-hot-sun.mp4
+      start: 16.5
+      end: 20
+    en:
+      video: ../../../captures/god-statistics/en/02-name-birth-hour-hot-sun.mp4
+      start: 16
+      end: 19.5
+    ja:
+      video: ../../../captures/god-statistics/ja/02-name-birth-hour-hot-sun.mp4
+      start: 14.6
+      end: 18.1
+  caption:
+    ko: '생일 넣었더니
+
+      ''뜨거운 태양''!'
+    en: 'Enter your birthday…
+
+      "You''re a Fiery Sun!"'
+    ja: '誕生日を入れたら
+
+      「熱い太陽」！'
+  highlight:
+  - 뜨거운 태양
+  - Fiery Sun!
+  - 熱い太陽
+  pos_y: 300
+  caption_style:
+    plate: true
+  sfx:
+  - ding@1.5
+- dur: 3.6
+  bg:
+    ko:
+      video: ../../../captures/god-statistics/04-saju-four-pillars.mp4
+      start: 16
+      end: 19.6
+    en:
+      video: ../../../captures/god-statistics/en/04-saju-four-pillars.mp4
+      start: 24
+      end: 27.6
+    ja:
+      video: ../../../captures/god-statistics/ja/04-saju-four-pillars.mp4
+      start: 17
+      end: 20.6
+  caption:
+    ko: '네 기둥을
+
+      한 칸씩 열고'
+    en: 'Open your
+
+      Four Pillars'
+    ja: '四本の柱を
+
+      一つずつ開く'
+  pos_y: 300
+  caption_style:
+    plate: true
+  sfx:
+  - pop@1.0
+  - pop@2.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/god-statistics/08-ohbanggi-flags.mp4
+      start: 3.5
+      end: 7
+    en:
+      video: ../../../captures/god-statistics/en/08-ohbanggi-flags.mp4
+      start: 4
+      end: 7.5
+    ja:
+      video: ../../../captures/god-statistics/ja/08-ohbanggi-flags.mp4
+      start: 3.8
+      end: 7.3
+  caption:
+    ko: '오방기,
+
+      마음 가는 대로 두 개'
+    en: 'Draw two of the
+
+      five-color flags'
+    ja: '五色の旗を
+
+      心のままに二本'
+  pos_y: 300
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh@1.5
+- dur: 3.6
+  bg:
+    ko:
+      video: ../../../captures/god-statistics/09-shrine-coins-charm.mp4
+      start: 36
+      end: 39.6
+    en:
+      video: ../../../captures/god-statistics/en/09-shrine-coins-charm.mp4
+      start: 49.5
+      end: 53.1
+    ja:
+      video: ../../../captures/god-statistics/ja/09-shrine-coins-charm.mp4
+      start: 36
+      end: 39.6
+  caption:
+    ko: '무당이 직접 써 주는
+
+      부적'
+    en: 'A charm brushed
+
+      just for you'
+    ja: '巫女が書いてくれる
+
+      お札'
+  highlight:
+  - 부적
+  - charm
+  - お札
+  pos_y: 300
+  caption_style:
+    plate: true
+  sfx:
+  - boom@1.0
+- dur: 3.8
+  bg:
+    ko:
+      video: ../../../captures/god-statistics/12-battle-health-verdict.mp4
+      start: 15
+      end: 18.8
+    en:
+      video: ../../../captures/god-statistics/en/12-battle-health-verdict.mp4
+      start: 33
+      end: 36.8
+    ja:
+      video: ../../../captures/god-statistics/ja/12-battle-health-verdict.mp4
+      start: 21
+      end: 24.8
+  caption:
+    ko: '누가 더 잘 맞히나
+
+      맞짱!'
+    en: 'Who reads you better?
+
+      SHOWDOWN!'
+    ja: 'どっちが当たる？
+
+      対決！'
+  highlight:
+  - 맞짱!
+  - SHOWDOWN!
+  - 対決！
+  pos_y: 300
+  caption_style:
+    plate: true
+  sfx:
+  - alarm
+  - boom@2.0
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/god-statistics/shots/40-home-battle.jpg
+      move: zoom_out
+    en:
+      image: ../../../captures/god-statistics/en/shots/40-home-battle.jpg
+      move: zoom_out
+    ja:
+      image: ../../../captures/god-statistics/ja/shots/40-home-battle.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: 신과 통계
+    en: God & Statistics
+    ja: 神と統計
+  sub:
+    ko: 사주 · 신점 · 부적 · 맞짱판
+    en: Four Pillars · Spirit Reading · Charms · Showdown
+    ja: 四柱推命・神占い・お札・対決
+  cta:
+    ko: Google Play  신과 통계
+    en: Google Play  God & Statistics
+    ja: Google Play · 神と統計
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: 신과 통계 — 공식 트레일러 (사주 vs 신점 맞짱)
+      en: God & Statistics — Official Trailer (Korean Fortune Telling Showdown)
+      ja: 神と統計 — 公式トレーラー（四柱推命 vs 神占い）
+    text:
+      ko: '사주 할배와 신점 무당이 내 운세로 맞짱! ''신과 통계''
+
+        Google Play에서 받기 👉 {link}'
+      en: 'Two Korean fortune tellers argue over YOUR fate: God & Statistics
+
+        Get it on Google Play 👉 {link}'
+      ja: '韓国の占い師ふたりがあなたの運勢で対決『神と統計』
+
+        Google Playで 👉 {link}'
+    tags:
+      ko: '#신과통계 #사주 #신점 #운세 #안드로이드게임'
+      en: '#GodAndStatistics #fortunetelling #saju #korean #androidgame'
+      ja: '#神と統計 #四柱推命 #占い #韓国 #androidゲーム'

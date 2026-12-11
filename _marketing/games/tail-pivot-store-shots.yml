@@ -1,0 +1,36 @@
+# 말랑펫 스토어 스크린샷 문구 (ko/en/ja). 문구는 games/tail-pivot.yml facts 안에서만. 프레임은 실제 게임 녹화.
+# en/ja 녹화는 01·02·04·08·09·10 만 있어 세 언어 모두 같은 6장면을 쓴다 (en/ja 별 색은 레몬, ko 는 라일락).
+game: tail-pivot
+name: {ko: "말랑펫", en: "Mallang Pet", ja: "マルランペット"}
+theme: {bg: "#241a3a", top: "#3b2d63", bot: "#241a3a", name: "#f3c6e0", title: "#fff6fb", stroke: "#2a1c4a", sub: "#ffd36e", frame: "#f3c6e0"}
+shots:
+  - file: 01-star-rain
+    clip: {ko: _marketing/captures/tail-pivot/08-circle-pet-star-rain-card.mp4, en: _marketing/captures/tail-pivot/en/08-circle-pet-star-rain-card.mp4, ja: _marketing/captures/tail-pivot/ja/08-circle-pet-star-rain-card.mp4}
+    at: {ko: 4.0, en: 4.0, ja: 4.0}
+    title: {ko: "빙글빙글 돌리면 별비가 쏟아져요", en: "Circle your pet, make it rain stars", ja: "くるくる回すと星の雨"}
+    sub: {ko: "떨어지는 별을 톡톡 잡아요", en: "Tap the falling stars to catch them", ja: "落ちてくる星をタップでキャッチ"}
+  - file: 02-connect-star
+    clip: {ko: _marketing/captures/tail-pivot/02-connect-star-mama-star-lilac.mp4, en: _marketing/captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4, ja: _marketing/captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4}
+    at: {ko: 4.5, en: 4.5, ja: 4.5}
+    title: {ko: "별 다섯 개를 이으면, 엄마별", en: "Connect five dots, meet Mama Star", ja: "5つの星をつなぐと、ママ星に"}
+    sub: {ko: "손가락으로 콕콕 이어 보세요", en: "Little fingers trace the stars", ja: "指でなぞってつなごう"}
+  - file: 03-my-star-color
+    clip: {ko: _marketing/captures/tail-pivot/02-connect-star-mama-star-lilac.mp4, en: _marketing/captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4, ja: _marketing/captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4}
+    at: {ko: 11.0, en: 11.0, ja: 11.0}
+    title: {ko: "나만의 별 색이 정해져요", en: "Get your very own star color", ja: "自分だけの星の色"}
+    sub: {ko: "8가지 색 중 하나, 너는 무슨 색?", en: "One of 8 colors. Which one is yours?", ja: "8色のうちどれかな？"}
+  - file: 04-umbrella
+    clip: {ko: _marketing/captures/tail-pivot/04-umbrella-blanket-milk.mp4, en: _marketing/captures/tail-pivot/en/04-umbrella-blanket-milk.mp4, ja: _marketing/captures/tail-pivot/ja/04-umbrella-blanket-milk.mp4}
+    at: {ko: 6.5, en: 6.5, ja: 6.5}
+    title: {ko: "비 맞는 아기 고양이에게 우산을", en: "An umbrella for a kitten in the rain", ja: "雨の子ねこに傘をさしてあげて"}
+    sub: {ko: "글 없는 그림동화 「별이 된 엄마」", en: "A wordless picture-book story", ja: "文字のない絵本ストーリー"}
+  - file: 05-constellation
+    clip: {ko: _marketing/captures/tail-pivot/09-cat-constellation-complete.mp4, en: _marketing/captures/tail-pivot/en/09-cat-constellation-complete.mp4, ja: _marketing/captures/tail-pivot/ja/09-cat-constellation-complete.mp4}
+    at: {ko: 14.5, en: 14.5, ja: 14.5}
+    title: {ko: "모은 별로 별자리를 밝혀요", en: "Light up constellations with stars", ja: "集めた星で星座を灯そう"}
+    sub: {ko: "고양이·고래·토끼… 별자리 8개", en: "Cat, whale, bunny… 8 to complete", ja: "ねこ・くじら・うさぎ… 星座は8つ"}
+  - file: 06-crown
+    clip: {ko: _marketing/captures/tail-pivot/10-wardrobe-crown.mp4, en: _marketing/captures/tail-pivot/en/10-wardrobe-crown.mp4, ja: _marketing/captures/tail-pivot/ja/10-wardrobe-crown.mp4}
+    at: {ko: 23.0, en: 23.0, ja: 23.0}
+    title: {ko: "모자·리본·왕관, 옷 입히기", en: "Hats, bows and crowns to dress up", ja: "帽子・リボン・王冠で着せ替え"}
+    sub: {ko: "광고·계정 없이, 인터넷 없이도", en: "No ads, no accounts, works offline", ja: "広告なし・アカウント不要・オフラインOK"}

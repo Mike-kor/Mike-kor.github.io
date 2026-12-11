@@ -1,0 +1,301 @@
+# 말랑펫 스토어 트레일러 (Play 등록정보 '동영상'용, 내레이션 없음). 세로로 렌더 → 가로 1920x1080 판은 pipeline/landscape.sh.
+# 화면은 전부 실제 게임 녹화. 게임 소리는 넣지 않고 자체 합성 BGM만 쓴다. en/ja 별 색은 레몬, ko 는 라일락(뽑기).
+id: tp-t001-trailer
+game: tail-pivot
+angle: star-rain
+claims:
+- wordless-story
+- connect-star
+- circle-star-rain
+- constellations
+- dress-up
+- wordless-pet
+- no-ads-accounts
+- android-play
+bgm:
+  synth: fantasy
+  bpm: 96
+  volume: 0.8
+scenes:
+- dur: 3.6
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4
+      start: 6.0
+      end: 9.6
+    en:
+      video: ../../../captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4
+      start: 6.0
+      end: 9.6
+    ja:
+      video: ../../../captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4
+      start: 6.0
+      end: 9.6
+  caption:
+    ko: '이사 가는 날
+
+      남겨진 엄마 고양이'
+    en: 'Moving day…
+
+      Mama cat was left behind'
+    ja: '引っ越しの日
+
+      置いていかれたママねこ'
+  pos_y: 1500
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+  thumbnail: true
+  thumb_at: 2.5
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4
+      start: 19.0
+      end: 22.4
+    en:
+      video: ../../../captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4
+      start: 19.0
+      end: 22.4
+    ja:
+      video: ../../../captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4
+      start: 19.0
+      end: 22.4
+  caption:
+    ko: '글 없는 그림동화
+
+      「별이 된 엄마」'
+    en: 'A wordless picture book:
+
+      "Mama Became a Star"'
+    ja: '文字のない絵本
+
+      「星になったママ」'
+  pos_y: 1500
+  caption_style:
+    plate: true
+- dur: 3.8
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/02-connect-star-mama-star-lilac.mp4
+      start: 2.0
+      end: 5.8
+    en:
+      video: ../../../captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4
+      start: 2.0
+      end: 5.8
+    ja:
+      video: ../../../captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4
+      start: 2.0
+      end: 5.8
+  caption:
+    ko: '별 다섯 개를 이으면
+
+      엄마별'
+    en: 'Connect five dots…
+
+      Mama Star!'
+    ja: '5つの星をつなぐと
+
+      ママ星に'
+  highlight:
+  - 엄마별
+  - Mama Star!
+  - ママ星
+  pos_y: 1500
+  caption_style:
+    plate: true
+  sfx:
+  - ding@3.0
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/02-connect-star-mama-star-lilac.mp4
+      start: 10.0
+      end: 13.0
+    en:
+      video: ../../../captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4
+      start: 10.0
+      end: 13.0
+    ja:
+      video: ../../../captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4
+      start: 10.0
+      end: 13.0
+  caption:
+    ko: 나만의 별 색, 딱!
+    en: Your own star color!
+    ja: 自分だけの星の色！
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - pop@1.0
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/04-umbrella-blanket-milk.mp4
+      start: 4.8
+      end: 8.2
+    en:
+      video: ../../../captures/tail-pivot/en/04-umbrella-blanket-milk.mp4
+      start: 4.8
+      end: 8.2
+    ja:
+      video: ../../../captures/tail-pivot/ja/04-umbrella-blanket-milk.mp4
+      start: 4.8
+      end: 8.2
+  caption:
+    ko: '비 맞는 아기에게
+
+      우산을'
+    en: 'An umbrella
+
+      for the little one'
+    ja: '雨の赤ちゃんに
+
+      傘をさしてあげて'
+  pos: top
+  caption_style:
+    plate: true
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/08-circle-pet-star-rain-card.mp4
+      start: 0.8
+      end: 4.8
+    en:
+      video: ../../../captures/tail-pivot/en/08-circle-pet-star-rain-card.mp4
+      start: 0.8
+      end: 4.8
+    ja:
+      video: ../../../captures/tail-pivot/ja/08-circle-pet-star-rain-card.mp4
+      start: 0.8
+      end: 4.8
+  caption:
+    ko: '빙글빙글 돌리면
+
+      별비가 쏟아져요'
+    en: 'Circle your pet…
+
+      it RAINS stars'
+    ja: 'くるくる回すと
+
+      星の雨が降る'
+  highlight:
+  - 별비
+  - RAINS
+  - 星の雨
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+  - ding@2.0
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/09-cat-constellation-complete.mp4
+      start: 12.5
+      end: 15.9
+    en:
+      video: ../../../captures/tail-pivot/en/09-cat-constellation-complete.mp4
+      start: 12.5
+      end: 15.9
+    ja:
+      video: ../../../captures/tail-pivot/ja/09-cat-constellation-complete.mp4
+      start: 12.5
+      end: 15.9
+  caption:
+    ko: '모은 별로
+
+      별자리 완성'
+    en: 'Light up
+
+      the constellations'
+    ja: '集めた星で
+
+      星座が完成'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - ding@1.5
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/tail-pivot/10-wardrobe-crown.mp4
+      start: 20.0
+      end: 23.4
+    en:
+      video: ../../../captures/tail-pivot/en/10-wardrobe-crown.mp4
+      start: 20.0
+      end: 23.4
+    ja:
+      video: ../../../captures/tail-pivot/ja/10-wardrobe-crown.mp4
+      start: 20.0
+      end: 23.4
+  caption:
+    ko: '왕관 쓰고
+
+      쓰담쓰담'
+    en: 'Dress up
+
+      and cuddle'
+    ja: '王冠をかぶって
+
+      なでなで'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - pop@0.5
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/tail-pivot/shots/15-prologue-star-rain.jpg
+      move: zoom_out
+    en:
+      image: ../../../captures/tail-pivot/en/shots/15-prologue-star-rain.jpg
+      move: zoom_out
+    ja:
+      image: ../../../captures/tail-pivot/ja/shots/15-prologue-star-rain.jpg
+      move: zoom_out
+  pos_y: 1080
+  caption_style:
+    plate: true
+  caption:
+    ko: 말랑펫
+    en: Mallang Pet
+    ja: マルランペット
+  sub:
+    ko: 광고·계정 없이, 인터넷 없이도
+    en: No ads · No accounts · Works offline
+    ja: 広告なし・アカウント不要・オフラインOK
+  cta:
+    ko: Google Play  말랑펫
+    en: Google Play  Mallang Pet
+    ja: Google Play · マルランペット
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: 말랑펫 — 공식 트레일러 (유아용 펫 키우기)
+      en: Mallang Pet — Official Trailer (Toddler Pet Game)
+      ja: マルランペット — 公式トレーラー（幼児向けペット育成）
+    text:
+      ko: '글을 몰라도 혼자 하는 아기 고양이 펫 ''말랑펫''
+
+        Google Play에서 받기 👉 {link}'
+      en: 'A wordless kitten pet game for little ones: Mallang Pet
+
+        Get it on Google Play 👉 {link}'
+      ja: '文字が読めなくても遊べる子ねこペット『マルランペット』
+
+        Google Playで 👉 {link}'
+    tags:
+      ko: '#말랑펫 #유아게임 #아기게임 #안드로이드게임'
+      en: '#MallangPet #toddlergames #kidsgame #androidgame'
+      ja: '#マルランペット #幼児ゲーム #知育アプリ #androidゲーム'

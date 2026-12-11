@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:04,000
+"…Grandfather?"
+
+2
+00:00:04,000 --> 00:00:07,500
+Swipe toward the glow to PARRY
+
+3
+00:00:07,500 --> 00:00:11,000
+Block the whole chain: PARRY BREAK
+
+4
+00:00:11,000 --> 00:00:14,500
+Boss: The Ashen Warden
+
+5
+00:00:14,500 --> 00:00:18,000
+Change direction: combo up to ×30
+
+6
+00:00:18,000 --> 00:00:21,500
+Dragon raid: Cinderwing
+
+7
+00:00:21,500 --> 00:00:25,000
+Ride the sky, strike the HEART
+
+8
+00:00:25,000 --> 00:00:28,600
+Endless Edge The 37th Captain
+

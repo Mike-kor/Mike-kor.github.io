@@ -1,0 +1,36 @@
+# 엔드리스 엣지 스토어 스크린샷 (가로 1920x1080, ko/en). 문구는 games/endless-edge.yml facts 안에서만. 게임에 일본어 없음 → ja 는 en 판을 씀.
+game: endless-edge
+layout: landscape
+name: {ko: "엔드리스 엣지: 37번째 선장", en: "Endless Edge: The 37th Captain"}
+theme: {bg: "#120d0b", top: "#3a1f12", bot: "#120d0b", name: "#d9a25a", title: "#fff1dc", stroke: "#1a0c06", sub: "#ff8a3d", frame: "#d9a25a"}
+shots:
+  - file: 01-grandfather
+    clip: {ko: _marketing/captures/endless-edge/03-grandfather-strike-or-lower.mp4, en: _marketing/captures/endless-edge/en/03-grandfather-strike-or-lower.mp4}
+    at: {ko: 9.5, en: 9.5}
+    title: {ko: "백 년 만에 온 사냥꾼, 칼자루엔 우리 가문 문양", en: "A hunter at your throne bears your family crest"}
+    sub: {ko: "\"…할아버지?\" 벨 것인가, 칼을 내릴 것인가", en: "\"…Grandfather?\" Strike, or lower your blade?"}
+  - file: 02-perfect-counter
+    clip: {ko: _marketing/captures/endless-edge/05-duel-perfect-counter.mp4, en: _marketing/captures/endless-edge/en/05-duel-perfect-counter.mp4}
+    at: {ko: 6.5, en: 4.5}
+    title: {ko: "빛나는 쪽으로 그어서 막아라", en: "Swipe toward the glow to parry"}
+    sub: {ko: "마지막 순간에 막으면 완벽한 역습, 반격 2.2배", en: "Parry at the last moment: perfect counter, 2.2× damage"}
+  - file: 03-red-dodge
+    clip: {ko: _marketing/captures/endless-edge/06-iron-brute-red-dodge-break.mp4, en: _marketing/captures/endless-edge/en/06-iron-brute-red-dodge-break.mp4}
+    at: {ko: 10.0, en: 2.8}
+    title: {ko: "연속 공격을 다 받아내면 패리 붕괴", en: "Block the whole chain: PARRY BREAK"}
+    sub: {ko: "빨간 공격은 막을 수 없으니 피하라", en: "Red attacks can't be blocked. Dodge them"}
+  - file: 04-ashen-warden
+    clip: {ko: _marketing/captures/endless-edge/07-boss-ashen-warden-entrance.mp4, en: _marketing/captures/endless-edge/en/07-boss-ashen-warden-entrance.mp4}
+    at: {ko: 3.5, en: 3.5}
+    title: {ko: "보스 '잿빛 파수꾼'", en: "Boss: The Ashen Warden"}
+    sub: {ko: "철문에서 우는 자", en: "Who weeps at the Iron Gate"}
+  - file: 05-dragon-raid
+    clip: {ko: _marketing/captures/endless-edge/09-dragon-raid-weak-points.mp4, en: _marketing/captures/endless-edge/en/09-dragon-raid-weak-points.mp4}
+    at: {ko: 12.5, en: 12.5}
+    title: {ko: "용 '재날개' 레이드", en: "Dragon raid: Cinderwing"}
+    sub: {ko: "땅에서 약점 → 하늘에서 사슬 → 심장까지", en: "Weak points on the ground, chains in the sky, then the heart"}
+  - file: 06-the-heart
+    clip: {ko: _marketing/captures/endless-edge/10-dragon-raid-sky-heart.mp4, en: _marketing/captures/endless-edge/en/10-dragon-raid-sky-heart.mp4}
+    at: {ko: 13.0, en: 11.5}
+    title: {ko: "하늘로 올라 용의 심장을 벤다", en: "Ride to the sky, strike the dragon's heart"}
+    sub: {ko: "방향을 바꿔 그으면 콤보, 배율은 ×30까지", en: "Change direction to combo, multipliers up to ×30"}
