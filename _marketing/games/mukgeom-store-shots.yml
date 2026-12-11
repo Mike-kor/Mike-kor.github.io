@@ -1,0 +1,35 @@
+# 묵검 스토어 스크린샷 문구 (ko/en). ja 판은 kits/mukgeom-ja (같은 장면·순서).
+# 문구는 games/mukgeom.yml facts 안에서만. 프레임은 실제 게임 녹화(captures/mukgeom).
+game: mukgeom
+name: {ko: "묵검: 천마의 길", en: "Mukgeom: Path of the Heavenly Demon"}
+shots:
+  - file: 01-simgeom
+    clip: {ko: _marketing/captures/mukgeom/01-cheonma-trial-simgeom.mp4, en: _marketing/captures/mukgeom/en/01-cheonma-trial-simgeom.mp4}
+    at: {ko: 6.4, en: 6.4}
+    title: {ko: "손가락으로 그으면, 화면이 통째로", en: "Swipe once. Slice the whole screen."}
+    sub: {ko: "최종 오의 '심검'으로 적을 한 번에", en: "Ultimate skill \"Heart Sword\" hits everything on the line"}
+  - file: 02-cheonma-descends
+    clip: {ko: _marketing/captures/mukgeom/05-cheonma-descends.mp4, en: _marketing/captures/mukgeom/en/05-cheonma-descends.mp4}
+    at: {ko: 6.3, en: 6.3}
+    title: {ko: "Lv52, 천마 강림", en: "Lv52: The Heavenly Demon Descends"}
+    sub: {ko: "경지가 오를수록 검은 빨라진다", en: "Climb the realms, strike faster"}
+  - file: 03-final-boss
+    clip: {ko: _marketing/captures/mukgeom/11-final-boss-appears.mp4, en: _marketing/captures/mukgeom/en/11-final-boss-appears.mp4}
+    at: {ko: 10, en: 14}
+    title: {ko: "끝판왕 '전대 천마의 잔영'", en: "Final boss: Shade of the Former Demon Lord"}
+    sub: {ko: "직접 싸우면 보상 ×2.4", en: "Fight it yourself for ×2.4 rewards"}
+  - file: 04-blessing
+    clip: {ko: _marketing/captures/mukgeom/04-enchant-bless-jump.mp4, en: _marketing/captures/mukgeom/en/04-enchant-bless-jump.mp4}
+    at: {ko: 4.0, en: 4.0}
+    title: {ko: "축복! 단번에 +2", en: "Blessed! +2 at once"}
+    sub: {ko: "운이 좋으면 제련이 껑충", en: "Get lucky and your refine leaps ahead"}
+  - file: 05-evaporate
+    clip: {ko: _marketing/captures/mukgeom/03-enchant-evaporate.mp4, en: _marketing/captures/mukgeom/en/03-enchant-evaporate.mp4}
+    at: {ko: 4.0, en: 4.0}
+    title: {ko: "실패하면, 칼이 증발", en: "Fail, and your sword evaporates"}
+    sub: {ko: "두근두근 제련 시스템", en: "High-stakes refining"}
+  - file: 06-legend-crown
+    clip: {ko: _marketing/captures/mukgeom/12-final-boss-kill-legend.mp4, en: _marketing/captures/mukgeom/en/12-final-boss-kill-legend.mp4}
+    at: {ko: 7.3, en: 7.0}
+    title: {ko: "전설! 천마의 관", en: "Legendary! Heavenly Demon's Crown"}
+    sub: {ko: "수묵화로 그린 세로형 무협 RPG", en: "Ink-painted vertical wuxia RPG"}

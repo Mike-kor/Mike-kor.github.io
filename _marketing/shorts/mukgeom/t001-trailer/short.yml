@@ -1,0 +1,100 @@
+# 묵검 스토어 트레일러 (Play 등록정보 '동영상'용, 내레이션 없음). 세로로 렌더 → 가로 1920x1080 판도 만든다.
+# 화면은 전부 실제 게임 녹화. 게임 소리는 넣지 않는다(BGM 라이선스 확인 전). 문구는 스토어 스샷과 같은 톤.
+id: mk-t001-trailer
+game: mukgeom
+angle: simgeom
+claims: [simgeom, musang-streak, cheonma-trial, golden-yogoe, cheonma-descend, final-boss, legend-crown,
+         refine-evaporate, refine-bless, three-paths, vertical-wuxia, manual-or-auto]
+bgm: {synth: fantasy, bpm: 120, volume: 0.9}
+scenes:
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/mukgeom/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
+      en: {video: ../../../captures/mukgeom/en/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
+      ja: {video: ../../../captures/mukgeom/ja/01-cheonma-trial-simgeom.mp4, start: 3.4, end: 6.9}
+    caption: {ko: "손가락으로 그으면\n화면이 통째로", en: "Swipe once.\nSlice the WHOLE screen", ja: "指でなぞれば\n画面ごと斬る"}
+    highlight: ["통째로", "WHOLE", "画面ごと"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    big: {ko: "심검!", en: "HEART SWORD!", ja: "心剣！"}
+    big_at: 2.75
+    big_y: 1180
+    sfx: [whoosh, boom@2.75]
+    thumbnail: true
+    thumb_at: 2.95
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/mukgeom/09-ember-musang-combo.mp4, start: 10.0, end: 14.0}
+      en: {video: ../../../captures/mukgeom/en/09-ember-musang-combo.mp4, start: 9.5, end: 13.5}
+      ja: {video: ../../../captures/mukgeom/ja/09-ember-musang-combo.mp4, start: 16.6, end: 20.6}
+    caption: {ko: "연속 처치 무쌍\n황금 요괴까지", en: "Kill streaks…\nand GOLDEN beasts", ja: "連続撃破で無双\nそのままLvアップ"}
+    highlight: ["황금 요괴", "GOLDEN", "無双"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [whoosh, ding@1.2]
+  - dur: 3.6
+    bg:
+      ko: {video: ../../../captures/mukgeom/05-cheonma-descends.mp4, start: 5.3, end: 8.9}
+      en: {video: ../../../captures/mukgeom/en/05-cheonma-descends.mp4, start: 5.3, end: 8.9}
+      ja: {video: ../../../captures/mukgeom/ja/05-cheonma-descends.mp4, start: 5.3, end: 8.9}
+    caption: {ko: "Lv52\n천마 강림", en: "Lv52\nThe Heavenly Demon Descends", ja: "Lv52\n天魔降臨"}
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [boom@0.5]
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/mukgeom/11-final-boss-appears.mp4, start: 1.0, end: 5.0}
+      en: {video: ../../../captures/mukgeom/en/11-final-boss-appears.mp4, start: 1.0, end: 5.0}
+      ja: {video: ../../../captures/mukgeom/ja/11-final-boss-appears.mp4, start: 1.0, end: 5.0}
+    caption: {ko: "끝판왕\n전대 천마의 잔영", en: "Final boss:\nShade of the Former Demon Lord", ja: "ラスボス\n先代天魔の残影"}
+    sub: {ko: "직접 싸우면 보상 ×2.4", en: "Fight it yourself for ×2.4 rewards", ja: "手動バトルなら報酬×2.4"}
+    pos_y: 1420
+    caption_style: {plate: true}
+    sfx: [alarm]
+  - dur: 3.4
+    bg:
+      ko: {video: ../../../captures/mukgeom/03-enchant-evaporate.mp4, start: 1.2, end: 4.6}
+      en: {video: ../../../captures/mukgeom/en/03-enchant-evaporate.mp4, start: 1.4, end: 4.8}
+      ja: {video: ../../../captures/mukgeom/ja/03-enchant-evaporate.mp4, start: 1.4, end: 4.8}
+    caption: {ko: "제련 실패하면\n칼이 증발", en: "Fail the refine…\nyour sword is GONE", ja: "精錬に失敗すれば\n剣が蒸発"}
+    highlight: ["증발", "GONE", "蒸発"]
+    pos: top
+    caption_style: {plate: true}
+    sfx: [whoosh, boom@1.3]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/mukgeom/04-enchant-bless-jump.mp4, start: 2.5, end: 5.5}
+      en: {video: ../../../captures/mukgeom/en/04-enchant-bless-jump.mp4, start: 2.8, end: 5.8}
+      ja: {video: ../../../captures/mukgeom/ja/04-enchant-bless-jump.mp4, start: 3.2, end: 6.2}
+    caption: {ko: "운이 좋으면\n축복! 단번에 +2", en: "Get lucky:\nBlessed! +2 at once", ja: "運が良ければ\n祝福！一気に+2"}
+    highlight: ["+2"]
+    pos: top
+    caption_style: {plate: true}
+    sfx: [ding@0.5]
+  - dur: 3.4
+    bg:
+      ko: {video: ../../../captures/mukgeom/12-final-boss-kill-legend.mp4, start: 4.8, end: 8.2}
+      en: {video: ../../../captures/mukgeom/en/12-final-boss-kill-legend.mp4, start: 3.6, end: 7.0}
+      ja: {video: ../../../captures/mukgeom/ja/12-final-boss-kill-legend.mp4, start: 4.4, end: 7.8}
+    caption: {ko: "쓰러뜨리면\n전설 '천마의 관'", en: "Win it all:\nLEGENDARY crown", ja: "倒せば\n伝説「天魔の冠」"}
+    highlight: ["전설", "LEGENDARY", "伝説"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [boom@0.3, ding@2.3]
+  - dur: 3.6
+    bg:
+      ko: {image: ../../../captures/mukgeom/shots/15-final-boss-legend-crown.jpg, move: zoom_out, focus: [0.5, 0.4]}
+      en: {image: ../../../captures/mukgeom/en/shots/15-final-boss-legend-crown.jpg, move: zoom_out, focus: [0.5, 0.4]}
+      ja: {image: ../../../captures/mukgeom/ja/shots/15-final-boss-legend-crown.jpg, move: zoom_out, focus: [0.5, 0.4]}
+    pos_y: 1080
+    caption_style: {plate: true}
+    caption: {ko: "묵검: 천마의 길", en: "Mukgeom:\nPath of the Heavenly Demon", ja: "墨剣：天魔の道"}
+    sub: {ko: "천마검 · 혈마공 · 암영, 세로형 무협 RPG", en: "Vertical wuxia RPG · 3 martial paths", ja: "天魔剣・血魔功・暗影 縦画面武侠RPG"}
+    cta: {ko: "Google Play  묵검: 천마의 길", en: "Google Play  Mukgeom", ja: "Google Play · 墨剣：天魔の道"}
+    hide_brand: true
+    sfx: [ding]
+upload:
+  youtube:
+    title: {ko: "묵검: 천마의 길 — 공식 트레일러 (세로형 무협 RPG)", en: "Mukgeom: Path of the Heavenly Demon — Official Trailer (Vertical Wuxia RPG)", ja: "墨剣：天魔の道 — 公式トレーラー（縦画面武侠RPG）"}
+    text: {ko: "수묵화로 그린 세로형 무협 RPG '묵검: 천마의 길'\nGoogle Play에서 받기 👉 {link}", en: "Ink-painted vertical wuxia RPG: Mukgeom\nGet it on Google Play 👉 {link}", ja: "水墨画で描く縦画面武侠RPG『墨剣：天魔の道』\nGoogle Playで 👉 {link}"}
+    tags: {ko: "#묵검 #무협 #모바일RPG #안드로이드게임", en: "#Mukgeom #wuxia #mobileRPG #androidgame", ja: "#墨剣 #武侠 #スマホRPG #androidゲーム"}
