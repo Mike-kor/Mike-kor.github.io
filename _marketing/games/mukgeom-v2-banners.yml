@@ -1,0 +1,57 @@
+# 묵검 v2 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en/ja). "무협 땡길 때 확 하고 싶게".
+# 1024x500 = Play 그래픽 이미지, 1920x1080 = 와이드 배너·유튜브, 1200x628 = SNS 링크 카드.
+# 문구 근거: captures/mukgeom-v2/facts-v2.md. 3D·PvP·오프라인·무과금 같은 말 쓰지 않기.
+game: mukgeom
+name: {ko: "묵검: 천마의 길", en: "Mukgeom: Path of the Heavenly Demon", ja: "墨剣：天魔の道"}
+cta: {ko: "Google Play 에서 무료 다운로드", en: "Free on Google Play", ja: "Google Playで無料ダウンロード"}
+theme: {bg: "#0e0b0a", name: "#c9a45c", title: "#f6e7bf", sub: "#e0533c", frame: "#c9a45c"}
+sizes: [[1920, 1080], [1200, 628], [1024, 500]]
+banners:
+  - file: 01-wuxia-craving
+    bg: {clip: "_marketing/captures/mukgeom-v2/{lang}/15-cheonma-descends.mp4", at: {ko: 9.3, en: 7.9, ja: 7.9}}
+    frames:
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/04-cave-final-boss.mp4", at: 1.2}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/15-cheonma-descends.mp4", at: {ko: 9.3, en: 7.9, ja: 7.9}}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/08-knight-gear-fight.mp4", at: 3.0}
+    head: {ko: "무협이 땡길 땐,\n묵검 한 판", en: "Craving wuxia?\nDraw your blade.", ja: "武侠が恋しい夜は、\n墨剣で一太刀"}
+    sub: {ko: "수묵으로 그린 세로형 무협 RPG", en: "An ink-painted vertical wuxia RPG", ja: "水墨画で描く縦画面の武侠RPG"}
+    chips:
+      ko: ["8등신 무협 인물", "천마 강림", "흑풍 시련동", "한 손 세로 플레이"]
+      en: ["Redrawn wuxia heroes", "Heavenly Demon Descends", "Black Wind Cave", "One-handed play"]
+      ja: ["八頭身の武侠キャラ", "天魔降臨", "黒風試練洞", "片手で縦持ち"]
+  - file: 02-black-wind-cave
+    bg: {clip: "_marketing/captures/mukgeom-v2/{lang}/01-cave-entry.mp4", at: 7.0}
+    frames:
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/01-cave-entry.mp4", at: 7.0}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/02-cave-mid-boss.mp4", at: 1.1}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/04-cave-final-boss.mp4", at: 1.2}
+    head: {ko: "두 시간마다 열리는\n흑풍 시련동", en: "Every two hours,\nthe Black Wind Cave opens", ja: "2時間ごとに開く\n黒風試練洞"}
+    sub: {ko: "스무 마리를 베고, 두 보스를 넘어라", en: "Cut down twenty. Overcome two bosses.", ja: "二十体を斬り、二体のボスを越えよ"}
+    chips:
+      ko: ["★ 80% · ★★ 90% · ★★★ 100%", "쓰러져도 보상은 지킨다", "보상 2배"]
+      en: ["★ 80% · ★★ 90% · ★★★ 100%", "Fall and keep your loot", "2× rewards"]
+      ja: ["★80%・★★90%・★★★100%", "倒れても報酬は守る", "報酬2倍"]
+  - file: 03-refine-gamble
+    bg: {clip: "_marketing/captures/mukgeom-v2/{lang}/13-enchant-evaporate.mp4", at: 5.0}
+    frames:
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/12-enchant-success.mp4", at: {ko: 3.6, en: 3.5, ja: 3.3}}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/13-enchant-evaporate.mp4", at: 5.0}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/14-enchant-bless-jump.mp4", at: 3.5}
+    head: {ko: "+7 제련 33%.\n실패하면 칼이 증발", en: "+7 refine: 33%.\nFail, and it's gone.", ja: "+7精錬は33%。\n失敗すれば剣が蒸発"}
+    sub: {ko: "운이 좋으면 축복! 단번에 +2", en: "Get lucky: Blessed! +2 at once", ja: "運が良ければ 祝福！一気に+2"}
+    chips:
+      ko: ["+6까지는 안전", "확률은 대장간에 표시"]
+      en: ["Safe up to +6", "Odds shown at the smithy"]
+      ja: ["+6までは安全", "確率は鍛冶屋で表示"]
+  - file: 04-heroes-redrawn
+    bg: {clip: "_marketing/captures/mukgeom-v2/{lang}/07-job-three-paths.mp4", at: 2.5}
+    frames:
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/08-knight-gear-fight.mp4", at: 3.0}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/09-mage-gear-fight.mp4", at: 4.0}
+      - {clip: "_marketing/captures/mukgeom-v2/{lang}/10-elf-gear-fight.mp4", at: 4.0}
+    head: {ko: "입은 장비가\n몸에 그대로", en: "Your gear,\nright on your hero", ja: "装備が\nそのまま体に"}
+    sub: {ko: "새로 그린 8등신 천마검 · 혈마공 · 암영", en: "Three redrawn paths: Blade, Blood, Shadow", ja: "描き直した八頭身 天魔剣・血魔功・暗影"}
+    chips:
+      ko: ["Lv12 세 갈래 길", "중국검 · 보주 · 철선"]
+      en: ["Choose your path at Lv12", "Sword · Orb · Iron fan"]
+      ja: ["Lv12で三つの道", "剣・宝珠・鉄扇"]

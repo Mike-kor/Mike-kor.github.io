@@ -1,0 +1,133 @@
+# 묵검 v2 스토어 트레일러 (8등신·흑풍 시련동 업데이트). 내레이션 없음, 합성 배경음만. 게임 소리 안 넣음.
+# 화면은 전부 실제 게임 녹화(captures/mukgeom-v2). 문구 근거 facts-v2.md. 세로로 렌더 → 가로 1920x1080 판도 만든다.
+id: mk-t002-trailer-v2
+game: mukgeom
+angle: cave
+claims: [cheonma-descend, final-boss, legend-crown, refine-odds, refine-evaporate, refine-bless, three-paths, vertical-wuxia]
+bgm: {synth: fantasy, bpm: 124, volume: 0.9}
+scenes:
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/01-cave-entry.mp4, start: 7.0, end: 10.0}
+      en: {video: ../../../captures/mukgeom-v2/en/01-cave-entry.mp4, start: 7.0, end: 10.0}
+      ja: {video: ../../../captures/mukgeom-v2/ja/01-cave-entry.mp4, start: 7.0, end: 10.0}
+    caption: {ko: "두 시간마다 열리는\n흑풍 시련동", en: "Every two hours…\nthe BLACK WIND CAVE opens", ja: "2時間ごとに開く\n黒風試練洞"}
+    highlight: ["흑풍 시련동", "BLACK WIND CAVE", "黒風試練洞"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    sfx: [whoosh, boom@0.3]
+    thumbnail: true
+    thumb_at: 0.6
+  - dur: 2.8
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/02-cave-mid-boss.mp4, start: 0.6, end: 3.4}
+      en: {video: ../../../captures/mukgeom-v2/en/02-cave-mid-boss.mp4, start: 0.5, end: 3.3}
+      ja: {video: ../../../captures/mukgeom-v2/ja/02-cave-mid-boss.mp4, start: 0.5, end: 3.3}
+    caption: {ko: "스무 마리를 베고\n두 보스를 넘어라", en: "Cut down twenty.\nOvercome two bosses.", ja: "二十体を斬り\n二体のボスを越えよ"}
+    pos_y: 1560
+    caption_style: {plate: true}
+    sfx: [alarm]
+  - dur: 2.8
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/04-cave-final-boss.mp4, start: 0.6, end: 3.4}
+      en: {video: ../../../captures/mukgeom-v2/en/04-cave-final-boss.mp4, start: 0.6, end: 3.4}
+      ja: {video: ../../../captures/mukgeom-v2/ja/04-cave-final-boss.mp4, start: 0.6, end: 3.4}
+    caption: {ko: "시련동의 주인이\n깨어났다", en: "The master of the cave\nAWAKENS", ja: "試練洞の主が\n目覚めた"}
+    highlight: ["AWAKENS"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    sfx: [boom@0.3]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/05-cave-clear.mp4, start: 6.6, end: 9.6}
+      en: {video: ../../../captures/mukgeom-v2/en/05-cave-clear.mp4, start: 6.5, end: 9.5}
+      ja: {video: ../../../captures/mukgeom-v2/ja/05-cave-clear.mp4, start: 6.9, end: 9.9}
+    caption: {ko: "끝까지 돌파하면\n보상 100%", en: "Clear it all:\n100% of the reward", ja: "突破で★★★\n報酬100%"}
+    highlight: ["100%"]
+    pos_y: 1560
+    caption_style: {plate: true}
+    sfx: [ding@0.5]
+  - dur: 3.2
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/08-knight-gear-fight.mp4, start: 2.5, end: 5.7}
+      en: {video: ../../../captures/mukgeom-v2/en/08-knight-gear-fight.mp4, start: 2.5, end: 5.7}
+      ja: {video: ../../../captures/mukgeom-v2/ja/08-knight-gear-fight.mp4, start: 2.5, end: 5.7}
+    caption: {ko: "새로 그린 8등신\n입은 장비가 몸에 그대로", en: "All-new heroes:\nyour gear, right on you", ja: "描き直した八頭身\n装備がそのまま体に"}
+    highlight: ["8등신", "All-new", "八頭身"]
+    pos_y: 1600
+    caption_style: {plate: true}
+    sfx: [whoosh]
+  - dur: 2.6
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/07-job-three-paths.mp4, start: 0.5, end: 3.1}
+      en: {video: ../../../captures/mukgeom-v2/en/07-job-three-paths.mp4, start: 0.5, end: 3.1}
+      ja: {video: ../../../captures/mukgeom-v2/ja/07-job-three-paths.mp4, start: 0.5, end: 3.1}
+    caption: {ko: "천마검, 혈마공, 암영\n세 갈래 길", en: "Blade, Blood, Shadow:\nthree martial paths", ja: "天魔剣・血魔功・暗影\n三つの道"}
+    pos_y: 1640
+    caption_style: {plate: true}
+    sfx: [ding]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/15-cheonma-descends.mp4, start: 8.5, end: 11.5}
+      en: {video: ../../../captures/mukgeom-v2/en/15-cheonma-descends.mp4, start: 7.1, end: 10.1}
+      ja: {video: ../../../captures/mukgeom-v2/ja/15-cheonma-descends.mp4, start: 7.1, end: 10.1}
+    caption: {ko: "Lv52\n천마 강림", en: "Lv52\nThe Heavenly Demon Descends", ja: "Lv52\n天魔降臨"}
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [boom@0.5]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/13-enchant-evaporate.mp4, start: 2.8, end: 5.8}
+      en: {video: ../../../captures/mukgeom-v2/en/13-enchant-evaporate.mp4, start: 2.8, end: 5.8}
+      ja: {video: ../../../captures/mukgeom-v2/ja/13-enchant-evaporate.mp4, start: 2.8, end: 5.8}
+    caption: {ko: "+7 제련 33%\n실패하면 칼 증발", en: "+7 refine: 33%\nFail = sword GONE", ja: "+7精錬 成功33%\n失敗で剣が蒸発"}
+    highlight: ["33%", "증발", "GONE", "蒸発"]
+    pos: top
+    caption_style: {plate: true}
+    sfx: [whoosh, boom@0.7]
+  - dur: 2.6
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/14-enchant-bless-jump.mp4, start: 2.2, end: 4.8}
+      en: {video: ../../../captures/mukgeom-v2/en/14-enchant-bless-jump.mp4, start: 2.3, end: 4.9}
+      ja: {video: ../../../captures/mukgeom-v2/ja/14-enchant-bless-jump.mp4, start: 2.2, end: 4.8}
+    caption: {ko: "운이 좋으면\n축복! 단번에 +2", en: "Get lucky:\nBlessed! +2 at once", ja: "運が良ければ\n祝福！一気に+2"}
+    highlight: ["+2"]
+    pos: top
+    caption_style: {plate: true}
+    sfx: [ding@0.4]
+  - dur: 2.8
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/17-final-boss-appears.mp4, start: 1.0, end: 3.8}
+      en: {video: ../../../captures/mukgeom-v2/en/17-final-boss-appears.mp4, start: 0.5, end: 3.3}
+      ja: {video: ../../../captures/mukgeom-v2/ja/17-final-boss-appears.mp4, start: 0.5, end: 3.3}
+    caption: {ko: "끝판왕\n전대 천마의 잔영", en: "Final boss:\nShade of the Former Demon Lord", ja: "ラスボス\n先代天魔の残影"}
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [alarm]
+  - dur: 2.8
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/18-final-boss-kill-legend.mp4, start: 8.0, end: 10.8}
+      en: {video: ../../../captures/mukgeom-v2/en/18-final-boss-kill-legend.mp4, start: 7.5, end: 10.2}
+      ja: {video: ../../../captures/mukgeom-v2/ja/18-final-boss-kill-legend.mp4, start: 4.9, end: 7.7}
+    caption: {ko: "쓰러뜨리면\n전설 '천마의 관'", en: "Win it all:\nLEGENDARY crown", ja: "倒せば\n伝説「天魔の冠」"}
+    highlight: ["전설", "LEGENDARY", "伝説"]
+    pos_y: 1500
+    caption_style: {plate: true}
+    sfx: [boom@0.2, ding@1.8]
+  - dur: 3.6
+    bg:
+      ko: {video: ../../../captures/mukgeom-v2/ko/06-hero-select.mp4, start: 0.0, end: 3.6}
+      en: {video: ../../../captures/mukgeom-v2/en/06-hero-select.mp4, start: 0.0, end: 3.6}
+      ja: {video: ../../../captures/mukgeom-v2/ja/06-hero-select.mp4, start: 0.0, end: 3.6}
+    pos_y: 1380
+    caption_style: {plate: true}
+    caption: {ko: "무협이 땡길 땐\n묵검 한 판", en: "Craving wuxia?\nDraw your blade.", ja: "武侠が恋しい夜は\n墨剣で一太刀"}
+    sub: {ko: "수묵으로 그린 세로형 무협 RPG", en: "Ink-painted vertical wuxia RPG", ja: "水墨画で描く縦画面武侠RPG"}
+    cta: {ko: "Google Play  묵검: 천마의 길", en: "Google Play  Mukgeom", ja: "Google Play · 墨剣：天魔の道"}
+    hide_brand: true
+    sfx: [ding]
+upload:
+  youtube:
+    title: {ko: "묵검: 천마의 길 — 업데이트 트레일러 (흑풍 시련동 · 8등신)", en: "Mukgeom: Path of the Heavenly Demon — Update Trailer (Black Wind Cave)", ja: "墨剣：天魔の道 — アップデートトレーラー（黒風試練洞）"}
+    text: {ko: "수묵으로 그린 세로형 무협 RPG '묵검: 천마의 길'\n새 시련 흑풍 시련동, 새로 그린 8등신 무협 인물\nGoogle Play에서 받기 👉 {link}", en: "Ink-painted vertical wuxia RPG: Mukgeom\nNew trial: Black Wind Cave · all-new heroes\nGet it on Google Play 👉 {link}", ja: "水墨画で描く縦画面武侠RPG『墨剣：天魔の道』\n新試練・黒風試練洞、八頭身で描き直したキャラ\nGoogle Playで 👉 {link}"}
+    tags: {ko: "#묵검 #무협 #모바일RPG #안드로이드게임", en: "#Mukgeom #wuxia #mobileRPG #androidgame", ja: "#墨剣 #武侠 #スマホRPG #androidゲーム"}

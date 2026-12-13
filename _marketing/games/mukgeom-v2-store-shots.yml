@@ -1,0 +1,47 @@
+# 묵검 v2(8등신·흑풍 시련동 업데이트) 스토어 스크린샷 8장, ko/en/ja.
+# 문구 근거: _marketing/captures/mukgeom-v2/facts-v2.md. 프레임은 실제 녹화(captures/mukgeom-v2).
+# 옻칠 먹판 + 금니 UI에 맞춘 색.
+game: mukgeom
+name: {ko: "묵검: 천마의 길", en: "Mukgeom: Path of the Heavenly Demon", ja: "墨剣：天魔の道"}
+theme: {bg: "#0e0b0a", top: "#2a1f19", bot: "#120d0b", name: "#c9a45c", title: "#f3e3b8", stroke: "#000000", sub: "#e0533c", frame: "#c9a45c"}
+shots:
+  - file: 01-cave-entry
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/01-cave-entry.mp4, en: _marketing/captures/mukgeom-v2/en/01-cave-entry.mp4, ja: _marketing/captures/mukgeom-v2/ja/01-cave-entry.mp4}
+    at: {ko: 7.0, en: 7.0, ja: 7.0}
+    title: {ko: "새 시련, 흑풍 시련동", en: "New trial: Black Wind Cave", ja: "新試練・黒風試練洞"}
+    sub: {ko: "두 시간마다 열린다. 스무 마리, 두 보스", en: "Opens every 2 hours. 20 foes, 2 bosses", ja: "2時間ごとに開く。二十体と二体のボス"}
+  - file: 02-cave-mid-boss
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/02-cave-mid-boss.mp4, en: _marketing/captures/mukgeom-v2/en/02-cave-mid-boss.mp4, ja: _marketing/captures/mukgeom-v2/ja/02-cave-mid-boss.mp4}
+    at: {ko: 1.1, en: 1.1, ja: 1.1}
+    title: {ko: "중간 보스 출현!", en: "Mid-boss appears!", ja: "中ボス出現！"}
+    sub: {ko: "★ 하나만 따도 보상 80%는 지킨다", en: "Even one ★ keeps 80% of the reward", ja: "★ひとつでも報酬の80%は守る"}
+  - file: 03-cave-final-boss
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/04-cave-final-boss.mp4, en: _marketing/captures/mukgeom-v2/en/04-cave-final-boss.mp4, ja: _marketing/captures/mukgeom-v2/ja/04-cave-final-boss.mp4}
+    at: {ko: 1.2, en: 1.2, ja: 1.2}
+    title: {ko: "시련동의 주인이 깨어났다", en: "The master of the cave awakens", ja: "試練洞の主が目覚めた"}
+    sub: {ko: "최종 보스까지 넘으면 ★★★ 보상 100%", en: "Beat the final boss for ★★★ and 100%", ja: "最終ボスを越えれば★★★、報酬100%"}
+  - file: 04-hero-gear
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/08-knight-gear-fight.mp4, en: _marketing/captures/mukgeom-v2/en/08-knight-gear-fight.mp4, ja: _marketing/captures/mukgeom-v2/ja/08-knight-gear-fight.mp4}
+    at: {ko: 3.0, en: 3.0, ja: 3.0}
+    title: {ko: "입은 장비가 몸에 그대로", en: "Every piece of gear, right on you", ja: "装備がそのまま体に"}
+    sub: {ko: "새로 그린 8등신 무협 인물", en: "All-new, fully redrawn wuxia heroes", ja: "八頭身で描き直した武侠キャラ"}
+  - file: 05-three-paths
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/07-job-three-paths.mp4, en: _marketing/captures/mukgeom-v2/en/07-job-three-paths.mp4, ja: _marketing/captures/mukgeom-v2/ja/07-job-three-paths.mp4}
+    at: {ko: 2.5, en: 2.5, ja: 2.5}
+    title: {ko: "천마검 · 혈마공 · 암영", en: "Three martial paths", ja: "天魔剣・血魔功・暗影"}
+    sub: {ko: "Lv12, 세 갈래 길 중 하나를 고른다", en: "At Lv12, choose the path you'll walk", ja: "Lv12、三つの道からひとつを選ぶ"}
+  - file: 06-cheonma-descends
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/15-cheonma-descends.mp4, en: _marketing/captures/mukgeom-v2/en/15-cheonma-descends.mp4, ja: _marketing/captures/mukgeom-v2/ja/15-cheonma-descends.mp4}
+    at: {ko: 9.3, en: 7.9, ja: 7.9}
+    title: {ko: "Lv52, 천마 강림", en: "Lv52: The Heavenly Demon Descends", ja: "Lv52、天魔降臨"}
+    sub: {ko: "경지가 오를수록 검은 빨라진다", en: "Climb the realms, strike faster", ja: "境地が上がるほど、剣は速くなる"}
+  - file: 07-evaporate
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/13-enchant-evaporate.mp4, en: _marketing/captures/mukgeom-v2/en/13-enchant-evaporate.mp4, ja: _marketing/captures/mukgeom-v2/ja/13-enchant-evaporate.mp4}
+    at: {ko: 5.0, en: 5.0, ja: 5.0}
+    title: {ko: "실패하면, 칼이 증발", en: "Fail, and your sword evaporates", ja: "失敗すれば、剣が蒸発"}
+    sub: {ko: "+7 제련 성공 33%, 두근두근 한판 승부", en: "+7 refine: 33% to succeed", ja: "+7精錬の成功率33%、一発勝負"}
+  - file: 08-legend-crown
+    clip: {ko: _marketing/captures/mukgeom-v2/ko/18-final-boss-kill-legend.mp4, en: _marketing/captures/mukgeom-v2/en/18-final-boss-kill-legend.mp4, ja: _marketing/captures/mukgeom-v2/ja/18-final-boss-kill-legend.mp4}
+    at: {ko: 9.6, en: 9.3, ja: 6.2}
+    title: {ko: "전설! 천마의 관", en: "Legendary! Heavenly Demon's Crown", ja: "伝説！天魔の冠"}
+    sub: {ko: "끝판왕 전대 천마의 잔영을 쓰러뜨려라", en: "Defeat the Shade of the Former Demon Lord", ja: "ラスボス・先代天魔の残影を倒せ"}
