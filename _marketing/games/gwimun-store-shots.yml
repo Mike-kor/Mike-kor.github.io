@@ -1,0 +1,47 @@
+# 귀문 스토어 스크린샷 8장 (가로 1920x1080, ko/en). 게임에 일본어 없음.
+# 근거: captures/gwimun/facts.md. 층 수·도감 칸 수는 문서마다 달라 쓰지 않음. 엔딩(피날레·10층 진혼) 안 씀.
+game: gwimun
+name: {ko: "귀문: 너, 죽은 거 알고 있어?", en: "Gwimun: You Know You're Dead, Right?"}
+layout: landscape
+theme: {bg: "#0b0708", top: "#2a0c0e", bot: "#0b0708", name: "#c9a07a", title: "#f2e6dc", stroke: "#000000", sub: "#e04545", frame: "#7a2a2a"}
+shots:
+  - file: 01-funeral
+    clip: {ko: _marketing/captures/gwimun/ko/02-funeral-two-portraits.mp4, en: _marketing/captures/gwimun/en/02-funeral-two-portraits.mp4}
+    at: {ko: 5, en: 5}
+    title: {ko: "내 장례식장에서 눈을 떴다", en: "I woke up at my own funeral"}
+    sub: {ko: "그런데 영정은 두 장이었다", en: "But there were two portraits"}
+  - file: 02-ledger
+    clip: {ko: _marketing/captures/gwimun/ko/05-ledger-sister-sold.mp4, en: _marketing/captures/gwimun/en/05-ledger-sister-sold.mp4}
+    at: {ko: 9, en: 9}
+    title: {ko: "저승 명부: 동생 — 팔림", en: "The ledger of the dead: my sister — SOLD"}
+    sub: {ko: "49일 안에 지옥계단을 올라 동생을 되찾아라", en: "Climb the stairs of hell in 49 days and take her back"}
+  - file: 03-thousand-eyes
+    clip: {ko: _marketing/captures/gwimun/ko/07-floor1-cheonmok-boss.mp4, en: _marketing/captures/gwimun/en/07-floor1-cheonmok-boss.mp4}
+    at: {ko: 3, en: 3}
+    title: {ko: "층마다 처음 보는 귀신", en: "A new ghost on every floor"}
+    sub: {ko: "천 개의 눈, 천목귀", en: "The Thousand-Eyed Ghost"}
+  - file: 04-gaze
+    clip: {ko: _marketing/captures/gwimun/ko/07-floor1-cheonmok-boss.mp4, en: _marketing/captures/gwimun/en/07-floor1-cheonmok-boss.mp4}
+    at: {ko: 12, en: 12}
+    title: {ko: "시선에 닿지 마라", en: "Don't let its gaze touch you"}
+    sub: {ko: "귀신의 몸에 맞춘 싸움", en: "Every ghost fights in its own way"}
+  - file: 05-bride
+    clip: {ko: _marketing/captures/gwimun/ko/12-floor3-upside-down-bride.mp4, en: _marketing/captures/gwimun/en/12-floor3-upside-down-bride.mp4}
+    at: {ko: 1, en: 1}
+    title: {ko: "천장을 거꾸로 걷는 신부", en: "The bride who walks upside down"}
+    sub: {ko: "방을 잘못 들어오면, 그녀가 기다린다", en: "Enter the wrong room, and she is waiting"}
+  - file: 06-hundred-hands
+    clip: {ko: _marketing/captures/gwimun/ko/13-floor4-hundred-hands.mp4, en: _marketing/captures/gwimun/en/13-floor4-hundred-hands.mp4}
+    at: {ko: 21, en: 21}
+    title: {ko: "백 개의 손이 뻗어 온다", en: "A hundred hands reach for you"}
+    sub: {ko: "보스마다 다른 공략", en: "Every boss, a different puzzle"}
+  - file: 07-dokkaebi-cup
+    clip: {ko: _marketing/captures/gwimun/ko/11-floor3-dokkaebi-cup.mp4, en: _marketing/captures/gwimun/en/11-floor3-dokkaebi-cup.mp4}
+    at: {ko: 3, en: 3}
+    title: {ko: "방마다 숨은 괴담", en: "A ghost story behind every door"}
+    sub: {ko: "도깨비와 잔 돌리기", en: "A game of cups with a dokkaebi"}
+  - file: 08-requiem
+    clip: {ko: _marketing/captures/gwimun/ko/08-floor1-requiem.mp4, en: _marketing/captures/gwimun/en/08-floor1-requiem.mp4}
+    at: {ko: 18, en: 18}
+    title: {ko: "사연 조각을 모아, 진혼", en: "Gather the fragments. Lay them to rest."}
+    sub: {ko: "귀신의 생전을 밝히는 추리", en: "Uncover who each ghost once was"}

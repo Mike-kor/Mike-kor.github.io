@@ -1,0 +1,18 @@
+# 귀문 — 마케팅용 "확인된 사실" 카드. 근거 상세: captures/gwimun/facts.md
+id: gwimun
+name: {ko: "귀문: 너, 죽은 거 알고 있어?", en: "Gwimun: You Know You're Dead, Right?"}
+status: unreleased        # Android com.indangsoft.gwimun 0.1.0, 스토어 주소 없음
+platform: android
+source_repo: go-dokkaebi  # 맥미니 /Volumes/ex512/github/go-dokkaebi (읽기 전용)
+links:
+  play: ""
+assets:
+  icon: assets/app-icons/gwimun.png   # 없음
+facts:
+  - {id: own-funeral, text: "심장이 멈추고 내 장례식장에서 눈을 뜬다. 영정이 두 장", source: "GAME_BRIEF.md, 클립 01-02"}
+  - {id: sister-sold, text: "저승 명부에 동생이 '팔림'. 49일 안에 지옥계단을 올라 되찾는다", source: "store_listing_ko.md, 클립 05"}
+  - {id: ghost-per-floor, text: "층마다 처음 보는 귀신과 그 몸에 맞춘 싸움", source: "ghost_book.gd:20-29"}
+  - {id: ghost-stories, text: "방마다 숨은 괴담 (도깨비 잔 등)", source: "docs/LANDING_TALES.md"}
+  - {id: requiem, text: "사연 조각을 모아 귀신의 생전을 밝히고 진혼", source: "GAME_BRIEF 3, main.gd 진혼"}
+do_not_claim:
+  - 층 수·도감 칸 수(문서마다 다름), 피날레·10층 진혼, KPop Demon Hunters 연상 표현

@@ -1,0 +1,47 @@
+# 귀문 가로형 홍보 이미지 (장점 4종 × 3크기 × ko/en). 층 수·도감 칸 수, 엔딩, KPop Demon Hunters 연상 표현 금지.
+game: gwimun
+name: {ko: "귀문: 너, 죽은 거 알고 있어?", en: "Gwimun: You Know You're Dead, Right?"}
+cta: {ko: "Google Play", en: "Google Play"}
+theme: {bg: "#0b0708", name: "#c9a07a", title: "#f2e6dc", sub: "#e04545", frame: "#7a2a2a"}
+sizes: [[1920, 1080], [1200, 628], [1024, 500]]
+banners:
+  - file: 01-own-funeral
+    bg: {clip: "_marketing/captures/gwimun/{lang}/02-funeral-two-portraits.mp4", at: 5}
+    frames:
+      - {clip: "_marketing/captures/gwimun/{lang}/02-funeral-two-portraits.mp4", at: 5}
+      - {clip: "_marketing/captures/gwimun/{lang}/05-ledger-sister-sold.mp4", at: 9}
+    head: {ko: "너, 죽은 거\n알고 있어?", en: "You know\nyou're dead, right?"}
+    sub: {ko: "내 장례식장에서 눈을 떴다. 49일 안에 동생을 되찾아라", en: "I woke at my own funeral. 49 days to take my sister back"}
+    chips:
+      ko: ["팔려 간 동생", "저승 명부", "49일"]
+      en: ["A sister sold", "The ledger of the dead", "49 days"]
+  - file: 02-new-ghosts
+    bg: {clip: "_marketing/captures/gwimun/{lang}/07-floor1-cheonmok-boss.mp4", at: 12}
+    frames:
+      - {clip: "_marketing/captures/gwimun/{lang}/07-floor1-cheonmok-boss.mp4", at: 12}
+      - {clip: "_marketing/captures/gwimun/{lang}/12-floor3-upside-down-bride.mp4", at: 1}
+    head: {ko: "층마다,\n처음 보는 귀신", en: "A new ghost\non every floor"}
+    sub: {ko: "천 개의 눈, 거꾸로 걷는 신부, 백 개의 손", en: "A thousand eyes, an upside-down bride, a hundred hands"}
+    chips:
+      ko: ["귀신마다 다른 싸움", "보스 공략"]
+      en: ["Each ghost fights differently", "Boss puzzles"]
+  - file: 03-ghost-stories
+    bg: {clip: "_marketing/captures/gwimun/{lang}/11-floor3-dokkaebi-cup.mp4", at: 3}
+    frames:
+      - {clip: "_marketing/captures/gwimun/{lang}/11-floor3-dokkaebi-cup.mp4", at: 3}
+      - {clip: "_marketing/captures/gwimun/{lang}/06-floor1-explore-clues.mp4", at: 3}
+    head: {ko: "방마다\n숨은 괴담", en: "A ghost story\nbehind every door"}
+    sub: {ko: "도깨비 잔 돌리기, 꼬마 귀신 술래잡기", en: "Cups with a dokkaebi, tag with a child ghost"}
+    chips:
+      ko: ["한국 괴담", "사연 조각 줍기"]
+      en: ["Korean folk horror", "Collect story fragments"]
+  - file: 04-requiem
+    bg: {clip: "_marketing/captures/gwimun/{lang}/08-floor1-requiem.mp4", at: 18}
+    frames:
+      - {clip: "_marketing/captures/gwimun/{lang}/08-floor1-requiem.mp4", at: 18}
+      - {clip: "_marketing/captures/gwimun/{lang}/17-memory-flashback.mp4", at: 12}
+    head: {ko: "퇴마할까,\n성불시킬까", en: "Exorcise them,\nor set them free?"}
+    sub: {ko: "사연을 모아 귀신의 생전을 밝히고, 진혼한다", en: "Piece together who they were, then lay them to rest"}
+    chips:
+      ko: ["퇴마 · 동료 · 성불", "진혼 영상", "남매의 기억"]
+      en: ["Exorcise · Ally · Release", "Requiem scenes", "A sibling's memories"]

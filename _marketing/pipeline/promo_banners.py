@@ -108,7 +108,7 @@ def make(b, lang, spec, W, H, tmp, cache):
             first_x = x1 - int(w2 * 0.28)
         else:
             first_x = x1
-        xs = [max(first_x, int(W * 0.40))]
+        xs = [x1]
     else:  # 세로 게임: 세로 카드 2~3장 (가운데가 크고 앞)
         fh = int(H * 0.86)
         fw = int(fh * 9 / 16)
@@ -135,9 +135,18 @@ def make(b, lang, spec, W, H, tmp, cache):
         d.text((left, y), line, font=hf, fill=th["title"], stroke_width=max(2, int(4 * u)), stroke_fill="#000000")
         y += int(hl)
     y += int(14 * u)
-    sf = fit(d, b["sub"][lang], lambda s: body_font(lang, s, 700), int(46 * u), text_w)
-    d.text((left, y), b["sub"][lang], font=sf, fill=th["sub"], stroke_width=max(1, int(2 * u)), stroke_fill="#000000")
-    y += int(sf.size * 1.6)
+    sub = b["sub"][lang]
+    mk = lambda s: body_font(lang, s, 700)
+    sf = fit(d, sub, mk, int(46 * u), text_w, min_size=int(34 * u))
+    if d.textlength(sub, font=sf) > text_w:  # 너무 길면 두 줄로
+        words = sub.split(" ")
+        best = min(range(1, len(words)), key=lambda i: abs(len(" ".join(words[:i])) - len(" ".join(words[i:]))), default=1)
+        sub = " ".join(words[:best]) + "\n" + " ".join(words[best:])
+        sf = fit(d, sub, mk, int(46 * u), text_w, min_size=int(22 * u))
+    for line in sub.split("\n"):
+        d.text((left, y), line, font=sf, fill=th["sub"], stroke_width=max(1, int(2 * u)), stroke_fill="#000000")
+        y += int(sf.size * 1.3)
+    y += int(sf.size * 0.3)
     # 장점 칩
     chips = b.get("chips", {}).get(lang, [])
     if chips and H >= 600:

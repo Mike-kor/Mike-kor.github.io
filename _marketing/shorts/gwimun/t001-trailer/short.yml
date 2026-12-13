@@ -1,0 +1,132 @@
+# 귀문 트레일러 (가로 1920x1080, render_landscape.py). 내레이션 없음, 합성 배경음만.
+# 층 수·도감 칸 수 안 씀, 피날레·10층 진혼(무명동자) 안 씀. 화면은 게임 내장 자동 플레이 녹화(seed 7).
+id: gw-t001-trailer
+game: gwimun
+angle: hook
+claims: [own-funeral, sister-sold, ghost-per-floor, ghost-stories, requiem]
+bgm: {synth: fantasy, bpm: 84, volume: 0.8}
+scenes:
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/01-heartbeat-flatline.mp4, start: 0, end: 4}
+      en: {video: ../../../captures/gwimun/en/01-heartbeat-flatline.mp4, start: 0, end: 4}
+    hide_brand: true
+    sfx: [boom@3.4]
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/02-funeral-two-portraits.mp4, start: 0.5, end: 4.5}
+      en: {video: ../../../captures/gwimun/en/02-funeral-two-portraits.mp4, start: 0.5, end: 4.5}
+    caption: {ko: "내 장례식장에서 눈을 떴다", en: "I woke up at my own funeral"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [whoosh]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/02-funeral-two-portraits.mp4, start: 4.5, end: 8}
+      en: {video: ../../../captures/gwimun/en/02-funeral-two-portraits.mp4, start: 4.5, end: 8}
+    caption: {ko: "그런데 영정은, 두 장이었다", en: "But there were two portraits"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [boom@0.3]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/03-stepmother-laugh.mp4, start: 1, end: 4.5}
+      en: {video: ../../../captures/gwimun/en/03-stepmother-laugh.mp4, start: 1, end: 4.5}
+    caption: {ko: "전화기 너머로 웃는 새엄마", en: "My stepmother, laughing on the phone"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [whoosh]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/04-truck-crash.mp4, start: 6, end: 9}
+      en: {video: ../../../captures/gwimun/en/04-truck-crash.mp4, start: 6, end: 9}
+    hide_brand: true
+    sfx: [boom@1.8]
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/05-ledger-sister-sold.mp4, start: 7, end: 11}
+      en: {video: ../../../captures/gwimun/en/05-ledger-sister-sold.mp4, start: 7, end: 11}
+    caption: {ko: "저승 명부에 적힌 동생, 팔림", en: "The ledger says my sister was SOLD"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [alarm]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/07-floor1-cheonmok-boss.mp4, start: 2, end: 5.5}
+      en: {video: ../../../captures/gwimun/en/07-floor1-cheonmok-boss.mp4, start: 2, end: 5.5}
+    caption: {ko: "층마다, 처음 보는 귀신", en: "A new ghost on every floor"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [boom@0.5]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/07-floor1-cheonmok-boss.mp4, start: 11.5, end: 14.5}
+      en: {video: ../../../captures/gwimun/en/07-floor1-cheonmok-boss.mp4, start: 11.5, end: 14.5}
+    hide_brand: true
+    sfx: [whoosh]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/10-floor2-seolgwi-tongue.mp4, start: 16, end: 19.5}
+      en: {video: ../../../captures/gwimun/en/10-floor2-seolgwi-tongue.mp4, start: 16, end: 19.5}
+    caption: {ko: "바닥까지 자라는 혀", en: "A tongue that grows to the floor"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [boom@1.0]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/12-floor3-upside-down-bride.mp4, start: 0.3, end: 3.8}
+      en: {video: ../../../captures/gwimun/en/12-floor3-upside-down-bride.mp4, start: 0.3, end: 3.8}
+    caption: {ko: "천장을 거꾸로 걷는 신부", en: "The bride who walks upside down"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [whoosh]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/13-floor4-hundred-hands.mp4, start: 19, end: 22.5}
+      en: {video: ../../../captures/gwimun/en/13-floor4-hundred-hands.mp4, start: 19, end: 22.5}
+    caption: {ko: "백 개의 손이 뻗어 온다", en: "A hundred hands reach for you"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [boom@0.8]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/11-floor3-dokkaebi-cup.mp4, start: 1.5, end: 5}
+      en: {video: ../../../captures/gwimun/en/11-floor3-dokkaebi-cup.mp4, start: 1.5, end: 5}
+    caption: {ko: "방마다 숨은 괴담", en: "A ghost story behind every door"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [ding@1.0]
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/08-floor1-requiem.mp4, start: 15, end: 19}
+      en: {video: ../../../captures/gwimun/en/08-floor1-requiem.mp4, start: 15, end: 19}
+    caption: {ko: "사연을 모아, 진혼", en: "Gather their stories. Lay them to rest."}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [ding@0.5]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/14-floor10-nameless-appears.mp4, start: 1.5, end: 4.5}
+      en: {video: ../../../captures/gwimun/en/14-floor10-nameless-appears.mp4, start: 1.5, end: 4.5}
+    hide_brand: true
+    sfx: [boom@0.4]
+  - dur: 4.5
+    bg:
+      ko: {video: ../../../captures/gwimun/ko/02-funeral-two-portraits.mp4, start: 4, end: 8.5}
+      en: {video: ../../../captures/gwimun/en/02-funeral-two-portraits.mp4, start: 4, end: 8.5}
+    caption: {ko: "너, 죽은 거 알고 있어?", en: "You know you're dead, right?"}
+    sub: {ko: "귀문, Google Play", en: "Gwimun, on Google Play"}
+    pos_y: 820
+    caption_style: {plate: true, size: 72}
+    hide_brand: true
+    sfx: [boom]
