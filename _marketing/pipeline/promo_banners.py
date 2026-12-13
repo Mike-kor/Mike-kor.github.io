@@ -83,26 +83,44 @@ def make(b, lang, spec, W, H, tmp, cache):
     d = ImageDraw.Draw(im)
     u = H / 1080  # 1080 기준 비율
 
-    # 오른쪽: 게임 화면 카드 (가운데 것이 가장 크고 앞)
+    # 오른쪽: 게임 화면 카드
     frames = [grab(f, lang, tmp, cache) for f in b["frames"]]
-    fh = int(H * 0.86)
-    fw = int(fh * 9 / 16)
-    n = len(frames)
-    gap = int(fw * 0.62)
-    right = W - int(36 * u)
-    xs = [right - fw - gap * (n - 1 - i) for i in range(n)]
-    order = list(range(n)) if n < 3 else [0, 2, 1]
-    for i in order:
-        scale = 1.0 if (n < 3 and i == n - 1) or (n >= 3 and i == 1) else 0.88
-        w2, h2 = int(fw * scale), int(fh * scale)
-        card = frames[i].resize((w2, h2), Image.LANCZOS).convert("RGBA")
-        x = xs[i] + (fw - w2) // 2
-        y = (H - h2) // 2
+    lw = max(2, int(3 * u))
+
+    def put(card_im, x, y, w2, h2):
+        card = card_im.resize((w2, h2), Image.LANCZOS).convert("RGBA")
         glow = Image.new("RGBA", (w2 + 40, h2 + 40), (0, 0, 0, 0))
         ImageDraw.Draw(glow).rectangle([20, 20, w2 + 20, h2 + 20], fill=(0, 0, 0, 200))
         im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(14)), (x - 20, y - 14))
         im.alpha_composite(card, (x, y))
-        d.rectangle([x - 2, y - 2, x + w2 + 1, y + h2 + 1], outline=th["frame"], width=max(2, int(3 * u)))
+        d.rectangle([x - 2, y - 2, x + w2 + 1, y + h2 + 1], outline=th["frame"], width=lw)
+
+    if frames[0].width > frames[0].height:  # 가로 게임: 큰 화면 1장 + 작은 화면 1장 겹치기
+        w1 = int(W * 0.55)
+        h1 = int(w1 * frames[0].height / frames[0].width)
+        if h1 > H * 0.8:
+            h1 = int(H * 0.8); w1 = int(h1 * frames[0].width / frames[0].height)
+        x1, y1 = W - w1 - int(40 * u), int(H * 0.09)
+        put(frames[0], x1, y1, w1, h1)
+        if len(frames) > 1:
+            w2 = int(w1 * 0.5); h2 = int(w2 * frames[1].height / frames[1].width)
+            put(frames[1], x1 - int(w2 * 0.28), min(H - h2 - int(30 * u), y1 + h1 - int(h2 * 0.45)), w2, h2)
+            first_x = x1 - int(w2 * 0.28)
+        else:
+            first_x = x1
+        xs = [max(first_x, int(W * 0.40))]
+    else:  # 세로 게임: 세로 카드 2~3장 (가운데가 크고 앞)
+        fh = int(H * 0.86)
+        fw = int(fh * 9 / 16)
+        n = len(frames)
+        gap = int(fw * 0.62)
+        right = W - int(36 * u)
+        xs = [right - fw - gap * (n - 1 - i) for i in range(n)]
+        order = list(range(n)) if n < 3 else [0, 2, 1]
+        for i in order:
+            scale = 1.0 if (n < 3 and i == n - 1) or (n >= 3 and i == 1) else 0.88
+            w2, h2 = int(fw * scale), int(fh * scale)
+            put(frames[i], xs[i] + (fw - w2) // 2, (H - h2) // 2, w2, h2)
 
     # 왼쪽: 문구
     left = int(70 * u)

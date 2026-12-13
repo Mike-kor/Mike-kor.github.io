@@ -1,0 +1,117 @@
+# 벨키퍼 Steam 트레일러 (가로 1920x1080, render_landscape.py). 내레이션 없음, 합성 배경음만.
+# 게임 OST(Suno)는 구독 기록 확인 전이라 안 넣음. 엔딩 종소리·온라인 메아리·3장 미르 안 씀. 화면은 실제 녹화.
+id: bk-t001-trailer
+game: bellkeeper
+angle: story
+claims: [stolen-name, bell-name, elemental-combo, name-eater, name-pieces, titan-sky, roguelite]
+bgm: {synth: fantasy, bpm: 104, volume: 0.85}
+scenes:
+  - dur: 4.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/01-hook-name-eaten.mp4, start: 0, end: 4.5}
+      en: {video: ../../../captures/bellkeeper/en/01-hook-name-eaten.mp4, start: 0, end: 4.5}
+    hide_brand: true
+    sfx: [boom@0.2]
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/02-bell-name-written.mp4, start: 4, end: 8}
+      en: {video: ../../../captures/bellkeeper/en/02-bell-name-written.mp4, start: 4, end: 8}
+    caption: {ko: "종이 처음, 내 이름을 불렀다", en: "The bell called my name"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [ding@0.5]
+  - dur: 4.0
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/04-name-eater-erases.mp4, start: 1.5, end: 5.5}
+      en: {video: ../../../captures/bellkeeper/en/04-name-eater-erases.mp4, start: 1.5, end: 5.5}
+    caption: {ko: "그리고 누군가, 그 이름을 훔쳤다", en: "Then someone stole it."}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [boom@0.4]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/05-title-logo.mp4, start: 14.5, end: 18}
+      en: {video: ../../../captures/bellkeeper/en/05-title-logo.mp4, start: 15.5, end: 19}
+    hide_brand: true
+    sfx: [ding@0.3]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/08-spell-combo-chain.mp4, start: 2.5, end: 6}
+      en: {video: ../../../captures/bellkeeper/en/08-spell-combo-chain.mp4, start: 2.5, end: 6}
+    caption: {ko: "원소를 겹치면, 반응이 터진다", en: "Layer the elements. Watch them react."}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [whoosh, boom@1.2]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/03-tutorial-combo-fight.mp4, start: 14.5, end: 18}
+      en: {video: ../../../captures/bellkeeper/en/03-tutorial-combo-fight.mp4, start: 14.5, end: 18}
+    caption: {ko: "물, 얼음, 불, 번개, 바람", en: "Water, ice, fire, lightning, wind"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [boom@1.5]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/07-spell-combo-lab.mp4, start: 25.5, end: 29}
+      en: {video: ../../../captures/bellkeeper/en/07-spell-combo-lab.mp4, start: 25.5, end: 29}
+    caption: {ko: "영웅 6명, 주문 18개, 조합 10가지", en: "6 heroes, 18 spells, 10 combos"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [whoosh]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/10-titan-garden.mp4, start: 6, end: 9.5}
+      en: {video: ../../../captures/bellkeeper/en/10-titan-garden.mp4, start: 6, end: 9.5}
+    caption: {ko: "하늘 정원의 거신, 다온", en: "Daon, titan of the sky garden"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [ding@0.5]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/11-sky-leap.mp4, start: 3, end: 6.5}
+      en: {video: ../../../captures/bellkeeper/en/11-sky-leap.mp4, start: 5.5, end: 9}
+    caption: {ko: "그리고, 하늘에서 뛰어내려라", en: "Then leap from the sky."}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [whoosh]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/12-name-piece-return.mp4, start: 12, end: 15.5}
+      en: {video: ../../../captures/bellkeeper/en/12-name-piece-return.mp4, start: 12, end: 15.5}
+    caption: {ko: "이름 조각을, 하나씩 되찾는다", en: "Win back your name, piece by piece"}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [ding@1.0]
+  - dur: 3.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/18-auto-act2-battle.mp4, start: 8, end: 11.5}
+      en: {video: ../../../captures/bellkeeper/en/18-auto-act2-battle.mp4, start: 8, end: 11.5}
+    caption: {ko: "매번 다른 섬, 매번 다른 한 판", en: "New islands. A new run every time."}
+    pos_y: 930
+    caption_style: {plate: true, size: 64}
+    hide_brand: true
+    sfx: [boom@0.8]
+  - dur: 3.0
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/17-auto-garden.mp4, start: 10.5, end: 13.5}
+      en: {video: ../../../captures/bellkeeper/en/17-auto-garden.mp4, start: 10.5, end: 13.5}
+    hide_brand: true
+    sfx: [whoosh]
+  - dur: 4.5
+    bg:
+      ko: {video: ../../../captures/bellkeeper/ko/05-title-logo.mp4, start: 15, end: 19.5}
+      en: {video: ../../../captures/bellkeeper/en/05-title-logo.mp4, start: 16, end: 20}
+    caption: {ko: "당신의 이름은 노래다.\n누군가 그걸 훔쳤다.", en: "Your name is a song.\nSomeone stole it."}
+    sub: {ko: "Steam 출시 예정", en: "Coming soon to Steam"}
+    pos_y: 820
+    caption_style: {plate: true, size: 66}
+    hide_brand: true
+    sfx: [ding]

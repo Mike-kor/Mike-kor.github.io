@@ -1,0 +1,49 @@
+# 벨키퍼 가로형 홍보 이미지 (장점 4종 × 2크기 × ko/en). Steam PC, 미출시(상점 페이지 공개 목표 2027-01-31).
+# 문구 근거: captures/bellkeeper/facts.md. 머리 문구는 공식 초안(STORE_COPY.md). 키아트(AI)는 승인 전이라 안 씀, 게임 화면만.
+# "다크 판타지"·온라인 메아리·Steam 기능 약속 금지.
+game: bellkeeper
+name: {ko: "벨키퍼", en: "BELLKEEPER"}
+cta: {ko: "Steam 출시 예정", en: "Coming soon to Steam"}
+theme: {bg: "#14122a", name: "#f4d58a", title: "#fff6e6", sub: "#ffb38a", frame: "#f4d58a"}
+sizes: [[1920, 1080], [1200, 628]]
+banners:
+  - file: 01-stolen-name
+    bg: {clip: "_marketing/captures/bellkeeper/{lang}/02-bell-name-written.mp4", at: 7}
+    frames:
+      - {clip: "_marketing/captures/bellkeeper/{lang}/04-name-eater-erases.mp4", at: 3}
+      - {clip: "_marketing/captures/bellkeeper/{lang}/02-bell-name-written.mp4", at: 7}
+    head: {ko: "당신의 이름은 노래다.\n누군가 그걸 훔쳤다.", en: "Your name is a song.\nSomeone stole it."}
+    sub: {ko: "이름 조각 여섯을 되찾는 원소 액션 로그라이트", en: "An elemental action roguelite to win back your name"}
+    chips:
+      ko: ["이름 먹는 자", "이름 조각 6개", "파스텔 동화 세계"]
+      en: ["The Name Eater", "Six name pieces", "A pastel fairy-tale world"]
+  - file: 02-elemental-combos
+    bg: {clip: "_marketing/captures/bellkeeper/{lang}/08-spell-combo-chain.mp4", at: 8}
+    frames:
+      - {clip: "_marketing/captures/bellkeeper/{lang}/08-spell-combo-chain.mp4", at: 8}
+      - {clip: "_marketing/captures/bellkeeper/{lang}/03-tutorial-combo-fight.mp4", at: 17}
+    head: {ko: "원소를 겹치면,\n반응이 터진다", en: "Layer the elements.\nWatch them react."}
+    sub: {ko: "물 · 얼음 · 불 · 번개 · 바람, 조합 10가지", en: "Water · Ice · Fire · Lightning · Wind, 10 combos"}
+    chips:
+      ko: ["영웅 6명", "주문 18개", "연쇄 반응"]
+      en: ["6 heroes", "18 spells", "Chain reactions"]
+  - file: 03-titan-sky
+    bg: {clip: "_marketing/captures/bellkeeper/{lang}/11-sky-leap.mp4", at: 5}
+    frames:
+      - {clip: "_marketing/captures/bellkeeper/{lang}/10-titan-garden.mp4", at: 8}
+      - {clip: "_marketing/captures/bellkeeper/{lang}/11-sky-leap.mp4", at: 5}
+    head: {ko: "거신의 정원에서\n하늘로 뛰어내려라", en: "Meet the titan.\nThen leap from the sky."}
+    sub: {ko: "하늘 섬 정원의 거신 다온과 만나는 1장", en: "Chapter 1: the sky garden of Daon the titan"}
+    chips:
+      ko: ["거신 보스", "하늘 섬", "이야기 중심"]
+      en: ["Titan boss", "Floating islands", "Story-driven"]
+  - file: 04-roguelite-run
+    bg: {clip: "_marketing/captures/bellkeeper/{lang}/18-auto-act2-battle.mp4", at: 10}
+    frames:
+      - {clip: "_marketing/captures/bellkeeper/{lang}/18-auto-act2-battle.mp4", at: 10}
+      - {clip: "_marketing/captures/bellkeeper/{lang}/17-auto-garden.mp4", at: 12}
+    head: {ko: "매번 다른 섬,\n매번 다른 한 판", en: "New islands.\nA new run every time."}
+    sub: {ko: "일기 지도를 따라 싸우고, 종탑에서 고른다", en: "Follow the diary map, fight, choose at the bell tower"}
+    chips:
+      ko: ["로그라이트 런", "대규모 원소 전투", "유료 뽑기 없음"]
+      en: ["Roguelite runs", "Huge elemental battles", "No paid gacha"]
