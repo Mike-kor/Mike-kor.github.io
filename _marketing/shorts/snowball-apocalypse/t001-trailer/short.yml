@@ -1,0 +1,157 @@
+# 눈덩이 대재앙 스토어 트레일러 (한국어, 내레이션·게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
+# en/ja 는 게임 언어를 바꾼 녹화가 생기면 같은 장면으로 추가한다.
+id: sb-t001-trailer
+game: snowball-apocalypse
+angle: eat-earth
+claims:
+- cold-open-earth
+- swallow-everything
+- maps-42-bosses
+- size-units
+- final-boss-mom
+- receipt
+- android-play
+bgm:
+  synth: fantasy
+  bpm: 124
+  volume: 0.85
+scenes:
+- dur: 3.3
+  bg:
+    ko:
+      video: ../../../captures/snowball-apocalypse/01-cold-open-earth-mukbang.mp4
+      start: 0.5
+      end: 3.8
+  caption:
+    ko: '먹방 LIVE
+
+      오늘의 메뉴: 지구'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 지구
+  sfx:
+  - boom@2.2
+  thumbnail: true
+  thumb_at: 2.0
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/snowball-apocalypse/02-first-run-sparrow-boss.mp4
+      start: 4.0
+      end: 7.5
+  caption:
+    ko: '닿는 건 전부
+
+      꿀꺽'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - pop@1.0
+  - pop@2.2
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/snowball-apocalypse/04-quit-rudolph-boss.mp4
+      start: 3.8
+      end: 7.3
+  caption:
+    ko: '보스: 퇴사한 루돌프'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - alarm
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4
+      start: 6.6
+      end: 10.0
+  caption:
+    ko: '보스: 100층 야근 대표이사'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@2.4
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/snowball-apocalypse/07-galaxy-blackhole.mp4
+      start: 17.5
+      end: 21.0
+  caption:
+    ko: '억 광년 눈덩이 vs
+
+      먹방 유튜버 블랙홀'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 억 광년
+  sfx:
+  - whoosh
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/snowball-apocalypse/08-final-boss-mom-appears.mp4
+      start: 4.8
+      end: 8.3
+  caption:
+    ko: '최종보스
+
+      "밥 먹어!" 엄마'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 엄마
+  sfx:
+  - alarm
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/snowball-apocalypse/09-final-boss-cleared-receipt-infinity.mp4
+      start: 9.0
+      end: 13.0
+  caption:
+    ko: '영수증 합계
+
+      무한대 원 (계산기 터짐)'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 무한대 원
+  sfx:
+  - ding@1.0
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/snowball-apocalypse/shots/15-endless-fever.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: 눈덩이 대재앙
+  sub:
+    ko: 나사 하나부터 관측 가능한 우주까지
+  cta:
+    ko: Google Play  눈덩이 대재앙
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: 눈덩이 대재앙 — 공식 트레일러
+    text:
+      ko: '지구까지 먹어 치우는 눈덩이 ''눈덩이 대재앙''
+
+        Google Play에서 받기 👉 {link}'
+    tags:
+      ko: '#눈덩이대재앙 #병맛게임 #캐주얼 #안드로이드게임'

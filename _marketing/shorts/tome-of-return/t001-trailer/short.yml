@@ -1,0 +1,143 @@
+# 귀환의 서 스토어 트레일러 (한국어, 내레이션·게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
+# en/ja 는 게임 언어를 바꾼 녹화가 생기면 같은 장면으로 추가한다.
+id: tr-t001-trailer
+game: tome-of-return
+angle: one-more
+claims:
+- upgrade-fail-vanish
+- upgrade-odds
+- manual-skills
+- golden-monster
+- loot-sell-upgrade
+- world-sail
+- classes-3
+- vertical-fantasy
+bgm:
+  synth: fantasy
+  bpm: 110
+  volume: 0.85
+scenes:
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/tome-of-return/02-tutorial.mp4
+      start: 14.0
+      end: 17.4
+  caption:
+    ko: '강화 실패하면
+
+      장비가 증발'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 증발
+  sfx:
+  - boom@2.4
+  thumbnail: true
+  thumb_at: 2.0
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/tome-of-return/04-shop-forge.mp4
+      start: 2.2
+      end: 5.2
+  caption:
+    ko: '+6까지는 100% 안전
+
+      +7부터는 33%'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - pop@0.5
+- dur: 2.8
+  bg:
+    ko:
+      video: ../../../captures/tome-of-return/05-mage-aoe-levelup.mp4
+      start: 2.8
+      end: 5.6
+  caption:
+    ko: '직업마다 다른
+
+      수동 스킬'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+  - boom@1.0
+- dur: 3.2
+  bg:
+    ko:
+      video: ../../../captures/tome-of-return/06-golden-monster.mp4
+      start: 3.6
+      end: 6.8
+  caption:
+    ko: '황금 몬스터
+
+      등장!'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 황금 몬스터
+  sfx:
+  - ding@0.6
+- dur: 2.6
+  bg:
+    ko:
+      video: ../../../captures/tome-of-return/02-tutorial.mp4
+      start: 7.2
+      end: 9.8
+  caption:
+    ko: '전리품 줍고
+
+      팔고, 강화하고'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - ding@0.6
+- dur: 3.4
+  bg:
+    ko:
+      video: ../../../captures/tome-of-return/08-worldmap-sail.mp4
+      start: 1.6
+      end: 5.0
+  caption:
+    ko: '세계지도를 펼치고
+
+      배를 타고 다음 지역으로'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/tome-of-return/shots/01-title-keyart.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: 귀환의 서
+  sub:
+    ko: 기사 · 마법사 · 요정, 세로 판타지 RPG
+  cta:
+    ko: Google Play  귀환의 서
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: 귀환의 서 — 공식 트레일러 (세로 판타지 RPG)
+    text:
+      ko: '강화 실패하면 증발! 세로 판타지 RPG ''귀환의 서''
+
+        Google Play에서 받기 👉 {link}'
+    tags:
+      ko: '#귀환의서 #모바일RPG #강화 #안드로이드게임'

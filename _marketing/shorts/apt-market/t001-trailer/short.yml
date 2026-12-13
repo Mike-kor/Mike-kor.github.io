@@ -1,0 +1,142 @@
+# 집값의 신 스토어 트레일러 (한국어, 내레이션·게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
+# en/ja 는 게임 언어를 바꾼 녹화가 생기면 같은 장면으로 추가한다.
+# 01 프롤로그(자살 소재)와 한강 장면은 쓰지 않는다.
+id: am-t001-trailer
+game: apt-market
+angle: ghost-grandpa
+claims:
+- ghost-grandpa
+- buy-reno-sell
+- news-events
+- brag-card
+- city-clear
+- 100-cities
+- android-play
+bgm:
+  synth: fantasy
+  bpm: 110
+  volume: 0.85
+scenes:
+- dur: 3.6
+  bg:
+    ko:
+      video: ../../../captures/apt-market/02-grandpa-ghost-one-more-month.mp4
+      start: 5.6
+      end: 9.2
+  caption:
+    ko: '"죽어 보니까
+
+      부동산이 보이더라"'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@0.4
+  thumbnail: true
+  thumb_at: 2.2
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/apt-market/05-buy-grandpa-pick-loan.mp4
+      start: 4.5
+      end: 8.0
+  caption:
+    ko: '할아버지가 찍어 준 집
+
+      대출 끼고 산다'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - ding@2.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/apt-market/06-reno-reno-sell-profit.mp4
+      start: 19.0
+      end: 22.5
+  caption:
+    ko: '고쳐서 팔면
+
+      +995만!'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - +995만!
+  sfx:
+  - ding@2.0
+- dur: 2.7
+  bg:
+    ko:
+      video: ../../../captures/apt-market/08-subway-news-brag-card.mp4
+      start: 10.3
+      end: 13.0
+  caption:
+    ko: '"지하철 개통 확정!"
+
+      집값이 출렁'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - alarm
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/apt-market/08-subway-news-brag-card.mp4
+      start: 4.5
+      end: 8.0
+  caption:
+    ko: '자랑 카드 칭호
+
+      「집값의 신 후계자」'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - pop@0.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/apt-market/09-seoul-clear-to-busan.mp4
+      start: 9.0
+      end: 12.5
+  caption:
+    ko: '서울 클리어!
+
+      다음은 부산'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 서울 클리어!
+  sfx:
+  - ding@0.6
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/apt-market/shots/20-busan-postcard.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: '집값의 신: 한 달만 더'
+  sub:
+    ko: 서울에서 시작해 100개 도시
+  cta:
+    ko: Google Play  집값의 신
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: '집값의 신: 한 달만 더 — 공식 트레일러'
+    text:
+      ko: '할아버지 유령이 찍어 주는 집, 사고 고치고 팔기 ''집값의 신''
+
+        Google Play에서 받기 👉 {link}'
+    tags:
+      ko: '#집값의신 #부동산게임 #경영게임 #안드로이드게임'

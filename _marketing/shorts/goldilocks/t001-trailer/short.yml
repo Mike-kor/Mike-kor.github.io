@@ -1,0 +1,154 @@
+# 골디락스 스토어 트레일러 (한국어, 내레이션·게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
+# en/ja 는 게임 언어를 바꾼 녹화가 생기면 같은 장면으로 추가한다.
+id: gl-t001-trailer
+game: goldilocks
+angle: frozen-earth
+claims:
+- cold-open-2699
+- tap-terraform
+- frozen-to-green
+- combo
+- life-birth
+- science-43
+- next-planet
+- ending
+bgm:
+  synth: fantasy
+  bpm: 100
+  volume: 0.85
+scenes:
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/goldilocks/01-new-cold-open-2699.mp4
+      start: 8.3
+      end: 11.8
+  caption:
+    ko: '"이 행성을
+
+      분해하시겠습니까?"'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - boom@0.8
+  thumbnail: true
+  thumb_at: 2.1
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/goldilocks/02-intro-to-frozen-earth.mp4
+      start: 4.8
+      end: 8.3
+  caption:
+    ko: '얼어붙은 지구를
+
+      다시 살려라'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/goldilocks/04-thaw-to-green.mp4
+      start: 12.0
+      end: 16.0
+  caption:
+    ko: '탭할수록 바다가,
+
+      대륙이 초록으로'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - 초록으로
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/goldilocks/05-combo-x10-x25.mp4
+      start: 6.5
+      end: 10.5
+  caption:
+    ko: '연타 콤보
+
+      공명 x25'
+  pos: top
+  caption_style:
+    plate: true
+  highlight:
+  - x25
+  sfx:
+  - ding@0.5
+  - boom@3.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/goldilocks/06-life-birth.mp4
+      start: 3.8
+      end: 7.3
+  caption:
+    ko: 생명 탄생!
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - ding@1.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/goldilocks/03-science-codex-cards.mp4
+      start: 10.5
+      end: 14.0
+  caption:
+    ko: '실제 과학사를 담은
+
+      과학 카드 43장'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - pop@1.0
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/goldilocks/07-goldilocks-100-warp.mp4
+      start: 11.5
+      end: 15.0
+  caption:
+    ko: '다음은 프록시마 b
+
+      4.24광년'
+  pos: top
+  caption_style:
+    plate: true
+  sfx:
+  - whoosh@0.5
+- dur: 3.6
+  bg:
+    ko:
+      image: ../../../captures/goldilocks/shots/21-new-ending-galaxy.jpg
+      move: zoom_out
+  pos_y: 1000
+  caption_style:
+    plate: true
+  caption:
+    ko: '골디락스: 행성 정복'
+  sub:
+    ko: 얼어붙은 지구에서 은하 끝까지
+  cta:
+    ko: Google Play  골디락스
+  hide_brand: true
+  sfx:
+  - ding
+upload:
+  youtube:
+    title:
+      ko: '골디락스: 행성 정복 — 공식 트레일러'
+    text:
+      ko: '얼어붙은 지구를 탭해서 생명의 행성으로 ''골디락스''
+
+        Google Play에서 받기 👉 {link}'
+    tags:
+      ko: '#골디락스 #행성 #방치형 #안드로이드게임'
