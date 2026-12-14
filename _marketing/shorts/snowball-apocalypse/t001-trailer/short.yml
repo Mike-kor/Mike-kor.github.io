@@ -22,10 +22,24 @@ scenes:
       video: ../../../captures/snowball-apocalypse/01-cold-open-earth-mukbang.mp4
       start: 0.5
       end: 3.8
+    en:
+      video: ../../../captures/snowball-apocalypse/en/01-cold-open-earth-mukbang.mp4
+      start: 0.5
+      end: 3.8
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/01-cold-open-earth-mukbang.mp4
+      start: 0.5
+      end: 3.8
   caption:
     ko: '먹방 LIVE
 
       오늘의 메뉴: 지구'
+    en: 'Mukbang LIVE
+
+      Today''s menu: Earth'
+    ja: '大食いLIVE
+
+      今日のメニュー：地球'
   pos: top
   caption_style:
     plate: true
@@ -41,10 +55,24 @@ scenes:
       video: ../../../captures/snowball-apocalypse/02-first-run-sparrow-boss.mp4
       start: 4.0
       end: 7.5
+    en:
+      video: ../../../captures/snowball-apocalypse/en/02-first-run-sparrow-boss.mp4
+      start: 6.0
+      end: 9.5
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/02-first-run-sparrow-boss.mp4
+      start: 6.0
+      end: 9.5
   caption:
     ko: '닿는 건 전부
 
       꿀꺽'
+    en: 'Everything it touches:
+
+      gulp'
+    ja: '触れたものは全部
+
+      ゴクン'
   pos: top
   caption_style:
     plate: true
@@ -57,8 +85,18 @@ scenes:
       video: ../../../captures/snowball-apocalypse/04-quit-rudolph-boss.mp4
       start: 3.8
       end: 7.3
+    en:
+      video: ../../../captures/snowball-apocalypse/en/04-quit-rudolph-boss.mp4
+      start: 3.5
+      end: 7.0
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/04-quit-rudolph-boss.mp4
+      start: 3.5
+      end: 7.0
   caption:
     ko: '보스: 퇴사한 루돌프'
+    en: 'Boss: Rudolph, Who Just Quit'
+    ja: ボス：退職したルドルフ
   pos: top
   caption_style:
     plate: true
@@ -70,8 +108,18 @@ scenes:
       video: ../../../captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4
       start: 6.6
       end: 10.0
+    en:
+      video: ../../../captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4
+      start: 5.8
+      end: 9.2
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4
+      start: 5.8
+      end: 9.2
   caption:
     ko: '보스: 100층 야근 대표이사'
+    en: 'Boss: the 100th-floor CEO'
+    ja: ボス：100階の残業社長
   pos: top
   caption_style:
     plate: true
@@ -83,10 +131,24 @@ scenes:
       video: ../../../captures/snowball-apocalypse/07-galaxy-blackhole.mp4
       start: 17.5
       end: 21.0
+    en:
+      video: ../../../captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4
+      start: 14.5
+      end: 18.0
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4
+      start: 14.5
+      end: 18.0
   caption:
     ko: '억 광년 눈덩이 vs
 
       먹방 유튜버 블랙홀'
+    en: 'Galaxy-sized snowball
+
+      vs black hole'
+    ja: '億光年の雪玉 vs
+
+      ブラックホール'
   pos: top
   caption_style:
     plate: true
@@ -100,10 +162,24 @@ scenes:
       video: ../../../captures/snowball-apocalypse/08-final-boss-mom-appears.mp4
       start: 4.8
       end: 8.3
+    en:
+      video: ../../../captures/snowball-apocalypse/en/08-final-boss-mom-appears.mp4
+      start: 2.6
+      end: 6.1
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/08-final-boss-mom-appears.mp4
+      start: 2.6
+      end: 6.1
   caption:
     ko: '최종보스
 
       "밥 먹어!" 엄마'
+    en: 'Final boss: Mom
+
+      "Dinner''s ready!"'
+    ja: 'ラスボス
+
+      「ごはんよ！」お母さん'
   pos: top
   caption_style:
     plate: true
@@ -117,10 +193,24 @@ scenes:
       video: ../../../captures/snowball-apocalypse/09-final-boss-cleared-receipt-infinity.mp4
       start: 9.0
       end: 13.0
+    en:
+      video: ../../../captures/snowball-apocalypse/en/09-final-boss-cleared-receipt-infinity.mp4
+      start: 10.0
+      end: 14.0
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/09-final-boss-cleared-receipt-infinity.mp4
+      start: 10.0
+      end: 14.0
   caption:
     ko: '영수증 합계
 
       무한대 원 (계산기 터짐)'
+    en: 'Swallow Mom too.
+
+      Stage clear!'
+    ja: 'お母さんも飲み込んで
+
+      ステージクリア！'
   pos: top
   caption_style:
     plate: true
@@ -133,15 +223,29 @@ scenes:
     ko:
       image: ../../../captures/snowball-apocalypse/shots/15-endless-fever.jpg
       move: zoom_out
+    en:
+      video: ../../../captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4
+      start: 20.0
+      end: 20.6
+    ja:
+      video: ../../../captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4
+      start: 20.0
+      end: 20.6
   pos_y: 1000
   caption_style:
     plate: true
   caption:
     ko: 눈덩이 대재앙
+    en: Snowball Apocalypse
+    ja: 雪玉アポカリプス
   sub:
     ko: 나사 하나부터 관측 가능한 우주까지
+    en: From a single bolt to the observable universe
+    ja: ネジ一本から観測可能な宇宙まで
   cta:
     ko: Google Play  눈덩이 대재앙
+    en: Google Play  Snowball Apocalypse
+    ja: Google Play  雪玉アポカリプス
   hide_brand: true
   sfx:
   - ding
@@ -149,9 +253,19 @@ upload:
   youtube:
     title:
       ko: 눈덩이 대재앙 — 공식 트레일러
+      en: Snowball Apocalypse — Official Trailer
+      ja: 雪玉アポカリプス — 公式トレーラー
     text:
       ko: '지구까지 먹어 치우는 눈덩이 ''눈덩이 대재앙''
 
         Google Play에서 받기 👉 {link}'
+      en: 'Roll a snowball from a backyard to the edge of the universe. ''Snowball Apocalypse''
+
+        Get it on Google Play 👉 {link}'
+      ja: '裏庭から宇宙の果てまで雪玉を転がそう。『雪玉アポカリプス』
+
+        Google Playで入手 👉 {link}'
     tags:
       ko: '#눈덩이대재앙 #병맛게임 #캐주얼 #안드로이드게임'
+      en: '#SnowballApocalypse #casualgame #AndroidGame'
+      ja: '#雪玉アポカリプス #カジュアルゲーム #Androidゲーム'

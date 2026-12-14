@@ -1,0 +1,120 @@
+# 눈덩이 대재앙 en/ja 스토어 스샷 8장 (지금 스토어엔 한국어 스샷). 최신 빌드 91837de 녹화. 오프닝은 연출 장면.
+game: snowball-apocalypse
+name:
+  ko: 눈덩이 대재앙
+  en: Snowball Apocalypse
+  ja: 雪玉アポカリプス
+theme:
+  bg: '#0b1530'
+  top: '#1d2d5c'
+  bot: '#0b1530'
+  name: '#9fd8ff'
+  title: '#ffffff'
+  stroke: '#000000'
+  sub: '#ffd24a'
+  frame: '#9fd8ff'
+shots:
+- file: 01-earth-mukbang
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/01-cold-open-earth-mukbang.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/01-cold-open-earth-mukbang.mp4
+  at:
+    en: 1.5
+    ja: 1.5
+  title:
+    en: 'Today''s mukbang menu: Earth'
+    ja: 今日の大食いメニュー：地球
+  sub:
+    en: The snowball that swallowed everything
+    ja: すべてを飲み込んだ雪玉
+- file: 02-backyard
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/02-first-run-sparrow-boss.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/02-first-run-sparrow-boss.mp4
+  at:
+    en: 7.5
+    ja: 7.5
+  title:
+    en: Tap to push, it swallows everything
+    ja: タップで押せば、何でも飲み込む
+  sub:
+    en: Starting from a kid's backyard
+    ja: 子どもの裏庭から
+- file: 03-rudolph
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/04-quit-rudolph-boss.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/04-quit-rudolph-boss.mp4
+  at:
+    en: 5.0
+    ja: 5.0
+  title:
+    en: 'Boss: Rudolph, Who Just Quit'
+    ja: ボス：退職したルドルフ
+  sub:
+    en: Every map has a bittersweet boss
+    ja: マップごとに笑えて切ないボス
+- file: 04-ceo
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4
+  at:
+    en: 8.0
+    ja: 8.0
+  title:
+    en: 'Boss: the 100th-floor CEO'
+    ja: ボス：100階の残業社長
+  sub:
+    en: Roll through the overtime skyscrapers
+    ja: 残業ビル群を転がり抜けろ
+- file: 05-galaxy
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4
+  at:
+    en: 12.0
+    ja: 12.0
+  title:
+    en: Big enough to roll through galaxies
+    ja: 銀河を転がるほど大きく
+  sub:
+    en: Sizes measured in light-years
+    ja: サイズは光年単位
+- file: 06-blackhole
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4
+  at:
+    en: 16.0
+    ja: 16.0
+  title:
+    en: 'Boss: the mukbang black hole'
+    ja: ボス：大食い配信ブラックホール
+  sub:
+    en: Who eats whom?
+    ja: どっちが食べる？
+- file: 07-mom
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/08-final-boss-mom-appears.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/08-final-boss-mom-appears.mp4
+  at:
+    en: 4.5
+    ja: 4.5
+  title:
+    en: 'Final boss: Mom, "Dinner''s ready!"'
+    ja: ラスボス：「ごはんよ！」お母さん
+  sub:
+    en: At the edge of the observable universe
+    ja: 観測可能な宇宙の果てで
+- file: 08-endless
+  clip:
+    en: _marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4
+    ja: _marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4
+  at:
+    en: 20.0
+    ja: 20.0
+  title:
+    en: 'Endless mode: keep rolling'
+    ja: 無限モード：どこまでも転がれ
+  sub:
+    en: Combos stack, speed climbs
+    ja: コンボが重なり、スピードが上がる
