@@ -71,7 +71,13 @@ def make(shot, lang, name, tmp, theme=THEME, landscape=False):
     fw, fh = 846, 1504
     if frame.width > frame.height:  # 가로 화면 게임: 폭에 맞추고 세로 가운데
         fh = round(fw * frame.height / frame.width)
-    frame = frame.resize((fw, fh), Image.LANCZOS)
+    if theme.get("pixel"):  # 픽셀아트: 원래 해상도로 줄였다가 정수배 nearest
+        base = tuple(theme["pixel"])
+        k = min(fw // base[0], fh // base[1])
+        fw, fh = base[0] * k, base[1] * k
+        frame = frame.resize(base, Image.NEAREST).resize((fw, fh), Image.NEAREST)
+    else:
+        frame = frame.resize((fw, fh), Image.LANCZOS)
     x, y = (W - fw) // 2, HEAD + 8 + (1504 - fh) // 2
     im.paste(frame, (x, y))
     d.rectangle([x - 3, y - 3, x + fw + 2, y + fh + 2], outline=theme["frame"], width=3)

@@ -1,0 +1,51 @@
+# 내가 총사령관 가로형 홍보 이미지 (장점 4종 × 3크기 × ko/en/ja). 3막 장면·실제 수치·승률 안 씀.
+game: commander
+name: {ko: "내가 총사령관", en: "I Am the Commander", ja: "私が総司令官"}
+cta: {ko: "Google Play · 1막 무료", en: "Google Play · Act 1 free", ja: "Google Play・第1幕無料"}
+theme: {bg: "#101418", name: "#e8c27a", title: "#fff3dc", sub: "#ff9a3d", frame: "#e8c27a"}
+sizes: [[1920, 1080], [1200, 628], [1024, 500]]
+banners:
+  - file: 01-one-move
+    bg: {clip: "_marketing/captures/hexwar/{lang}/02-coldopen-barrage.mp4", at: 10}
+    frames:
+      - {clip: "_marketing/captures/hexwar/{lang}/02-coldopen-barrage.mp4", at: 6}
+      - {clip: "_marketing/captures/hexwar/{lang}/05-barrage-order.mp4", at: 12}
+    head: {ko: "이 전쟁,\n내 한 수로 뒤집는다", en: "Turn this war\nwith a single move", ja: "この戦争、\n私の一手で覆す"}
+    sub: {ko: "섬을 지키는 마지막 총사령관, 턴제 헥스 전략", en: "The last commander of the islands. Turn-based hex strategy.", ja: "島を守る最後の総司令官、ターン制ヘックス戦略"}
+    chips:
+      ko: ["지휘 명령 컷인", "전 포대 포격", "1막 무료"]
+      en: ["Command cut-ins", "Full barrages", "Act 1 free"]
+      ja: ["指揮命令カットイン", "全砲兵の一斉砲撃", "第1幕無料"]
+  - file: 02-close-combat
+    bg: {clip: "_marketing/captures/hexwar/{lang}/07-fight-bomb-wyvern.mp4", at: 4}
+    frames:
+      - {clip: "_marketing/captures/hexwar/{lang}/07-fight-bomb-wyvern.mp4", at: 4}
+      - {clip: "_marketing/captures/hexwar/{lang}/08-fight-howitzer-city.mp4", at: 4}
+    head: {ko: "공격할 때마다,\n근접 전투가 터진다", en: "Every attack\nexplodes up close", ja: "攻撃のたびに、\n接近戦が弾ける"}
+    sub: {ko: "격파, 하프킬, 완벽한 올킬", en: "Knockouts, half-kills, perfect all-kills", ja: "撃破、ハーフキル、完璧なオールキル"}
+    chips:
+      ko: ["3D 전투 장면", "코믹 말풍선"]
+      en: ["3D battle scenes", "Comic banter"]
+      ja: ["3D戦闘シーン", "コミカルなフキダシ"]
+  - file: 03-31-units
+    bg: {clip: "_marketing/captures/hexwar/{lang}/06-fight-iron-dragon.mp4", at: 3}
+    frames:
+      - {clip: "_marketing/captures/hexwar/{lang}/06-fight-iron-dragon.mp4", at: 3}
+      - {clip: "_marketing/captures/hexwar/{lang}/09-fight-gunship-allkill.mp4", at: 3}
+    head: {ko: "전차, 곡사포,\n그리고 철갑룡", en: "Tanks, howitzers…\nand iron dragons", ja: "戦車、榴弾砲、\nそして鉄甲竜"}
+    sub: {ko: "보병부터 와이번까지 유닛 31종", en: "31 units, from infantry to wyverns", ja: "歩兵からワイバーンまでユニット31種"}
+    chips:
+      ko: ["건십", "폭탄 와이번", "날씨 전장"]
+      en: ["Gunships", "Bomb wyverns", "Weather battlefields"]
+      ja: ["ガンシップ", "爆弾ワイバーン", "天候の戦場"]
+  - file: 04-fair-price
+    bg: {clip: "_marketing/captures/hexwar/{lang}/11-act1-battle-victory.mp4", at: 26}
+    frames:
+      - {clip: "_marketing/captures/hexwar/{lang}/11-act1-battle-victory.mp4", at: 26}
+      - {clip: "_marketing/captures/hexwar/{lang}/10-act1-battle-gags.mp4", at: 14}
+    head: {ko: "뽑기 없음,\n에너지 없음", en: "No gacha.\nNo energy.", ja: "ガチャなし、\nスタミナなし"}
+    sub: {ko: "1막 전체 무료, 전투 중 광고 없음", en: "All of Act 1 free. No ads mid-battle.", ja: "第1幕まるごと無料、戦闘中の広告なし"}
+    chips:
+      ko: ["유료 능력치 없음", "작전 성공 별 3개"]
+      en: ["No pay-to-win stats", "Three-star missions"]
+      ja: ["有料ステータスなし", "星3つの作戦"]

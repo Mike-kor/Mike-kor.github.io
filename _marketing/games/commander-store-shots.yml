@@ -1,0 +1,47 @@
+# 내가 총사령관 스토어 스샷 8장 (가로 1920x1080, ko/en/ja). 빌드 hex-war android-launch e801915 (0.5.3).
+# 근거 captures/hexwar/facts.md. 3막(정식판, 출시 여부 확인 전) 장면 안 씀. 실제 수치·승률 안 씀.
+game: commander
+name: {ko: "내가 총사령관", en: "I Am the Commander", ja: "私が総司令官"}
+layout: landscape
+theme: {bg: "#101418", top: "#2b3340", bot: "#101418", name: "#e8c27a", title: "#fff3dc", stroke: "#000000", sub: "#ff9a3d", frame: "#e8c27a"}
+shots:
+  - file: 01-barrage-order
+    clip: {ko: _marketing/captures/hexwar/ko/02-coldopen-barrage.mp4, en: _marketing/captures/hexwar/en/02-coldopen-barrage.mp4, ja: _marketing/captures/hexwar/ja/02-coldopen-barrage.mp4}
+    at: {ko: 6, en: 6, ja: 6}
+    title: {ko: "전 포대, 포격 개시!", en: "All batteries, fire!", ja: "全砲兵、撃て！"}
+    sub: {ko: "한 번의 명령이 전장을 바꾼다", en: "One order changes the whole battlefield", ja: "ひとつの命令が戦場を変える"}
+  - file: 02-close-combat
+    clip: {ko: _marketing/captures/hexwar/ko/07-fight-bomb-wyvern.mp4, en: _marketing/captures/hexwar/en/07-fight-bomb-wyvern.mp4, ja: _marketing/captures/hexwar/ja/07-fight-bomb-wyvern.mp4}
+    at: {ko: 4, en: 4, ja: 4}
+    title: {ko: "공격마다 펼쳐지는 근접 전투", en: "Every attack plays out up close", ja: "攻撃のたびに始まる接近戦"}
+    sub: {ko: "전차 대 폭탄 와이번, 격파!", en: "Tank vs. bomb wyvern", ja: "戦車 vs 爆弾ワイバーン"}
+  - file: 03-howitzer
+    clip: {ko: _marketing/captures/hexwar/ko/08-fight-howitzer-city.mp4, en: _marketing/captures/hexwar/en/08-fight-howitzer-city.mp4, ja: _marketing/captures/hexwar/ja/08-fight-howitzer-city.mp4}
+    at: {ko: 4, en: 4, ja: 4}
+    title: {ko: "곡사포로 도시를 두드려라", en: "Pound the city with howitzers", ja: "榴弾砲で街を叩け"}
+    sub: {ko: "하프킬, 다음 수로 마무리", en: "Half-kill now, finish it next turn", ja: "ハーフキル、次の一手で仕留めろ"}
+  - file: 04-iron-dragon
+    clip: {ko: _marketing/captures/hexwar/ko/06-fight-iron-dragon.mp4, en: _marketing/captures/hexwar/en/06-fight-iron-dragon.mp4, ja: _marketing/captures/hexwar/ja/06-fight-iron-dragon.mp4}
+    at: {ko: 3, en: 3, ja: 3}
+    title: {ko: "전차 대 철갑룡", en: "Tanks vs. an iron dragon", ja: "戦車 vs 鉄甲竜"}
+    sub: {ko: "보병부터 와이번까지 유닛 31종", en: "31 units, from infantry to wyverns", ja: "歩兵からワイバーンまでユニット31種"}
+  - file: 05-hex-strategy
+    clip: {ko: _marketing/captures/hexwar/ko/05-barrage-order.mp4, en: _marketing/captures/hexwar/en/05-barrage-order.mp4, ja: _marketing/captures/hexwar/ja/05-barrage-order.mp4}
+    at: {ko: 12, en: 12, ja: 12}
+    title: {ko: "한 수 한 수, 턴제 헥스 전략", en: "Turn-based hex strategy, move by move", ja: "一手一手、ターン制ヘックス戦略"}
+    sub: {ko: "지휘 명령 게이지를 모아 결정타를", en: "Charge your command gauge for the decisive blow", ja: "指揮命令ゲージを溜めて決定打を"}
+  - file: 06-storm-rescue
+    clip: {ko: _marketing/captures/hexwar/ko/03-coldopen-allkill.mp4, en: _marketing/captures/hexwar/en/03-coldopen-allkill.mp4, ja: _marketing/captures/hexwar/ja/03-coldopen-allkill.mp4}
+    at: {ko: 3, en: 3, ja: 3}
+    title: {ko: "폭풍 속 구출 작전", en: "A rescue in the storm", ja: "嵐の中の救出作戦"}
+    sub: {ko: "콜드 오픈부터 바로 전장으로", en: "Straight into battle from the first minute", ja: "最初の1分から戦場へ"}
+  - file: 07-comic-gags
+    clip: {ko: _marketing/captures/hexwar/ko/10-act1-battle-gags.mp4, en: _marketing/captures/hexwar/en/10-act1-battle-gags.mp4, ja: _marketing/captures/hexwar/ja/10-act1-battle-gags.mp4}
+    at: {ko: 14, en: 14, ja: 14}
+    title: {ko: "싸움 중에도 터지는 말풍선", en: "Comic banter mid-battle", ja: "戦闘中にも飛び出すフキダシ"}
+    sub: {ko: "기습, 하프킬, 격파", en: "Ambush, half-kill, knockout", ja: "奇襲、ハーフキル、撃破"}
+  - file: 08-victory
+    clip: {ko: _marketing/captures/hexwar/ko/11-act1-battle-victory.mp4, en: _marketing/captures/hexwar/en/11-act1-battle-victory.mp4, ja: _marketing/captures/hexwar/ja/11-act1-battle-victory.mp4}
+    at: {ko: 26, en: 26, ja: 26}
+    title: {ko: "작전 성공, 별 세 개", en: "Mission complete: three stars", ja: "作戦成功、星3つ"}
+    sub: {ko: "1막 전체 무료", en: "All of Act 1 is free", ja: "第1幕はまるごと無料"}

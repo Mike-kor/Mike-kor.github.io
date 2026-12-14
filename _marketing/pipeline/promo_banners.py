@@ -88,7 +88,10 @@ def make(b, lang, spec, W, H, tmp, cache):
     lw = max(2, int(3 * u))
 
     def put(card_im, x, y, w2, h2):
-        card = card_im.resize((w2, h2), Image.LANCZOS).convert("RGBA")
+        if th.get("pixel"):  # 픽셀아트는 원래 크기로 줄였다가 nearest
+            card = card_im.resize(tuple(th["pixel"]), Image.NEAREST).resize((w2, h2), Image.NEAREST).convert("RGBA")
+        else:
+            card = card_im.resize((w2, h2), Image.LANCZOS).convert("RGBA")
         glow = Image.new("RGBA", (w2 + 40, h2 + 40), (0, 0, 0, 0))
         ImageDraw.Draw(glow).rectangle([20, 20, w2 + 20, h2 + 20], fill=(0, 0, 0, 200))
         im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(14)), (x - 20, y - 14))

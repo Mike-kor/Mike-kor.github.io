@@ -1,0 +1,18 @@
+# 내가 총사령관 — 마케팅용 "확인된 사실" 카드. 근거 상세: captures/hexwar/facts.md (hex-war android-launch e801915, 0.5.3)
+id: commander
+name: {ko: "내가 총사령관", en: "I Am the Commander", ja: "私が総司令官"}
+platform: android
+source_repo: hex-war
+links:
+  play: ""                 # 레포에 스토어 주소 없음
+assets:
+  icon: assets/app-icons/commander.png
+facts:
+  - {id: cold-open, text: "폭풍 속 구출 작전 콜드 오픈", source: "prologue.gd:19"}
+  - {id: barrage, text: "지휘관 명령 컷인과 전 포대 포격", source: "game/rules/command.gd:21-22"}
+  - {id: close-combat, text: "공격마다 3D 근접 전투 장면, 코믹 말풍선, 격파/하프킬/완벽한 올킬", source: "main.gd:4241-4300, :24-35"}
+  - {id: units-31, text: "유닛 31종", source: "data/units.json"}
+  - {id: hex-strategy, text: "턴제 헥스 전략", source: "게임 전체"}
+  - {id: act1-free, text: "콜드 오픈과 1막 전체 무료, 뽑기·에너지·유료 능력치·전투 중 광고 없음", source: "docs/PLAY_RELEASE.md:33-55"}
+do_not_claim:
+  - 3막을 지금 플레이 가능하다고 (형님 확인 전), 실제 수치·승률, 엔딩

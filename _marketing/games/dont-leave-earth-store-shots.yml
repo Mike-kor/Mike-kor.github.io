@@ -1,0 +1,46 @@
+# Don't Leave Earth 스토어 스샷 8장 (세로 1080x1920, ko/en/ja). 180x320 픽셀아트 → 4배 nearest.
+# 근거 captures/dont-leave-earth/facts.md. 19+ 유혈. 엔딩 반전 안 씀. "몇 초 만에 클리어" 같은 문구 안 씀.
+game: dont-leave-earth
+name: {ko: "Don't Leave Earth - 지구를 떠나지 마", en: "Don't Leave Earth: Eaten Alive", ja: "Don't Leave Earth - 地球を離れるな"}
+theme: {bg: "#0e0b1a", top: "#2a1d3d", bot: "#0e0b1a", name: "#9be38b", title: "#f5f0ff", stroke: "#000000", sub: "#ff5a6a", frame: "#9be38b", pixel: [180, 320]}
+shots:
+  - file: 01-eaten
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/01-coldopen-eaten.mp4, en: _marketing/captures/dont-leave-earth/en/01-coldopen-eaten.mp4, ja: _marketing/captures/dont-leave-earth/ja/01-coldopen-eaten.mp4}
+    at: {ko: 3, en: 3, ja: 3}
+    title: {ko: "50만 광년을 날아와서, 3분 만에 먹혔다", en: "Flew 500,000 light-years. Eaten in 3 minutes.", ja: "50万光年を飛んできて、3分で喰われた"}
+    sub: {ko: "도착하자마자, 귀여운 털뭉치가", en: "The cute furball got me first", ja: "着いた途端、かわいい毛玉に"}
+  - file: 02-five-puzzles
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/05-puzzle-match3.mp4, en: _marketing/captures/dont-leave-earth/en/05-puzzle-match3.mp4, ja: _marketing/captures/dont-leave-earth/ja/05-puzzle-match3.mp4}
+    at: {ko: 3, en: 3, ja: 3}
+    title: {ko: "퍼즐 5종이 번갈아 나온다", en: "Five puzzle types, back to back", ja: "5種類のパズルが次々と"}
+    sub: {ko: "3팡, 방울, 고물, 물길, 잔해", en: "Match-3, bubbles, merge, pipes, collapse", ja: "3マッチ、バブル、マージ、パイプ、崩し"}
+  - file: 03-pipes
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/08-puzzle-pipes.mp4, en: _marketing/captures/dont-leave-earth/en/08-puzzle-pipes.mp4, ja: _marketing/captures/dont-leave-earth/ja/08-puzzle-pipes.mp4}
+    at: {ko: 12, en: 12, ja: 12}
+    title: {ko: "물길을 이어, 살아남아라", en: "Connect the pipes. Survive.", ja: "水路をつなげ、生き延びろ"}
+    sub: {ko: "다섯 밤을 버텨라", en: "Survive five nights", ja: "五つの夜を生き延びろ"}
+  - file: 04-creepy
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/14-creepy-pieces.mp4, en: _marketing/captures/dont-leave-earth/en/14-creepy-pieces.mp4, ja: _marketing/captures/dont-leave-earth/ja/14-creepy-pieces.mp4}
+    at: {ko: 3, en: 3, ja: 3}
+    title: {ko: "퍼즐 조각이, 웃는다", en: "The puzzle pieces are smiling", ja: "パズルのピースが、笑う"}
+    sub: {ko: "이 행성은 사람을 먹는다", en: "This planet eats people", ja: "この星は人を喰う"}
+  - file: 05-merge
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/07-puzzle-merge.mp4, en: _marketing/captures/dont-leave-earth/en/07-puzzle-merge.mp4, ja: _marketing/captures/dont-leave-earth/ja/07-puzzle-merge.mp4}
+    at: {ko: 4, en: 4, ja: 4}
+    title: {ko: "고물을 합쳐 방주를 지켜라", en: "Merge the junk. Save the ark.", ja: "ガラクタを合体して方舟を守れ"}
+    sub: {ko: "판마다 다른 퍼즐, 다른 괴물", en: "A new puzzle and a new monster every stage", ja: "ステージごとに違うパズルと怪物"}
+  - file: 06-clone38
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/10-twist-clone38.mp4, en: _marketing/captures/dont-leave-earth/en/10-twist-clone38.mp4, ja: _marketing/captures/dont-leave-earth/ja/10-twist-clone38.mp4}
+    at: {ko: 10, en: 10, ja: 6}
+    title: {ko: "복제 실패 37회. 나는 38번째다", en: "37 failed clones. I am number 38.", ja: "複製失敗37回。私は38番目だ"}
+    sub: {ko: "5판마다 드러나는 진실", en: "The truth surfaces every five stages", ja: "5ステージごとに明かされる真実"}
+  - file: 07-maw-mother
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/13-final-boss-mawmother.mp4, en: _marketing/captures/dont-leave-earth/en/13-final-boss-mawmother.mp4, ja: _marketing/captures/dont-leave-earth/ja/13-final-boss-mawmother.mp4}
+    at: {ko: 8, en: 8, ja: 8}
+    title: {ko: "최종 보스, 아귀어미", en: "Final boss: the Maw Mother", ja: "最終ボス、大口母"}
+    sub: {ko: "100구역 끝에서 기다린다", en: "Waiting at the end of Zone 100", ja: "第100区画の果てで待つ"}
+  - file: 08-meme
+    clip: {ko: _marketing/captures/dont-leave-earth/ko/15-eaten-meme-card.mp4, en: _marketing/captures/dont-leave-earth/en/15-eaten-meme-card.mp4, ja: _marketing/captures/dont-leave-earth/ja/15-eaten-meme-card.mp4}
+    at: {ko: 6, en: 6, ja: 6}
+    title: {ko: "먹힌 순간은, 4컷 짤로", en: "Got eaten? Make it a 4-panel meme.", ja: "喰われた瞬間は、4コマに"}
+    sub: {ko: "웃기고, 잔인한 외계 생존기", en: "A funny, brutal alien survival story", ja: "笑えて残酷な異星サバイバル"}

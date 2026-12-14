@@ -1,0 +1,53 @@
+# Don't Leave Earth 가로형 홍보 이미지 (장점 4종 × 3크기 × ko/en/ja). 19+ 유혈 — 채널 연령 정책 확인.
+game: dont-leave-earth
+name: {ko: "Don't Leave Earth - 지구를 떠나지 마", en: "Don't Leave Earth: Eaten Alive", ja: "Don't Leave Earth - 地球を離れるな"}
+cta: {ko: "Google Play · 19세 이상", en: "Google Play · Mature 17+", ja: "Google Play・成人向け"}
+theme: {bg: "#0e0b1a", name: "#9be38b", title: "#f5f0ff", sub: "#ff5a6a", frame: "#9be38b", pixel: [180, 320]}
+sizes: [[1920, 1080], [1200, 628], [1024, 500]]
+banners:
+  - file: 01-eaten
+    bg: {clip: "_marketing/captures/dont-leave-earth/{lang}/01-coldopen-eaten.mp4", at: 3}
+    frames:
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/01-coldopen-eaten.mp4", at: 3}
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/15-eaten-meme-card.mp4", at: 6}
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/05-puzzle-match3.mp4", at: 3}
+    head: {ko: "50만 광년을 날아와서,\n3분 만에 먹혔다", en: "Flew 500,000 light-years.\nEaten in 3 minutes.", ja: "50万光年を飛んできて、\n3分で喰われた"}
+    sub: {ko: "귀엽고 잔인한 픽셀 외계 생존 퍼즐", en: "A cute, brutal pixel-art alien survival puzzler", ja: "かわいくて残酷なピクセル異星サバイバルパズル"}
+    chips:
+      ko: ["퍼즐 5종", "외계 생존 이야기", "먹힌 순간 4컷 짤"]
+      en: ["5 puzzle types", "Alien survival story", "4-panel death memes"]
+      ja: ["パズル5種", "異星サバイバル物語", "喰われた瞬間を4コマに"]
+  - file: 02-five-puzzles
+    bg: {clip: "_marketing/captures/dont-leave-earth/{lang}/08-puzzle-pipes.mp4", at: 12}
+    frames:
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/05-puzzle-match3.mp4", at: 3}
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/14-creepy-pieces.mp4", at: 3}
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/08-puzzle-pipes.mp4", at: 12}
+    head: {ko: "퍼즐 5종이\n번갈아 덮친다", en: "Five puzzles,\nback to back", ja: "5種類のパズルが\n次々と襲う"}
+    sub: {ko: "3팡, 방울, 고물, 물길, 잔해", en: "Match-3, bubbles, merge, pipes, collapse", ja: "3マッチ、バブル、マージ、パイプ、崩し"}
+    chips:
+      ko: ["판마다 다른 괴물", "보스 판"]
+      en: ["A new monster every stage", "Boss stages"]
+      ja: ["ステージごとに違う怪物", "ボスステージ"]
+  - file: 03-clone38
+    bg: {clip: "_marketing/captures/dont-leave-earth/{lang}/10-twist-clone38.mp4", at: {ko: 10, en: 10, ja: 6}}
+    frames:
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/10-twist-clone38.mp4", at: {ko: 10, en: 10, ja: 6}}
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/13-final-boss-mawmother.mp4", at: 8}
+    head: {ko: "복제 실패 37회.\n나는 38번째다.", en: "37 failed clones.\nI am number 38.", ja: "複製失敗37回。\n私は38番目だ。"}
+    sub: {ko: "5판마다 드러나는 진실, 그리고 아귀어미", en: "The truth every five stages, and the Maw Mother", ja: "5ステージごとの真実、そして大口母"}
+    chips:
+      ko: ["반전 스토리", "100구역 개척"]
+      en: ["Twisted story", "Settle 100 zones"]
+      ja: ["どんでん返しの物語", "100区画の開拓"]
+  - file: 04-creepy
+    bg: {clip: "_marketing/captures/dont-leave-earth/{lang}/14-creepy-pieces.mp4", at: 3}
+    frames:
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/14-creepy-pieces.mp4", at: 3}
+      - {clip: "_marketing/captures/dont-leave-earth/{lang}/07-puzzle-merge.mp4", at: 4}
+    head: {ko: "퍼즐 조각이,\n히죽 웃는다", en: "The puzzle pieces\nare grinning", ja: "パズルのピースが、\nニヤリと笑う"}
+    sub: {ko: "이 행성은 사람을 먹는다", en: "This planet eats people", ja: "この星は人を喰う"}
+    chips:
+      ko: ["픽셀아트 공포", "광고 제거 1회 구매"]
+      en: ["Pixel-art horror", "One-time ad removal"]
+      ja: ["ピクセルホラー", "広告削除は買い切り"]
