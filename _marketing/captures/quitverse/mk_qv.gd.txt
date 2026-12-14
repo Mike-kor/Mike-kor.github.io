@@ -1,0 +1,219 @@
+extends SceneTree
+
+## 홍보 녹화용 드라이버 (레포 밖 복사본에서만 씀, 임시 세이브)
+## godot --path . -s res://tests/mk_qv.gd --resolution 720x1280 --write-movie X.avi -- mode=... lang=ko|en
+
+var A := {}
+var g: Control
+var t0 := 0.0
+
+const GOOD := ["shotgun", "reply_all", "excuse_bomb", "last_day", "blind_cc", "toilet", "blame", "caffeine_iv",
+	"two_jobs", "rage_diary", "mixcoffee", "annual_leave", "fax", "ctrl_s", "stapler", "minutes", "resolve", "cc_boss"]
+
+func _init() -> void:
+	for a in OS.get_cmdline_user_args():
+		var kv := String(a).split("=", true, 1)
+		A[kv[0]] = kv[1] if kv.size() > 1 else "1"
+	_run.call_deferred()
+
+func arg(k: String, d := "") -> String:
+	return String(A.get(k, d))
+
+func wait(s: float) -> void:
+	await create_timer(s).timeout
+
+func _run() -> void:
+	var tmp := OS.get_cache_dir().path_join("mk_qv_meta.json")
+	DirAccess.remove_absolute(tmp)
+	DirAccess.remove_absolute(tmp + ".bak")
+	g = load("res://scenes/escape/Escape.tscn").instantiate()
+	g.meta.save_path_override = tmp
+	g.meta.lang = arg("lang", "ko")
+	var mode := arg("mode", "fresh")
+	if mode != "fresh":
+		g.meta.prologue_seen = true
+		g.meta.tutorial_seen = true
+		g.meta.seals = int(arg("seals", "42"))
+		g.skip_intro = true
+	root.add_child(g)
+	match mode:
+		"fresh": await _fresh()
+		"fight": await _fight()
+		"event": await _event()
+		"tour": await _tour()
+		"hand10": await _hand10()
+		"lose": await _lose()
+	await wait(float(arg("tail", "2.5")))
+	quit(0)
+
+# ───────── 첫 실행: 로고 → 프롤로그 → 첫 전투(튜토리얼) ─────────
+func _fresh() -> void:
+	var tapped := false
+	while g.battle == null:
+		await wait(0.2)
+		# 타이틀 카드는 터치를 기다린다: 3.5초 보여 주고 넘김
+		for n in g.get_children():
+			if n is PrologueNovel and n.on_title and n.title_t > 3.5 and not tapped:
+				tapped = true
+				n._finish()
+	await wait(1.2)
+	# 튜토리얼 말풍선 4장: 읽을 시간 주고 넘김
+	for i in 6:
+		var b := _tutorial_button()
+		if b == null:
+			break
+		await wait(float(arg("tutwait", "2.6")))
+		b.pressed.emit()
+		await wait(0.4)
+	await _autoplay()
+	await wait(3.0)
+
+func _tutorial_button() -> Button:
+	for n in g.overlay.get_children():
+		if n.is_in_group("keep") and not n.is_queued_for_deletion():
+			var bs: Array = n.find_children("*", "Button", true, false)
+			if not bs.is_empty():
+				return bs[0]
+	return null
+
+# ───────── 전투 하나 (보스·윗선 등) ─────────
+func _setup_run(act: int, strong: bool) -> void:
+	g.run = EscapeRun.new()
+	g.run.start(int(arg("seed", "7")), g.meta)
+	g.run.act = act
+	g.run.row = 2
+	if strong:
+		g.run.deck.clear()
+		for id in GOOD:
+			g.run.deck.append({"id": id, "up": randf() < 0.5})
+		for id in ["stamp", "stamp", "pretend", "pretend"]:
+			g.run.deck.append({"id": id, "up": true})
+		g.run.relics = ["lanyard", "tumbler", "postit", "vitamin", "headphone", "energy_box"]
+		g.run.max_hp = 120
+		g.run.hp = 120
+
+func _fight() -> void:
+	var act := int(arg("act", "0"))
+	_setup_run(act, arg("strong", "1") == "1")
+	g.run.battle_enemies = arg("enemies", "bujang").split(",")
+	g.run.battle_kind = arg("kind", "boss")
+	g.run.phase = "battle"
+	if g.run.battle_kind == "boss":
+		g.run.row = EscapeData.ROWS_PER_ACT
+	g._start_battle()
+	await wait(float(arg("intro", "1.5")))
+	await _autoplay()
+	await wait(float(arg("rewardwait", "3.0")))
+	if arg("win") == "1":
+		g.run.phase = "won"
+		g._finish_run()
+		await wait(5.0)
+
+func _lose() -> void:
+	_setup_run(int(arg("act", "1")), false)
+	g.run.hp = 4
+	g.run.battle_enemies = arg("enemies", "sangmu").split(",")
+	g.run.battle_kind = "elite"
+	g.run.phase = "battle"
+	g._start_battle()
+	await wait(1.5)
+	await _autoplay()
+	await wait(5.0)
+
+## 카드 자동으로 내기: 낼 수 있는 카드 중 공격 우선, 가장 약한 적에게
+func _autoplay() -> void:
+	var guard := 0
+	while g.battle != null and not g.battle.over and guard < 400:
+		guard += 1
+		while g.busy:
+			await wait(0.1)
+		if g.battle == null or g.battle.over:
+			break
+		var b: EscapeBattle = g.battle
+		var pick := -1
+		for hi in b.hand.size():
+			if b.can_play(hi):
+				if pick < 0 or EscapeData.card(b.hand[hi]["id"])["type"] == "atk":
+					pick = hi
+					if EscapeData.card(b.hand[hi]["id"])["type"] == "atk":
+						break
+		if pick < 0:
+			await wait(0.5)
+			g._on_end_turn()
+			await wait(0.3)
+			while g.busy:
+				await wait(0.1)
+			await wait(0.8)
+			continue
+		var tgt: int = -1
+		var alive: Array = b.alive_enemies()
+		for i in alive:
+			if tgt < 0 or b.enemies[i]["hp"] < b.enemies[tgt]["hp"]:
+				tgt = i
+		if b.card_needs_target(pick) and alive.size() > 1:
+			g.selected_card = pick
+			g._build_battle()
+			await wait(0.45)
+			g.selected_card = -1
+		g._play(pick, tgt)
+		await wait(float(arg("gap", "0.9")))
+	while g.busy:
+		await wait(0.1)
+
+# ───────── 사건 하나 ─────────
+func _event() -> void:
+	_setup_run(int(arg("act", "0")), false)
+	var want := arg("id", "ev_pigeon")
+	g.run.seen_events.clear()
+	for ev in EscapeData.EVENTS:
+		if ev["id"] != want:
+			g.run.seen_events.append(ev["id"])
+	g.run.phase = "map"
+	g.run._open_event()
+	g._show_event()
+	await wait(float(arg("read", "4.5")))
+	g.run.event_choose(int(arg("opt", "0")))
+	SoundFX.play("stamp")
+	g._show_event()
+	await wait(3.5)
+
+# ───────── 화면 둘러보기: 로비 → 연구소 → 지도 → 매점 → 탕비실 → 덱 ─────────
+func _tour() -> void:
+	var step := float(arg("step", "3.5"))
+	g.meta.difficulty_unlocked = 3
+	await wait(step)
+	g._show_lab()
+	await wait(step)
+	g.run = EscapeRun.new()
+	g.run.start(7, g.meta)
+	g._show_map()
+	await wait(step)
+	g.run.phase = "map"
+	g.run._open_shop()
+	g._show_shop()
+	await wait(step)
+	g.run.phase = "rest"
+	g._show_rest()
+	await wait(step)
+	g.run.phase = "boss_reward"
+	g.run.pending = {"gold": 92, "cards": ["last_day", "resolve", "caffeine_iv", "blind_cc"], "relic": "", "kind": "boss", "boss_relics": ["energy_box", "golden_parachute", "master_key"]}
+	g._show_reward()
+	await wait(step)
+
+# ───────── 큰 한 턴: 손패 10장 vs 복제 3명 ─────────
+func _hand10() -> void:
+	_setup_run(1, false)
+	g.run.battle_enemies = ["clone", "clone", "clone"]
+	g.run.battle_kind = "battle"
+	g.run.phase = "battle"
+	g.run.relics = ["lanyard", "tumbler", "postit", "vitamin", "headphone", "union_badge", "energy_box", "master_key"]
+	g._start_battle()
+	var b: EscapeBattle = g.battle
+	b.hand.clear()
+	for id in ["shotgun", "reply_all", "excuse_bomb", "blind_cc", "two_jobs", "mixcoffee", "caffeine_iv", "rage_diary", "last_day", "stamp"]:
+		b.hand.append({"id": id, "up": true, "uid": b._next_uid()})
+	b.p_energy = 9
+	g._build_battle()
+	await wait(2.0)
+	await _autoplay()
+	await wait(3.0)
