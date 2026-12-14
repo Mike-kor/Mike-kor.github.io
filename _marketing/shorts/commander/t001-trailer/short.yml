@@ -1,127 +1,382 @@
 # 내가 총사령관 트레일러 (가로 1920x1080, render_landscape.py). 내레이션 없음, 합성 배경음만(게임 음악 Suno는 안 넣음).
-# 1막·콜드 오픈만. 3막(정식판, 출시 확인 전) 안 씀. 근접 전투는 stagedemo 연출 → 수치 홍보 안 함.
+# 1막·콜드 오픈 + 3막(정식판: 안드로이드 유료, 스팀 선결제로 열림 — 형님 확인 2026-12-14). 근접 전투는 stagedemo 연출 → 수치 홍보 안 함.
 id: cm-t001-trailer
 game: commander
 angle: command
-claims: [cold-open, barrage, close-combat, units-31, hex-strategy, act1-free]
-bgm: {synth: fantasy, bpm: 132, volume: 0.9}
+claims:
+- cold-open
+- barrage
+- close-combat
+- units-31
+- hex-strategy
+- act1-free
+- act3-full
+bgm:
+  synth: fantasy
+  bpm: 132
+  volume: 0.9
 scenes:
-  - dur: 3.5
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/01-title-storm.mp4, start: 3, end: 6.5}
-      en: {video: ../../../captures/hexwar/en/01-title-storm.mp4, start: 3, end: 6.5}
-      ja: {video: ../../../captures/hexwar/ja/01-title-storm.mp4, start: 3, end: 6.5}
-    hide_brand: true
-    sfx: [boom@2.8]
-  - dur: 3.5
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/02-coldopen-barrage.mp4, start: 0.5, end: 4}
-      en: {video: ../../../captures/hexwar/en/02-coldopen-barrage.mp4, start: 0.5, end: 4}
-      ja: {video: ../../../captures/hexwar/ja/02-coldopen-barrage.mp4, start: 0.5, end: 4}
-    caption: {ko: "섬을 지키는 마지막 총사령관", en: "The last commander of the islands", ja: "島を守る最後の総司令官"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [whoosh]
-  - dur: 3.0
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/02-coldopen-barrage.mp4, start: 5.2, end: 8.2}
-      en: {video: ../../../captures/hexwar/en/02-coldopen-barrage.mp4, start: 5.2, end: 8.2}
-      ja: {video: ../../../captures/hexwar/ja/02-coldopen-barrage.mp4, start: 5.2, end: 8.2}
-    hide_brand: true
-    sfx: [alarm]
-  - dur: 3.5
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/02-coldopen-barrage.mp4, start: 8.5, end: 12}
-      en: {video: ../../../captures/hexwar/en/02-coldopen-barrage.mp4, start: 8.5, end: 12}
-      ja: {video: ../../../captures/hexwar/ja/02-coldopen-barrage.mp4, start: 8.5, end: 12}
-    caption: {ko: "한 번의 명령이 전장을 바꾼다", en: "One order changes the battlefield", ja: "ひとつの命令が戦場を変える"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [boom@0.6]
-  - dur: 3.5
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/03-coldopen-allkill.mp4, start: 1, end: 4.5}
-      en: {video: ../../../captures/hexwar/en/03-coldopen-allkill.mp4, start: 1, end: 4.5}
-      ja: {video: ../../../captures/hexwar/ja/03-coldopen-allkill.mp4, start: 1, end: 4.5}
-    caption: {ko: "공격할 때마다, 근접 전투", en: "Every attack, up close", ja: "攻撃のたびに、接近戦"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [boom@1.5]
-  - dur: 3.0
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/07-fight-bomb-wyvern.mp4, start: 2, end: 5}
-      en: {video: ../../../captures/hexwar/en/07-fight-bomb-wyvern.mp4, start: 2, end: 5}
-      ja: {video: ../../../captures/hexwar/ja/07-fight-bomb-wyvern.mp4, start: 2, end: 5}
-    hide_brand: true
-    sfx: [boom@1.8]
-  - dur: 3.0
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/08-fight-howitzer-city.mp4, start: 2.2, end: 5.2}
-      en: {video: ../../../captures/hexwar/en/08-fight-howitzer-city.mp4, start: 2.2, end: 5.2}
-      ja: {video: ../../../captures/hexwar/ja/08-fight-howitzer-city.mp4, start: 2.2, end: 5.2}
-    caption: {ko: "곡사포, 와이번, 철갑룡", en: "Howitzers, wyverns, iron dragons", ja: "榴弾砲、ワイバーン、鉄甲竜"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [boom@1.6]
-  - dur: 3.0
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/06-fight-iron-dragon.mp4, start: 1.5, end: 4.5}
-      en: {video: ../../../captures/hexwar/en/06-fight-iron-dragon.mp4, start: 1.5, end: 4.5}
-      ja: {video: ../../../captures/hexwar/ja/06-fight-iron-dragon.mp4, start: 1.5, end: 4.5}
-    caption: {ko: "유닛 31종", en: "31 units", ja: "ユニット31種"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [whoosh]
-  - dur: 3.0
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/09-fight-gunship-allkill.mp4, start: 1.5, end: 4.5}
-      en: {video: ../../../captures/hexwar/en/09-fight-gunship-allkill.mp4, start: 1.5, end: 4.5}
-      ja: {video: ../../../captures/hexwar/ja/09-fight-gunship-allkill.mp4, start: 1.5, end: 4.5}
-    hide_brand: true
-    sfx: [boom@1.2]
-  - dur: 4.0
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/05-barrage-order.mp4, start: 9, end: 13}
-      en: {video: ../../../captures/hexwar/en/05-barrage-order.mp4, start: 9, end: 13}
-      ja: {video: ../../../captures/hexwar/ja/05-barrage-order.mp4, start: 9, end: 13}
-    caption: {ko: "한 수 한 수, 턴제 헥스 전략", en: "Turn-based hex strategy, move by move", ja: "一手一手、ターン制ヘックス戦略"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [boom@2.5]
-  - dur: 4.0
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/10-act1-battle-gags.mp4, start: 12, end: 16}
-      en: {video: ../../../captures/hexwar/en/10-act1-battle-gags.mp4, start: 12, end: 16}
-      ja: {video: ../../../captures/hexwar/ja/10-act1-battle-gags.mp4, start: 12, end: 16}
-    caption: {ko: "싸움 중에도 터지는 말풍선", en: "Comic banter mid-battle", ja: "戦闘中にも飛び出すフキダシ"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [ding@1.5]
-  - dur: 3.5
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/11-act1-battle-victory.mp4, start: 24.5, end: 28}
-      en: {video: ../../../captures/hexwar/en/11-act1-battle-victory.mp4, start: 24.5, end: 28}
-      ja: {video: ../../../captures/hexwar/ja/11-act1-battle-victory.mp4, start: 24.5, end: 28}
-    caption: {ko: "작전 성공", en: "Mission complete", ja: "作戦成功"}
-    pos_y: 930
-    caption_style: {plate: true, size: 64}
-    hide_brand: true
-    sfx: [ding@0.8]
-  - dur: 4.5
-    bg:
-      ko: {video: ../../../captures/hexwar/ko/04-coldopen-title-film.mp4, start: 8, end: 12.5}
-      en: {video: ../../../captures/hexwar/en/04-coldopen-title-film.mp4, start: 8, end: 12.5}
-      ja: {video: ../../../captures/hexwar/ja/04-coldopen-title-film.mp4, start: 8, end: 12.5}
-    caption: {ko: "이 전쟁, 내 한 수로 뒤집는다", en: "Turn this war with a single move", ja: "この戦争、私の一手で覆す"}
-    sub: {ko: "1막 무료, Google Play", en: "Act 1 free on Google Play", ja: "第1幕無料、Google Play"}
-    pos_y: 820
-    caption_style: {plate: true, size: 66}
-    hide_brand: true
-    sfx: [boom]
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/01-title-storm.mp4
+      start: 3
+      end: 6.5
+    en:
+      video: ../../../captures/hexwar/en/01-title-storm.mp4
+      start: 3
+      end: 6.5
+    ja:
+      video: ../../../captures/hexwar/ja/01-title-storm.mp4
+      start: 3
+      end: 6.5
+  hide_brand: true
+  sfx:
+  - boom@2.8
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/02-coldopen-barrage.mp4
+      start: 0.5
+      end: 4
+    en:
+      video: ../../../captures/hexwar/en/02-coldopen-barrage.mp4
+      start: 0.5
+      end: 4
+    ja:
+      video: ../../../captures/hexwar/ja/02-coldopen-barrage.mp4
+      start: 0.5
+      end: 4
+  caption:
+    ko: 섬을 지키는 마지막 총사령관
+    en: The last commander of the islands
+    ja: 島を守る最後の総司令官
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - whoosh
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/02-coldopen-barrage.mp4
+      start: 5.2
+      end: 8.2
+    en:
+      video: ../../../captures/hexwar/en/02-coldopen-barrage.mp4
+      start: 5.2
+      end: 8.2
+    ja:
+      video: ../../../captures/hexwar/ja/02-coldopen-barrage.mp4
+      start: 5.2
+      end: 8.2
+  hide_brand: true
+  sfx:
+  - alarm
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/02-coldopen-barrage.mp4
+      start: 8.5
+      end: 12
+    en:
+      video: ../../../captures/hexwar/en/02-coldopen-barrage.mp4
+      start: 8.5
+      end: 12
+    ja:
+      video: ../../../captures/hexwar/ja/02-coldopen-barrage.mp4
+      start: 8.5
+      end: 12
+  caption:
+    ko: 한 번의 명령이 전장을 바꾼다
+    en: One order changes the battlefield
+    ja: ひとつの命令が戦場を変える
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - boom@0.6
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/03-coldopen-allkill.mp4
+      start: 1
+      end: 4.5
+    en:
+      video: ../../../captures/hexwar/en/03-coldopen-allkill.mp4
+      start: 1
+      end: 4.5
+    ja:
+      video: ../../../captures/hexwar/ja/03-coldopen-allkill.mp4
+      start: 1
+      end: 4.5
+  caption:
+    ko: 공격할 때마다, 근접 전투
+    en: Every attack, up close
+    ja: 攻撃のたびに、接近戦
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - boom@1.5
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/07-fight-bomb-wyvern.mp4
+      start: 2
+      end: 5
+    en:
+      video: ../../../captures/hexwar/en/07-fight-bomb-wyvern.mp4
+      start: 2
+      end: 5
+    ja:
+      video: ../../../captures/hexwar/ja/07-fight-bomb-wyvern.mp4
+      start: 2
+      end: 5
+  hide_brand: true
+  sfx:
+  - boom@1.8
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/08-fight-howitzer-city.mp4
+      start: 2.2
+      end: 5.2
+    en:
+      video: ../../../captures/hexwar/en/08-fight-howitzer-city.mp4
+      start: 2.2
+      end: 5.2
+    ja:
+      video: ../../../captures/hexwar/ja/08-fight-howitzer-city.mp4
+      start: 2.2
+      end: 5.2
+  caption:
+    ko: 곡사포, 와이번, 철갑룡
+    en: Howitzers, wyverns, iron dragons
+    ja: 榴弾砲、ワイバーン、鉄甲竜
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - boom@1.6
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/06-fight-iron-dragon.mp4
+      start: 1.5
+      end: 4.5
+    en:
+      video: ../../../captures/hexwar/en/06-fight-iron-dragon.mp4
+      start: 1.5
+      end: 4.5
+    ja:
+      video: ../../../captures/hexwar/ja/06-fight-iron-dragon.mp4
+      start: 1.5
+      end: 4.5
+  caption:
+    ko: 유닛 31종
+    en: 31 units
+    ja: ユニット31種
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - whoosh
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/09-fight-gunship-allkill.mp4
+      start: 1.5
+      end: 4.5
+    en:
+      video: ../../../captures/hexwar/en/09-fight-gunship-allkill.mp4
+      start: 1.5
+      end: 4.5
+    ja:
+      video: ../../../captures/hexwar/ja/09-fight-gunship-allkill.mp4
+      start: 1.5
+      end: 4.5
+  hide_brand: true
+  sfx:
+  - boom@1.2
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/05-barrage-order.mp4
+      start: 9
+      end: 13
+    en:
+      video: ../../../captures/hexwar/en/05-barrage-order.mp4
+      start: 9
+      end: 13
+    ja:
+      video: ../../../captures/hexwar/ja/05-barrage-order.mp4
+      start: 9
+      end: 13
+  caption:
+    ko: 한 수 한 수, 턴제 헥스 전략
+    en: Turn-based hex strategy, move by move
+    ja: 一手一手、ターン制ヘックス戦略
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - boom@2.5
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/10-act1-battle-gags.mp4
+      start: 12
+      end: 16
+    en:
+      video: ../../../captures/hexwar/en/10-act1-battle-gags.mp4
+      start: 12
+      end: 16
+    ja:
+      video: ../../../captures/hexwar/ja/10-act1-battle-gags.mp4
+      start: 12
+      end: 16
+  caption:
+    ko: 싸움 중에도 터지는 말풍선
+    en: Comic banter mid-battle
+    ja: 戦闘中にも飛び出すフキダシ
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - ding@1.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/11-act1-battle-victory.mp4
+      start: 24.5
+      end: 28
+    en:
+      video: ../../../captures/hexwar/en/11-act1-battle-victory.mp4
+      start: 24.5
+      end: 28
+    ja:
+      video: ../../../captures/hexwar/ja/11-act1-battle-victory.mp4
+      start: 24.5
+      end: 28
+  caption:
+    ko: 작전 성공
+    en: Mission complete
+    ja: 作戦成功
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  hide_brand: true
+  sfx:
+  - ding@0.8
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/14-act3-thunderstorm-landing.mp4
+      start: 0.3
+      end: 3.3
+    en:
+      video: ../../../captures/hexwar/en/14-act3-thunderstorm-landing.mp4
+      start: 0.3
+      end: 3.3
+    ja:
+      video: ../../../captures/hexwar/ja/14-act3-thunderstorm-landing.mp4
+      start: 0.3
+      end: 3.3
+  hide_brand: true
+  caption:
+    ko: 3막, 폭풍 속 상륙
+    en: 'Act 3: landing in the storm'
+    ja: 第3幕、嵐の中の上陸
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  sfx:
+  - boom@2.0
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/14-act3-thunderstorm-landing.mp4
+      start: 16.0
+      end: 19.0
+    en:
+      video: ../../../captures/hexwar/en/14-act3-thunderstorm-landing.mp4
+      start: 16.0
+      end: 19.0
+    ja:
+      video: ../../../captures/hexwar/ja/14-act3-thunderstorm-landing.mp4
+      start: 16.0
+      end: 19.0
+  hide_brand: true
+  sfx:
+  - boom@0.8
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/13-act3-allkill-victory.mp4
+      start: 5.5
+      end: 8.5
+    en:
+      video: ../../../captures/hexwar/en/13-act3-allkill-victory.mp4
+      start: 5.5
+      end: 8.5
+    ja:
+      video: ../../../captures/hexwar/ja/13-act3-allkill-victory.mp4
+      start: 5.5
+      end: 8.5
+  hide_brand: true
+  caption:
+    ko: 완벽한 올킬!
+    en: Perfect all-kill!
+    ja: 完璧なオールキル！
+  pos_y: 930
+  caption_style:
+    plate: true
+    size: 64
+  sfx:
+  - boom@0.6
+- dur: 4.5
+  bg:
+    ko:
+      video: ../../../captures/hexwar/ko/04-coldopen-title-film.mp4
+      start: 8
+      end: 12.5
+    en:
+      video: ../../../captures/hexwar/en/04-coldopen-title-film.mp4
+      start: 8
+      end: 12.5
+    ja:
+      video: ../../../captures/hexwar/ja/04-coldopen-title-film.mp4
+      start: 8
+      end: 12.5
+  caption:
+    ko: 이 전쟁, 내 한 수로 뒤집는다
+    en: Turn this war with a single move
+    ja: この戦争、私の一手で覆す
+  sub:
+    ko: 1막 무료, 정식판에서 3막까지
+    en: Act 1 free. The full game opens Acts 2 and 3
+    ja: 第1幕無料、正式版で第3幕まで
+  pos_y: 820
+  caption_style:
+    plate: true
+    size: 66
+  hide_brand: true
+  sfx:
+  - boom

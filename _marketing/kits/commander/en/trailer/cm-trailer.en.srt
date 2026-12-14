@@ -31,6 +31,14 @@ Comic banter mid-battle
 Mission complete
 
 9
-00:00:40,500 --> 00:00:45,000
+00:00:40,500 --> 00:00:43,500
+Act 3: landing in the storm
+
+10
+00:00:46,500 --> 00:00:49,500
+Perfect all-kill!
+
+11
+00:00:49,500 --> 00:00:54,000
 Turn this war with a single move
 

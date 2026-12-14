@@ -49,3 +49,14 @@ banners:
       ko: ["유료 능력치 없음", "작전 성공 별 3개"]
       en: ["No pay-to-win stats", "Three-star missions"]
       ja: ["有料ステータスなし", "星3つの作戦"]
+  - file: 05-act3-storm
+    bg: {clip: "_marketing/captures/hexwar/{lang}/14-act3-thunderstorm-landing.mp4", at: 17.0}
+    frames:
+      - {clip: "_marketing/captures/hexwar/{lang}/14-act3-thunderstorm-landing.mp4", at: 1.5}
+      - {clip: "_marketing/captures/hexwar/{lang}/13-act3-allkill-victory.mp4", at: 7.0}
+    head: {ko: "3막,\n폭풍 속 상륙", en: "Act 3:\nLanding in the storm", ja: "第3幕、\n嵐の中の上陸"}
+    sub: {ko: "정식판에서 이어지는 3막 캠페인, 완벽한 올킬까지", en: "The full game continues into Act 3. Go for the perfect all-kill", ja: "正式版で続く第3幕キャンペーン、完璧なオールキルまで"}
+    chips:
+      ko: ["정식판 3막", "폭풍 날씨 전장"]
+      en: ["Act 3 in the full game", "Storm battlefields"]
+      ja: ["正式版の第3幕", "嵐の戦場"]
