@@ -1,0 +1,119 @@
+# 퇴사 좀 시켜줘! 스토어 스샷 8장 ko/en. ⚠ 미빌드 main 8f2833c 녹화 → 다음 빌드 올린 뒤 교체.
+game: quitverse
+name:
+  ko: 퇴사 좀 시켜줘!
+  en: LET ME QUIT!
+theme:
+  bg: '#1a1214'
+  top: '#3a1d22'
+  bot: '#1a1214'
+  name: '#ffd35c'
+  title: '#ffffff'
+  stroke: '#000000'
+  sub: '#ff6b6b'
+  frame: '#ffd35c'
+shots:
+- file: 01-resignation
+  clip:
+    ko: _marketing/captures/quitverse/ko/01-coldopen-resignation-denied.mp4
+    en: _marketing/captures/quitverse/en/01-coldopen-resignation-denied.mp4
+  at:
+    ko: 6.0
+    en: 6.0
+  title:
+    ko: 새벽 3시 14분, 사직서를 냈다
+    en: 3:14 AM. I handed in my resignation.
+  sub:
+    ko: 야근 72시간째
+    en: Hour 72 of overtime
+- file: 02-denied
+  clip:
+    ko: _marketing/captures/quitverse/ko/01-coldopen-resignation-denied.mp4
+    en: _marketing/captures/quitverse/en/01-coldopen-resignation-denied.mp4
+  at:
+    ko: 13.0
+    en: 13.0
+  title:
+    ko: '결과: 반려'
+    en: 'Result: DENIED'
+  sub:
+    ko: 회장님 직접 결재가 필요합니다
+    en: It needs the Chairman's approval
+- file: 03-blocked
+  clip:
+    ko: _marketing/captures/quitverse/ko/02-coldopen-whole-floor-blocks.mp4
+    en: _marketing/captures/quitverse/en/02-coldopen-whole-floor-blocks.mp4
+  at:
+    ko: 5.0
+    en: 4.0
+  title:
+    ko: 회장실은 1층, 나는 30층
+    en: The Chairman is on 1F. I'm on 30F.
+  sub:
+    ko: 엘리베이터는 점검 중, 계단은 30층이 막았다
+    en: Elevator out of order, the stairs blocked
+- file: 04-gag-cards
+  clip:
+    ko: _marketing/captures/quitverse/ko/04-boss-bujang.mp4
+    en: _marketing/captures/quitverse/en/04-boss-bujang.mp4
+  at:
+    ko: 7.0
+    en: 7.0
+  title:
+    ko: 회사 개그 카드 34장
+    en: 34 office-gag cards
+  sub:
+    ko: 커피 3잔으로 결재해 버린다
+    en: Spend 3 coffees a turn and fight back
+- file: 05-big-turn
+  clip:
+    ko: _marketing/captures/quitverse/ko/14-big-turn-hand10.mp4
+    en: _marketing/captures/quitverse/en/14-big-turn-hand10.mp4
+  at:
+    ko: 1.0
+    en: 1.0
+  title:
+    ko: 손패 10장, 한 턴에 쓸어버려
+    en: 10 cards in hand, one huge turn
+  sub:
+    ko: 덱을 키워 큰 한 방을
+    en: Build your deck for the big play
+- file: 06-events
+  clip:
+    ko: _marketing/captures/quitverse/ko/10-event-pigeon-director.mp4
+    en: _marketing/captures/quitverse/en/10-event-pigeon-director.mp4
+  at:
+    ko: 2.0
+    en: 2.0
+  title:
+    ko: '사건: 비둘기 이사 선임'
+    en: 'Event: a pigeon made director'
+  sub:
+    ko: 엄마 회사 방문, 복합기 파업까지 사건 8종
+    en: 8 events, from Mom's visit to a printer strike
+- file: 07-chairman
+  clip:
+    ko: _marketing/captures/quitverse/ko/06-final-boss-chairman.mp4
+    en: _marketing/captures/quitverse/en/06-final-boss-chairman.mp4
+  at:
+    ko: 6.0
+    en: 6.0
+  title:
+    ko: 최종 보스, 회장님
+    en: 'Final boss: the Chairman'
+  sub:
+    ko: 부장님, 낙하산 본부장을 지나 1층으로
+    en: Past the manager and the parachute exec
+- file: 08-approved
+  clip:
+    ko: _marketing/captures/quitverse/ko/07-resignation-approved.mp4
+    en: _marketing/captures/quitverse/en/07-resignation-approved.mp4
+  at:
+    ko: 8.0
+    en: 8.0
+  title:
+    ko: 퇴사 승인!
+    en: Resignation APPROVED!
+  sub:
+    ko: 1층 정문을 박차고 나왔다
+    en: Out the front door on 1F

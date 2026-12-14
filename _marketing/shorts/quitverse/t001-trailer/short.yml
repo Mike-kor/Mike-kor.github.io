@@ -1,0 +1,251 @@
+# 퇴사 좀 시켜줘! 트레일러 (세로, render_short.py --no-voice → landscape.sh). 합성 배경음만.
+# ⚠ 미빌드 main 8f2833c 녹화. 다음 빌드 올린 뒤 게시. 보스 장면은 덱을 맞춘 녹화라 '그 덱으로 갔다'고 안 함.
+id: qv-t001-trailer
+game: quitverse
+angle: denied
+claims:
+- denied-coldopen
+- thirty-floors
+- gag-cards
+- events
+- bosses
+- approved
+- deckbuilder
+bgm:
+  synth: fantasy
+  bpm: 124
+  volume: 0.85
+scenes:
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/01-coldopen-resignation-denied.mp4
+      start: 4.5
+      end: 8.0
+    en:
+      video: ../../../captures/quitverse/en/01-coldopen-resignation-denied.mp4
+      start: 4.5
+      end: 8.0
+  hide_brand: true
+  caption:
+    ko: 사직서를 냈다
+    en: 'I handed in
+
+      my resignation'
+  pos_y: 1650
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - whoosh
+  thumbnail: true
+  thumb_at: 1.5
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/01-coldopen-resignation-denied.mp4
+      start: 11.5
+      end: 14.5
+    en:
+      video: ../../../captures/quitverse/en/01-coldopen-resignation-denied.mp4
+      start: 11.5
+      end: 14.5
+  hide_brand: true
+  caption:
+    ko: '결과: 반려'
+    en: 'Result: DENIED'
+  pos_y: 1650
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - boom@0.3
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/02-coldopen-whole-floor-blocks.mp4
+      start: 3.5
+      end: 7.0
+    en:
+      video: ../../../captures/quitverse/en/02-coldopen-whole-floor-blocks.mp4
+      start: 2.5
+      end: 6.0
+  hide_brand: true
+  caption:
+    ko: '회장실은 1층,
+
+      나는 30층'
+    en: 'The Chairman is on 1F.
+
+      I''m on 30F.'
+  pos_y: 1650
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - alarm@0.5
+- dur: 2.5
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/02-coldopen-whole-floor-blocks.mp4
+      start: 10.0
+      end: 12.5
+    en:
+      video: ../../../captures/quitverse/en/02-coldopen-whole-floor-blocks.mp4
+      start: 8.8
+      end: 11.3
+  hide_brand: true
+  sfx:
+  - boom@0.4
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/04-boss-bujang.mp4
+      start: 5.0
+      end: 8.5
+    en:
+      video: ../../../captures/quitverse/en/04-boss-bujang.mp4
+      start: 5.0
+      end: 8.5
+  hide_brand: true
+  caption:
+    ko: '회사 개그 카드로
+
+      결재해 버린다'
+    en: 'Fight back with
+
+      office-gag cards'
+  pos_y: 900
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - whoosh
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/14-big-turn-hand10.mp4
+      start: 0.5
+      end: 3.5
+    en:
+      video: ../../../captures/quitverse/en/14-big-turn-hand10.mp4
+      start: 0.5
+      end: 3.5
+  hide_brand: true
+  caption:
+    ko: '손패 10장,
+
+      한 턴에 쓸어버려'
+    en: '10 cards in hand.
+
+      One huge turn.'
+  pos_y: 900
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - boom@1.5
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/10-event-pigeon-director.mp4
+      start: 1.0
+      end: 4.0
+    en:
+      video: ../../../captures/quitverse/en/10-event-pigeon-director.mp4
+      start: 1.0
+      end: 4.0
+  hide_brand: true
+  caption:
+    ko: '사건: 비둘기 이사 선임'
+    en: 'Event: a pigeon
+
+      made director'
+  pos_y: 1500
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - ding@0.5
+- dur: 3.0
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/06-final-boss-chairman.mp4
+      start: 5.0
+      end: 8.0
+    en:
+      video: ../../../captures/quitverse/en/06-final-boss-chairman.mp4
+      start: 5.0
+      end: 8.0
+  hide_brand: true
+  caption:
+    ko: 최종 보스, 회장님
+    en: 'Final boss: the Chairman'
+  pos_y: 900
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - boom@0.5
+- dur: 3.5
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/07-resignation-approved.mp4
+      start: 6.5
+      end: 10.0
+    en:
+      video: ../../../captures/quitverse/en/07-resignation-approved.mp4
+      start: 6.5
+      end: 10.0
+  hide_brand: true
+  caption:
+    ko: '30층에서 1층까지,
+
+      드디어'
+    en: '30 floors down.
+
+      Finally.'
+  pos_y: 1650
+  caption_style:
+    plate: true
+    size: 80
+  sfx:
+  - ding@0.3
+- dur: 4.0
+  bg:
+    ko:
+      video: ../../../captures/quitverse/ko/02-coldopen-whole-floor-blocks.mp4
+      start: 14.0
+      end: 14.6
+    en:
+      video: ../../../captures/quitverse/en/02-coldopen-whole-floor-blocks.mp4
+      start: 11.5
+      end: 12.1
+  hide_brand: true
+  caption:
+    ko: 퇴사 좀 시켜줘!
+    en: LET ME QUIT!
+  pos_y: 1600
+  caption_style:
+    plate: true
+    size: 80
+  sub:
+    ko: 카드로 결재하며 내려가는 로그라이크 덱빌딩
+    en: A roguelike deckbuilder, one floor at a time
+  sfx:
+  - boom
+upload:
+  youtube:
+    title:
+      ko: 퇴사 좀 시켜줘! — 공식 트레일러
+      en: LET ME QUIT! — Official Trailer
+    text:
+      ko: '사직서가 반려됐다. 30층에서 1층까지 카드로 싸워 내려가는 덱빌딩 ''퇴사 좀 시켜줘!''
+
+        Google Play에서 받기 👉 {link}'
+      en: 'Resignation DENIED. Fight your way down 30 floors with office-gag cards. ''LET ME QUIT!''
+
+        Get it on Google Play 👉 {link}'
+    tags:
+      ko: '#퇴사좀시켜줘 #덱빌딩 #로그라이크 #직장인'
+      en: '#LetMeQuit #deckbuilder #roguelike'

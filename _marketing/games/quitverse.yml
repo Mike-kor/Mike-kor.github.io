@@ -1,0 +1,20 @@
+# 퇴사 좀 시켜줘! — 마케팅용 "확인된 사실" 카드. 근거: captures/quitverse/facts.md (main 8f2833c, 미빌드)
+# ⚠ 녹화는 아직 빌드 안 한 main 기준(새 프롤로그·영어). 다음 빌드 올린 뒤 홍보에 사용.
+id: quitverse
+name: {ko: "퇴사 좀 시켜줘!", en: "LET ME QUIT!"}
+platform: android
+links:
+  play: https://play.google.com/store/apps/details?id=com.indangsoft.quitverse
+assets:
+  icon: assets/app-icons/quitverse.png
+facts:
+  - {id: denied-coldopen, text: "새벽 3시 14분 야근 72시간째, 사직서가 반려된다 (새 프롤로그)", source: "scripts/ui/PrologueNovel.gd"}
+  - {id: thirty-floors, text: "회장실은 1층, 나는 30층, 엘리베이터 점검 중. 30층·3막·보스 3명", source: "EscapeData.gd:143-209"}
+  - {id: gag-cards, text: "회사 개그 카드 34장 (키보드 샷건, 전체 답장 등), 커피 3잔으로 낸다", source: "facts.md"}
+  - {id: events, text: "사건 8종 (비둘기 이사 선임, 엄마 회사 방문, 복합기 파업, 옥상)", source: "EscapeData.gd:216-261"}
+  - {id: bosses, text: "보스 부장님, 낙하산 본부장, 최종 보스 회장님", source: "EscapeData.gd"}
+  - {id: approved, text: "이기면 퇴사 승인 도장, 지면 퇴사 반려", source: "facts.md"}
+  - {id: meta-lab, text: "결재석 연구소 영구 강화, 야근(난이도) 해금", source: "facts.md"}
+  - {id: deckbuilder, text: "턴제 로그라이크 덱빌딩", source: "facts.md"}
+do_not_claim:
+  - 옛 방치형 클리커 화면·문구 (10개 언어, 10개 시대, 미니게임), 일본어 지원, 결제 상품 구매 가능

@@ -1,0 +1,160 @@
+# 퇴사 좀 시켜줘! 가로 배너 4종 x 3크기 x ko/en. ⚠ 미빌드 main 8f2833c 녹화.
+game: quitverse
+name:
+  ko: 퇴사 좀 시켜줘!
+  en: LET ME QUIT!
+cta:
+  ko: Google Play 에서 무료 다운로드
+  en: Free on Google Play
+theme:
+  bg: '#1a1214'
+  name: '#ffd35c'
+  title: '#ffffff'
+  sub: '#ff6b6b'
+  frame: '#ffd35c'
+sizes:
+- - 1920
+  - 1080
+- - 1200
+  - 628
+- - 1024
+  - 500
+banners:
+- file: 01-denied
+  bg:
+    clip:
+      ko: _marketing/captures/quitverse/ko/01-coldopen-resignation-denied.mp4
+      en: _marketing/captures/quitverse/en/01-coldopen-resignation-denied.mp4
+    at: 13.0
+  frames:
+  - clip:
+      ko: _marketing/captures/quitverse/ko/01-coldopen-resignation-denied.mp4
+      en: _marketing/captures/quitverse/en/01-coldopen-resignation-denied.mp4
+    at: 6.0
+  - clip:
+      ko: _marketing/captures/quitverse/ko/01-coldopen-resignation-denied.mp4
+      en: _marketing/captures/quitverse/en/01-coldopen-resignation-denied.mp4
+    at: 13.0
+  - clip:
+      ko: _marketing/captures/quitverse/ko/02-coldopen-whole-floor-blocks.mp4
+      en: _marketing/captures/quitverse/en/02-coldopen-whole-floor-blocks.mp4
+    at:
+      ko: 5.0
+      en: 4.0
+  head:
+    ko: '사직서가,
+
+      반려됐다'
+    en: 'Resignation:
+
+      DENIED'
+  sub:
+    ko: 회장실은 1층, 나는 30층, 엘리베이터는 점검 중
+    en: The Chairman is on 1F, you're on 30F, and the elevator is out
+  chips:
+    ko:
+    - 새벽 3시 14분
+    - 야근 72시간째
+    en:
+    - 3:14 AM
+    - Hour 72 of overtime
+- file: 02-gag-cards
+  bg:
+    clip:
+      ko: _marketing/captures/quitverse/ko/04-boss-bujang.mp4
+      en: _marketing/captures/quitverse/en/04-boss-bujang.mp4
+    at: 7.0
+  frames:
+  - clip:
+      ko: _marketing/captures/quitverse/ko/04-boss-bujang.mp4
+      en: _marketing/captures/quitverse/en/04-boss-bujang.mp4
+    at: 7.0
+  - clip:
+      ko: _marketing/captures/quitverse/ko/14-big-turn-hand10.mp4
+      en: _marketing/captures/quitverse/en/14-big-turn-hand10.mp4
+    at: 1.0
+  head:
+    ko: '막는 놈은,
+
+      전부 결재'
+    en: 'Anyone in the way
+
+      gets stamped'
+  sub:
+    ko: 키보드 샷건, 전체 답장, 남탓까지 회사 개그 카드 34장
+    en: 'Keyboard shotgun, reply-all, blame-shifting: 34 office-gag cards'
+  chips:
+    ko:
+    - 턴제 덱빌딩
+    - 커피 3잔
+    en:
+    - Turn-based deckbuilder
+    - 3 coffees a turn
+- file: 03-events
+  bg:
+    clip:
+      ko: _marketing/captures/quitverse/ko/10-event-pigeon-director.mp4
+      en: _marketing/captures/quitverse/en/10-event-pigeon-director.mp4
+    at: 2.0
+  frames:
+  - clip:
+      ko: _marketing/captures/quitverse/ko/10-event-pigeon-director.mp4
+      en: _marketing/captures/quitverse/en/10-event-pigeon-director.mp4
+    at: 2.0
+  - clip:
+      ko: _marketing/captures/quitverse/ko/11-event-mom-visits.mp4
+      en: _marketing/captures/quitverse/en/11-event-mom-visits.mp4
+    at: 2.0
+  - clip:
+      ko: _marketing/captures/quitverse/ko/12-event-printer-strike.mp4
+      en: _marketing/captures/quitverse/en/12-event-printer-strike.mp4
+    at: 2.0
+  head:
+    ko: '비둘기가,
+
+      이사로 선임됐다'
+    en: 'A pigeon
+
+      just made director'
+  sub:
+    ko: 엄마 회사 방문, 복합기 파업, 옥상까지 사건 8종
+    en: 'Mom visits the office, the printer strikes: 8 events'
+  chips:
+    ko:
+    - 사건 8종
+    - 로그라이크
+    en:
+    - 8 events
+    - Roguelike
+- file: 04-approved
+  bg:
+    clip:
+      ko: _marketing/captures/quitverse/ko/07-resignation-approved.mp4
+      en: _marketing/captures/quitverse/en/07-resignation-approved.mp4
+    at: 8.0
+  frames:
+  - clip:
+      ko: _marketing/captures/quitverse/ko/06-final-boss-chairman.mp4
+      en: _marketing/captures/quitverse/en/06-final-boss-chairman.mp4
+    at: 6.0
+  - clip:
+      ko: _marketing/captures/quitverse/ko/07-resignation-approved.mp4
+      en: _marketing/captures/quitverse/en/07-resignation-approved.mp4
+    at: 8.0
+  head:
+    ko: '30층에서 1층까지,
+
+      퇴사 승인!'
+    en: '30 floors down.
+
+      Resignation APPROVED!'
+  sub:
+    ko: 부장님, 낙하산 본부장, 최종 보스 회장님을 넘어라
+    en: Beat the manager, the parachute exec, and the Chairman
+  chips:
+    ko:
+    - 보스 3명
+    - 결재석 연구소
+    en:
+    - 3 bosses
+    - Permanent upgrades
