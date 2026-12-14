@@ -43,7 +43,7 @@ def at_of(v, lang):
 
 
 def grab(spec, lang, tmp, cache):
-    clip = ROOT / spec["clip"].format(lang=lang)
+    clip = ROOT / at_of(spec["clip"], lang).format(lang=lang)  # clip 도 {lang: 경로} 가능
     at = at_of(spec["at"], lang)
     key = (str(clip), at)
     if key not in cache:

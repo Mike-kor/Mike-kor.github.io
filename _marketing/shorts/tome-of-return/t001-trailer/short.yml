@@ -1,5 +1,5 @@
 # 귀환의 서 스토어 트레일러 (한국어, 내레이션·게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
-# en/ja 는 게임 언어를 바꾼 녹화가 생기면 같은 장면으로 추가한다.
+# en/ja: 2026-12-14 녹화(captures/tome-of-return/{en,ja}) 같은 장면, 시점만 언어별로 맞춤.
 id: tr-t001-trailer
 game: tome-of-return
 angle: one-more
@@ -23,15 +23,31 @@ scenes:
       video: ../../../captures/tome-of-return/02-tutorial.mp4
       start: 14.0
       end: 17.4
+    en:
+      video: ../../../captures/tome-of-return/en/02-tutorial.mp4
+      start: 11.6
+      end: 14.9
+    ja:
+      video: ../../../captures/tome-of-return/ja/02-tutorial.mp4
+      start: 11.6
+      end: 14.9
   caption:
     ko: '강화 실패하면
 
       장비가 증발'
+    en: 'Fail an enchant,
+
+      and your gear is GONE'
+    ja: '強化に失敗すると
+
+      装備が消える'
   pos: top
   caption_style:
     plate: true
   highlight:
   - 증발
+  - GONE
+  - 消える
   sfx:
   - boom@2.4
   thumbnail: true
@@ -42,10 +58,24 @@ scenes:
       video: ../../../captures/tome-of-return/04-shop-forge.mp4
       start: 2.2
       end: 5.2
+    en:
+      video: ../../../captures/tome-of-return/en/04-shop-forge.mp4
+      start: 2.9
+      end: 4.4
+    ja:
+      video: ../../../captures/tome-of-return/ja/04-shop-forge.mp4
+      start: 2.9
+      end: 4.4
   caption:
     ko: '+6까지는 100% 안전
 
       +7부터는 33%'
+    en: '100% safe up to +6
+
+      +7 is a 33% shot'
+    ja: '+6までは100%安全
+
+      +7からは33%'
   pos: top
   caption_style:
     plate: true
@@ -57,10 +87,24 @@ scenes:
       video: ../../../captures/tome-of-return/05-mage-aoe-levelup.mp4
       start: 2.8
       end: 5.6
+    en:
+      video: ../../../captures/tome-of-return/en/05-mage-aoe-levelup.mp4
+      start: 1.2
+      end: 4.0
+    ja:
+      video: ../../../captures/tome-of-return/ja/05-mage-aoe-levelup.mp4
+      start: 1.2
+      end: 4.0
   caption:
     ko: '직업마다 다른
 
       수동 스킬'
+    en: 'Every class has
+
+      its own manual skills'
+    ja: '職業ごとに違う
+
+      手動スキル'
   pos: top
   caption_style:
     plate: true
@@ -73,15 +117,31 @@ scenes:
       video: ../../../captures/tome-of-return/06-golden-monster.mp4
       start: 3.6
       end: 6.8
+    en:
+      video: ../../../captures/tome-of-return/en/06-golden-monster.mp4
+      start: 2.6
+      end: 5.8
+    ja:
+      video: ../../../captures/tome-of-return/ja/06-golden-monster.mp4
+      start: 2.2
+      end: 5.4
   caption:
     ko: '황금 몬스터
 
       등장!'
+    en: 'A golden monster
+
+      appears!'
+    ja: '黄金モンスター
+
+      出現！'
   pos: top
   caption_style:
     plate: true
   highlight:
   - 황금 몬스터
+  - golden monster
+  - 黄金モンスター
   sfx:
   - ding@0.6
 - dur: 2.6
@@ -90,10 +150,24 @@ scenes:
       video: ../../../captures/tome-of-return/02-tutorial.mp4
       start: 7.2
       end: 9.8
+    en:
+      video: ../../../captures/tome-of-return/en/02-tutorial.mp4
+      start: 6.0
+      end: 8.6
+    ja:
+      video: ../../../captures/tome-of-return/ja/02-tutorial.mp4
+      start: 6.0
+      end: 8.6
   caption:
     ko: '전리품 줍고
 
       팔고, 강화하고'
+    en: 'Grab the loot,
+
+      sell it, upgrade'
+    ja: '戦利品を拾って
+
+      売って、強化'
   pos: top
   caption_style:
     plate: true
@@ -105,10 +179,24 @@ scenes:
       video: ../../../captures/tome-of-return/08-worldmap-sail.mp4
       start: 1.6
       end: 5.0
+    en:
+      video: ../../../captures/tome-of-return/en/08-worldmap-sail.mp4
+      start: 1.2
+      end: 4.6
+    ja:
+      video: ../../../captures/tome-of-return/ja/08-worldmap-sail.mp4
+      start: 1.2
+      end: 4.6
   caption:
     ko: '세계지도를 펼치고
 
       배를 타고 다음 지역으로'
+    en: 'Open the world map
+
+      and sail to the next land'
+    ja: '世界地図を広げて
+
+      船で次の地へ'
   pos: top
   caption_style:
     plate: true
@@ -119,15 +207,29 @@ scenes:
     ko:
       image: ../../../captures/tome-of-return/shots/01-title-keyart.jpg
       move: zoom_out
+    en:
+      video: ../../../captures/tome-of-return/en/01-title-class.mp4
+      start: 3.6
+      end: 4.4
+    ja:
+      video: ../../../captures/tome-of-return/ja/01-title-class.mp4
+      start: 3.6
+      end: 4.4
   pos_y: 1000
   caption_style:
     plate: true
   caption:
     ko: 귀환의 서
+    en: Tome of Return
+    ja: 帰還の書
   sub:
     ko: 기사 · 마법사 · 요정, 세로 판타지 RPG
+    en: Knight, Mage or Elf. A vertical fantasy RPG
+    ja: ナイト、メイジ、エルフ。縦画面ファンタジーRPG
   cta:
     ko: Google Play  귀환의 서
+    en: Google Play  Tome of Return
+    ja: Google Play  帰還の書
   hide_brand: true
   sfx:
   - ding
@@ -135,9 +237,19 @@ upload:
   youtube:
     title:
       ko: 귀환의 서 — 공식 트레일러 (세로 판타지 RPG)
+      en: Tome of Return — Official Trailer (Vertical Fantasy RPG)
+      ja: 帰還の書 — 公式トレーラー（縦画面ファンタジーRPG）
     text:
       ko: '강화 실패하면 증발! 세로 판타지 RPG ''귀환의 서''
 
         Google Play에서 받기 👉 {link}'
+      en: 'Fail an enchant and your gear is gone! Vertical fantasy RPG ''Tome of Return''
+
+        Get it on Google Play 👉 {link}'
+      ja: '強化に失敗すると装備が消える！縦画面ファンタジーRPG『帰還の書』
+
+        Google Playで入手 👉 {link}'
     tags:
       ko: '#귀환의서 #모바일RPG #강화 #안드로이드게임'
+      en: '#TomeOfReturn #MobileRPG #Enchant #AndroidGame'
+      ja: '#帰還の書 #スマホRPG #強化 #Androidゲーム'

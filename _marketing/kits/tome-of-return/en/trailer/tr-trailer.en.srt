@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:03,400
+Fail an enchant, and your gear is GONE
+
+2
+00:00:03,400 --> 00:00:06,400
+100% safe up to +6 +7 is a 33% shot
+
+3
+00:00:06,400 --> 00:00:09,200
+Every class has its own manual skills
+
+4
+00:00:09,200 --> 00:00:12,400
+A golden monster appears!
+
+5
+00:00:12,400 --> 00:00:15,000
+Grab the loot, sell it, upgrade
+
+6
+00:00:15,000 --> 00:00:18,400
+Open the world map and sail to the next land
+
+7
+00:00:18,400 --> 00:00:22,000
+Tome of Return
+

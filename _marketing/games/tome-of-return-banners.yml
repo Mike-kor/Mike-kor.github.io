@@ -1,0 +1,55 @@
+# 귀환의 서 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en/ja). 근거: games/tome-of-return.yml facts.
+# ko 클립은 captures/tome-of-return/ 바로 아래, en/ja 는 하위 폴더. 젬·PvP·무제한 무료 자동사냥 같은 말 안 씀.
+game: tome-of-return
+name: {ko: "귀환의 서", en: "Tome of Return", ja: "帰還の書"}
+cta: {ko: "Google Play 에서 무료 다운로드", en: "Free on Google Play", ja: "Google Playで無料ダウンロード"}
+theme: {bg: "#120e0a", name: "#e8b75a", title: "#fbefd5", sub: "#ff7a4a", frame: "#e8b75a"}
+sizes: [[1920, 1080], [1200, 628], [1024, 500]]
+banners:
+  - file: 01-enchant
+    bg: {clip: {ko: "_marketing/captures/tome-of-return/02-tutorial.mp4", en: "_marketing/captures/tome-of-return/en/02-tutorial.mp4", ja: "_marketing/captures/tome-of-return/ja/02-tutorial.mp4"}, at: {ko: 8.2, en: 7.0, ja: 7.0}}
+    frames:
+      - {clip: {ko: "_marketing/captures/tome-of-return/02-tutorial.mp4", en: "_marketing/captures/tome-of-return/en/02-tutorial.mp4", ja: "_marketing/captures/tome-of-return/ja/02-tutorial.mp4"}, at: {ko: 8.2, en: 7.0, ja: 7.0}}
+      - {clip: {ko: "_marketing/captures/tome-of-return/04-shop-forge.mp4", en: "_marketing/captures/tome-of-return/en/04-shop-forge.mp4", ja: "_marketing/captures/tome-of-return/ja/04-shop-forge.mp4"}, at: {ko: 4.3, en: 4.3, ja: 4.3}}
+      - {clip: {ko: "_marketing/captures/tome-of-return/02-tutorial.mp4", en: "_marketing/captures/tome-of-return/en/02-tutorial.mp4", ja: "_marketing/captures/tome-of-return/ja/02-tutorial.mp4"}, at: {ko: 16.4, en: 14.3, ja: 14.3}}
+    head: {ko: "+7 강화,\n누른다? 참는다?", en: "+7 enchant:\npress it, or hold back?", ja: "+7強化、\n押す？我慢する？"}
+    sub: {ko: "+6까지는 100% 안전, +7부터는 33%. 실패하면 증발", en: "100% safe up to +6. From +7 it's 33%, and failure means gone", ja: "+6までは100%安全、+7からは33%。失敗すると消滅"}
+    chips:
+      ko: ["게임 안 확률표 공개", "+10 성공 8%", "실패하면 장비 증발"]
+      en: ["Odds shown in game", "+10 at 8%", "Fail and it vanishes"]
+      ja: ["確率表をゲーム内で公開", "+10成功8%", "失敗で装備消滅"]
+  - file: 02-golden
+    bg: {clip: {ko: "_marketing/captures/tome-of-return/06-golden-monster.mp4", en: "_marketing/captures/tome-of-return/en/06-golden-monster.mp4", ja: "_marketing/captures/tome-of-return/ja/06-golden-monster.mp4"}, at: {ko: 6.4, en: 5.0, ja: 4.8}}
+    frames:
+      - {clip: {ko: "_marketing/captures/tome-of-return/06-golden-monster.mp4", en: "_marketing/captures/tome-of-return/en/06-golden-monster.mp4", ja: "_marketing/captures/tome-of-return/ja/06-golden-monster.mp4"}, at: {ko: 6.4, en: 5.0, ja: 4.8}}
+      - {clip: {ko: "_marketing/captures/tome-of-return/05-mage-aoe-levelup.mp4", en: "_marketing/captures/tome-of-return/en/05-mage-aoe-levelup.mp4", ja: "_marketing/captures/tome-of-return/ja/05-mage-aoe-levelup.mp4"}, at: {ko: 4.2, en: 2.5, ja: 2.5}}
+      - {clip: {ko: "_marketing/captures/tome-of-return/02-tutorial.mp4", en: "_marketing/captures/tome-of-return/en/02-tutorial.mp4", ja: "_marketing/captures/tome-of-return/ja/02-tutorial.mp4"}, at: {ko: 8.2, en: 7.0, ja: 7.0}}
+    head: {ko: "황금 몬스터 뜨면,\n다 멈춰", en: "Golden monster?\nDrop everything.", ja: "黄金モンスターが出たら、\n全部止めろ"}
+    sub: {ko: "전리품 줍고, 팔고, 강화해서 더 위험한 사냥터로", en: "Loot, sell, upgrade, and push into deadlier hunting grounds", ja: "戦利品を拾って売って強化、もっと危険な狩り場へ"}
+    chips:
+      ko: ["직접 전투, 자동 사냥 자유 전환", "사냥터마다 다른 몬스터"]
+      en: ["Switch manual and auto anytime", "New monsters every area"]
+      ja: ["手動と自動を自由に切替", "狩り場ごとに違うモンスター"]
+  - file: 03-classes
+    bg: {clip: {ko: "_marketing/captures/tome-of-return/01-title-class.mp4", en: "_marketing/captures/tome-of-return/en/01-title-class.mp4", ja: "_marketing/captures/tome-of-return/ja/01-title-class.mp4"}, at: {ko: 4.2, en: 4.0, ja: 4.0}}
+    frames:
+      - {clip: {ko: "_marketing/captures/tome-of-return/01-title-class.mp4", en: "_marketing/captures/tome-of-return/en/01-title-class.mp4", ja: "_marketing/captures/tome-of-return/ja/01-title-class.mp4"}, at: {ko: 4.2, en: 4.0, ja: 4.0}}
+      - {clip: {ko: "_marketing/captures/tome-of-return/05-mage-aoe-levelup.mp4", en: "_marketing/captures/tome-of-return/en/05-mage-aoe-levelup.mp4", ja: "_marketing/captures/tome-of-return/ja/05-mage-aoe-levelup.mp4"}, at: {ko: 4.2, en: 2.5, ja: 2.5}}
+    head: {ko: "기사냐, 마법사냐,\n요정이냐", en: "Knight, Mage,\nor Elf?", ja: "ナイトか、メイジか、\nエルフか"}
+    sub: {ko: "직업마다 다른 수동 스킬, 세로 화면 판타지 RPG", en: "Every class has its own manual skills. A vertical fantasy RPG", ja: "職業ごとに違う手動スキル、縦画面ファンタジーRPG"}
+    chips:
+      ko: ["직업 3종", "수동 스킬", "한 손 세로 플레이"]
+      en: ["3 classes", "Manual skills", "One-handed vertical play"]
+      ja: ["職業3種", "手動スキル", "片手で縦プレイ"]
+  - file: 04-voyage
+    bg: {clip: {ko: "_marketing/captures/tome-of-return/08-worldmap-sail.mp4", en: "_marketing/captures/tome-of-return/en/08-worldmap-sail.mp4", ja: "_marketing/captures/tome-of-return/ja/08-worldmap-sail.mp4"}, at: {ko: 7.0, en: 6.0, ja: 6.0}}
+    frames:
+      - {clip: {ko: "_marketing/captures/tome-of-return/08-worldmap-sail.mp4", en: "_marketing/captures/tome-of-return/en/08-worldmap-sail.mp4", ja: "_marketing/captures/tome-of-return/ja/08-worldmap-sail.mp4"}, at: {ko: 2.0, en: 2.0, ja: 2.0}}
+      - {clip: {ko: "_marketing/captures/tome-of-return/08-worldmap-sail.mp4", en: "_marketing/captures/tome-of-return/en/08-worldmap-sail.mp4", ja: "_marketing/captures/tome-of-return/ja/08-worldmap-sail.mp4"}, at: {ko: 7.0, en: 6.0, ja: 6.0}}
+      - {clip: {ko: "_marketing/captures/tome-of-return/06-golden-monster.mp4", en: "_marketing/captures/tome-of-return/en/06-golden-monster.mp4", ja: "_marketing/captures/tome-of-return/ja/06-golden-monster.mp4"}, at: {ko: 6.4, en: 5.0, ja: 4.8}}
+    head: {ko: "세계지도를 펼치고,\n다음 바다로", en: "Open the map.\nSail to the next land.", ja: "世界地図を広げて、\n次の海へ"}
+    sub: {ko: "물약과 가방 무게를 보고, 귀환은 내가 정한다", en: "Watch your potions and bag weight. You decide when to return", ja: "ポーションとバッグの重さを見て、帰還は自分で決める"}
+    chips:
+      ko: ["배 타고 새 지역", "귀환 타이밍은 내 선택"]
+      en: ["Sail to new regions", "Your call when to return"]
+      ja: ["船で新しい地域へ", "帰還のタイミングは自分で"]
