@@ -1,0 +1,20 @@
+# Don't Leave Earth — 마케팅용 "확인된 사실" 카드. 근거 상세: captures/dont-leave-earth/facts.md (main da3550a)
+id: dont-leave-earth
+name: {ko: "Don't Leave Earth - 지구를 떠나지 마", en: "Don't Leave Earth: Eaten Alive", ja: "Don't Leave Earth - 地球を離れるな"}
+platform: android
+rating: "19+ 유혈"
+links:
+  play: ""                 # 레포에 스토어 주소 없음
+assets:
+  icon: assets/app-icons/dont-leave-earth.png
+facts:
+  - {id: cold-open, text: "도착하자마자 귀여운 털뭉치가 사람을 먹는 콜드 오픈", source: "stage.gd:77-113"}
+  - {id: prologue, text: "지구 멸망, 방주 180척, 광속 비행, 새 행성 새터", source: "prologue.gd"}
+  - {id: five-puzzles, text: "퍼즐 5종: 3팡, 방울, 고물, 물길, 잔해", source: "run.gd:253-305"}
+  - {id: twist-clone38, text: "5판마다 반전: 복제 실패 37회, 나는 38번째다", source: "run.gd:61, story.gd"}
+  - {id: boss, text: "보스 판, 최종 보스 아귀어미", source: "run.gd:270-276"}
+  - {id: creepy, text: "히죽 웃는 퍼즐 조각", source: "creep.gd"}
+  - {id: meme-card, text: "먹힌 순간을 4컷 짤로 저장", source: "stage.gd:171-185"}
+  - {id: tagline, text: "50만 광년을 날아와서 3분 만에 먹혔다", source: "store/listing.md"}
+do_not_claim:
+  - 엔딩 반전, 몇 초 만에 클리어, 퍼즐 도중 광고, 옛 레포 이름

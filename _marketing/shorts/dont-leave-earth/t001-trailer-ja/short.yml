@@ -1,0 +1,195 @@
+# Don't Leave Earth 트레일러 (세로 1080x1920, render_short.py --no-voice). 합성 배경음만. 19+ 유혈.
+# 클립은 540x960 녹화를 nearest 2배로 미리 키운 임시본(/tmp/dle/up, captures 에서 다시 만들 수 있음). 엔딩 반전·클리어 속도 문구 없음.
+id: dle-t001-trailer-ja
+game: dont-leave-earth
+angle: eaten
+claims:
+- cold-open
+- five-puzzles
+- twist-clone38
+- boss
+- creepy
+- tagline
+bgm:
+  synth: fantasy
+  bpm: 100
+  volume: 0.85
+scenes:
+- dur: 3.5
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/01-coldopen-eaten.mp4
+      start: 0.0
+      end: 3.5
+  hide_brand: true
+  caption:
+    ja: 地球から50万光年
+  pos_y: 1790
+  caption_style: &id001
+    plate: true
+    size: 72
+  sfx:
+  - boom@2.0
+- dur: 3.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/01-coldopen-eaten.mp4
+      start: 14.5
+      end: 17.5
+  hide_brand: true
+  sfx:
+  - alarm@0.5
+- dur: 2.4
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/05-puzzle-match3.mp4
+      start: 1.2
+      end: 3.6
+  hide_brand: true
+  caption:
+    ko: 퍼즐 5종, 3팡
+    en: '5 puzzles: Match-3'
+    ja: パズル5種、3マッチ
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - whoosh
+- dur: 2.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/06-puzzle-bubble.mp4
+      start: 1.2
+      end: 3.2
+  hide_brand: true
+  caption:
+    ko: 방울
+    en: Bubbles
+    ja: バブル
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 2.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/07-puzzle-merge.mp4
+      start: 1.5
+      end: 3.5
+  hide_brand: true
+  caption:
+    ko: 고물
+    en: Merge
+    ja: マージ
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 2.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/08-puzzle-pipes.mp4
+      start: 10
+      end: 12
+  hide_brand: true
+  caption:
+    ko: 물길
+    en: Pipes
+    ja: パイプ
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 2.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/09-puzzle-collapse.mp4
+      start: 1.2
+      end: 3.2
+  hide_brand: true
+  caption:
+    ko: 잔해
+    en: Collapse
+    ja: 崩し
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 3.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/14-creepy-pieces.mp4
+      start: 1.5
+      end: 4.5
+  hide_brand: true
+  caption:
+    ko: 퍼즐 조각이, 웃는다
+    en: The pieces are smiling
+    ja: ピースが、笑っている
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - alarm@1.0
+- dur: 3.5
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/10-twist-clone38.mp4
+      start: 2.6
+      end: 6.1
+  hide_brand: true
+  sfx:
+  - boom@0.6
+- dur: 3.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/13-final-boss-mawmother.mp4
+      start: 0.8
+      end: 3.8
+  hide_brand: true
+  caption:
+    ko: 그리고, 최종 보스
+    en: And then, the final boss
+    ja: そして、ラスボス
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - boom@0.2
+- dur: 3.0
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/15-eaten-meme-card.mp4
+      start: 1.0
+      end: 4.0
+  hide_brand: true
+  caption:
+    ja: 着いた途端、喰われる
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - boom@0.8
+- dur: 4.5
+  bg:
+    ja:
+      video: /tmp/dle/up/ja/01-coldopen-eaten.mp4
+      start: 6.0
+      end: 6.6
+  hide_brand: true
+  sfx:
+  - boom
+  caption:
+    ko: '50만 광년을 날아와서,
+
+      3분 만에 먹혔다'
+    en: 'Flew 500,000 light-years.
+
+      Eaten in 3 minutes.'
+    ja: '50万光年を飛んできて、
+
+      3分で喰われた'
+  sub:
+    ko: Google Play, 19세 이상
+    en: Google Play, Mature 17+
+    ja: Google Play、成人向け
+  pos_y: 1000
+  caption_style:
+    plate: true
+    size: 80

@@ -1,0 +1,290 @@
+# Don't Leave Earth 트레일러 (세로 1080x1920, render_short.py --no-voice). 합성 배경음만. 19+ 유혈.
+# 클립은 540x960 녹화를 nearest 2배로 미리 키운 임시본(/tmp/dle/up, captures 에서 다시 만들 수 있음). 엔딩 반전·클리어 속도 문구 없음.
+id: dle-t001-trailer
+game: dont-leave-earth
+angle: eaten
+claims:
+- cold-open
+- prologue
+- five-puzzles
+- twist-clone38
+- boss
+- creepy
+- meme-card
+- tagline
+bgm:
+  synth: fantasy
+  bpm: 100
+  volume: 0.85
+scenes:
+- dur: 3.5
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/02-prologue-earth-burns.mp4
+      start: 0.8
+      end: 4.3
+    en:
+      video: /tmp/dle/up/en/02-prologue-earth-burns.mp4
+      start: 0.8
+      end: 4.3
+  hide_brand: true
+  sfx:
+  - whoosh@0.2
+  thumbnail: false
+- dur: 3.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/03-prologue-warp-arrival.mp4
+      start: 1.0
+      end: 4.0
+    en:
+      video: /tmp/dle/up/en/03-prologue-warp-arrival.mp4
+      start: 1.0
+      end: 4.0
+  hide_brand: true
+  caption:
+    ko: 50만 광년을 날아왔다
+    en: 500,000 light-years from home
+  pos_y: 1790
+  caption_style: &id001
+    plate: true
+    size: 72
+  sfx:
+  - whoosh
+- dur: 2.5
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/03-prologue-warp-arrival.mp4
+      start: 13.2
+      end: 15.7
+    en:
+      video: /tmp/dle/up/en/03-prologue-warp-arrival.mp4
+      start: 13.2
+      end: 15.7
+  hide_brand: true
+- dur: 3.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/04-prologue-planet-eats.mp4
+      start: 7.0
+      end: 10.0
+    en:
+      video: /tmp/dle/up/en/04-prologue-planet-eats.mp4
+      start: 7.0
+      end: 10.0
+  hide_brand: true
+  sfx:
+  - alarm@0.5
+- dur: 3.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/01-coldopen-eaten.mp4
+      start: 0.6
+      end: 3.6
+    en:
+      video: /tmp/dle/up/en/01-coldopen-eaten.mp4
+      start: 0.6
+      end: 3.6
+  hide_brand: true
+  caption:
+    ko: 도착하자마자
+    en: Moments after landing
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - boom@1.4
+- dur: 2.4
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/05-puzzle-match3.mp4
+      start: 1.2
+      end: 3.6
+    en:
+      video: /tmp/dle/up/en/05-puzzle-match3.mp4
+      start: 1.2
+      end: 3.6
+  hide_brand: true
+  caption:
+    ko: 퍼즐 5종, 3팡
+    en: '5 puzzles: Match-3'
+    ja: パズル5種、3マッチ
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - whoosh
+- dur: 2.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/06-puzzle-bubble.mp4
+      start: 1.2
+      end: 3.2
+    en:
+      video: /tmp/dle/up/en/06-puzzle-bubble.mp4
+      start: 1.2
+      end: 3.2
+  hide_brand: true
+  caption:
+    ko: 방울
+    en: Bubbles
+    ja: バブル
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 2.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/07-puzzle-merge.mp4
+      start: 1.5
+      end: 3.5
+    en:
+      video: /tmp/dle/up/en/07-puzzle-merge.mp4
+      start: 1.5
+      end: 3.5
+  hide_brand: true
+  caption:
+    ko: 고물
+    en: Merge
+    ja: マージ
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 2.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/08-puzzle-pipes.mp4
+      start: 10
+      end: 12
+    en:
+      video: /tmp/dle/up/en/08-puzzle-pipes.mp4
+      start: 20
+      end: 22
+  hide_brand: true
+  caption:
+    ko: 물길
+    en: Pipes
+    ja: パイプ
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 2.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/09-puzzle-collapse.mp4
+      start: 1.2
+      end: 3.2
+    en:
+      video: /tmp/dle/up/en/09-puzzle-collapse.mp4
+      start: 1.2
+      end: 3.2
+  hide_brand: true
+  caption:
+    ko: 잔해
+    en: Collapse
+    ja: 崩し
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@0.3
+- dur: 3.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/14-creepy-pieces.mp4
+      start: 1.5
+      end: 4.5
+    en:
+      video: /tmp/dle/up/en/14-creepy-pieces.mp4
+      start: 1.5
+      end: 4.5
+  hide_brand: true
+  caption:
+    ko: 퍼즐 조각이, 웃는다
+    en: The pieces are smiling
+    ja: ピースが、笑っている
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - alarm@1.0
+- dur: 3.5
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/10-twist-clone38.mp4
+      start: 7.0
+      end: 10.5
+    en:
+      video: /tmp/dle/up/en/10-twist-clone38.mp4
+      start: 7.0
+      end: 10.5
+  hide_brand: true
+  sfx:
+  - boom@0.6
+- dur: 3.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/13-final-boss-mawmother.mp4
+      start: 0.8
+      end: 3.8
+    en:
+      video: /tmp/dle/up/en/13-final-boss-mawmother.mp4
+      start: 0.8
+      end: 3.8
+  hide_brand: true
+  caption:
+    ko: 그리고, 최종 보스
+    en: And then, the final boss
+    ja: そして、ラスボス
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - boom@0.2
+- dur: 3.0
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/15-eaten-meme-card.mp4
+      start: 5.4
+      end: 6.6
+    en:
+      video: /tmp/dle/up/en/15-eaten-meme-card.mp4
+      start: 5.4
+      end: 6.6
+  hide_brand: true
+  caption:
+    ko: 먹힌 순간은, 4컷 짤로
+    en: Your death, as a 4-panel meme
+  pos_y: 1790
+  caption_style: *id001
+  sfx:
+  - ding@2.4
+- dur: 4.5
+  bg:
+    ko:
+      video: /tmp/dle/up/ko/03-prologue-warp-arrival.mp4
+      start: 3.0
+      end: 3.6
+    en:
+      video: /tmp/dle/up/en/03-prologue-warp-arrival.mp4
+      start: 3.0
+      end: 3.6
+  hide_brand: true
+  sfx:
+  - boom
+  caption:
+    ko: '50만 광년을 날아와서,
+
+      3분 만에 먹혔다'
+    en: 'Flew 500,000 light-years.
+
+      Eaten in 3 minutes.'
+    ja: '50万光年を飛んできて、
+
+      3分で喰われた'
+  sub:
+    ko: Google Play, 19세 이상
+    en: Google Play, Mature 17+
+    ja: Google Play、成人向け
+  pos_y: 1000
+  caption_style:
+    plate: true
+    size: 80
