@@ -1,0 +1,56 @@
+# 눈덩이 대재앙 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en/ja). 근거: games/snowball-apocalypse.yml.
+# ko 클립은 captures/snowball-apocalypse/ 바로 아래, en/ja 는 하위 폴더. 오프닝 지구 먹방을 실제 플레이처럼, 광고 없음, 방향 조종 같은 말 안 씀.
+# en/ja 녹화는 at 시점을 확인 후 언어별로 맞출 것(지금 값은 ko 기준).
+game: snowball-apocalypse
+name: {ko: "눈덩이 대재앙", en: "Snowball Apocalypse", ja: "雪玉アポカリプス"}
+cta: {ko: "Google Play 에서 무료 다운로드", en: "Free on Google Play", ja: "Google Playで無料ダウンロード"}
+theme: {bg: "#0b1530", name: "#9fd8ff", title: "#ffffff", sub: "#ffd24a", frame: "#9fd8ff"}
+sizes: [[1920, 1080], [1200, 628], [1024, 500]]
+banners:
+  - file: 01-acorn-to-universe
+    bg: {clip: {ko: "_marketing/captures/snowball-apocalypse/07-galaxy-blackhole.mp4", en: "_marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4"}, at: 12.0}
+    frames:
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/02-first-run-sparrow-boss.mp4", en: "_marketing/captures/snowball-apocalypse/en/02-first-run-sparrow-boss.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/02-first-run-sparrow-boss.mp4"}, at: 1.0}
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4", en: "_marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4"}, at: 4.0}
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/07-galaxy-blackhole.mp4", en: "_marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4"}, at: 12.0}
+    head: {ko: "주먹만 한 눈덩이가,\n우주까지", en: "A fist-sized snowball,\nall the way to space", ja: "こぶし大の雪玉が、\n宇宙まで"}
+    sub: {ko: "탭해서 밀면 굴러가며 뭐든 삼킨다", en: "Tap to push. It rolls on and swallows everything", ja: "タップで押せば、転がって何でも飲み込む"}
+    chips:
+      ko: ["뒷마당에서 은하까지", "한 손가락 탭"]
+      en: ["Backyard to galaxy", "One-finger taps"]
+      ja: ["裏庭から銀河まで", "指一本でタップ"]
+  - file: 02-boss-parade
+    bg: {clip: {ko: "_marketing/captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4", en: "_marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4"}, at: 7.5}
+    frames:
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/04-quit-rudolph-boss.mp4", en: "_marketing/captures/snowball-apocalypse/en/04-quit-rudolph-boss.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/04-quit-rudolph-boss.mp4"}, at: 4.5}
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4", en: "_marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4"}, at: 7.5}
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/06-earth-boss-crash.mp4", en: "_marketing/captures/snowball-apocalypse/en/06-earth-boss-crash.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/06-earth-boss-crash.mp4"}, at: 5.0}
+    head: {ko: "퇴사한 루돌프,\n야근 대표이사까지", en: "A runaway Rudolph,\na workaholic CEO", ja: "退職したルドルフも、\n残業社長も"}
+    sub: {ko: "맵마다 등장하는 웃픈 보스들, 전부 굴려서 삼켜라", en: "Every map has a bittersweet boss. Roll over them all", ja: "マップごとに笑える悲しいボス、全部転がして飲み込め"}
+    chips:
+      ko: ["택배 털이 참새", "관리비 미납 지구", "먹방 블랙홀"]
+      en: ["Parcel-thief sparrow", "Earth behind on bills", "Mukbang black hole"]
+      ja: ["宅配泥棒スズメ", "管理費滞納の地球", "大食いブラックホール"]
+  - file: 03-mom-final-boss
+    bg: {clip: {ko: "_marketing/captures/snowball-apocalypse/08-final-boss-mom-appears.mp4", en: "_marketing/captures/snowball-apocalypse/en/08-final-boss-mom-appears.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/08-final-boss-mom-appears.mp4"}, at: 6.0}
+    frames:
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/08-final-boss-mom-appears.mp4", en: "_marketing/captures/snowball-apocalypse/en/08-final-boss-mom-appears.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/08-final-boss-mom-appears.mp4"}, at: 6.0}
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/09-final-boss-cleared-receipt-infinity.mp4", en: "_marketing/captures/snowball-apocalypse/en/09-final-boss-cleared-receipt-infinity.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/09-final-boss-cleared-receipt-infinity.mp4"}, at: 11.0}
+    head: {ko: "최종 보스는,\n\"밥 먹어!\" 엄마", en: "The final boss:\nMom, calling you to dinner", ja: "ラスボスは、\n「ごはんよ！」のお母さん"}
+    sub: {ko: "우주 다 굴렸으면 밥 먹어!! 영수증은 계산기 터짐", en: "Done rolling the universe? Dinner! The receipt breaks the calculator", ja: "宇宙を転がし終えたらごはん！レシートは計算機が壊れる"}
+    chips:
+      ko: ["우주 끝 최종 보스", "삼킨 만큼 영수증"]
+      en: ["Final boss at the edge of space", "A receipt for everything"]
+      ja: ["宇宙の果てのラスボス", "飲み込んだ分だけレシート"]
+  - file: 04-endless-fever
+    bg: {clip: {ko: "_marketing/captures/snowball-apocalypse/10-endless-christmas-fever.mp4", en: "_marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4"}, at: 24.0}
+    frames:
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/10-endless-christmas-fever.mp4", en: "_marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4"}, at: 24.0}
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/03-receipt-first-run.mp4", en: "_marketing/captures/snowball-apocalypse/en/03-receipt-first-run.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/03-receipt-first-run.mp4"}, at: 6.0}
+      - {clip: {ko: "_marketing/captures/snowball-apocalypse/10-endless-christmas-fever.mp4", en: "_marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4", ja: "_marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4"}, at: 10.0}
+    head: {ko: "무한 모드,\n크리스마스 피버", en: "Endless mode,\nChristmas fever", ja: "無限モード、\nクリスマスフィーバー"}
+    sub: {ko: "콤보가 쌓이면 화면 가득 전구, 속도는 점점 빨라진다", en: "Build combos, light up the screen, and roll faster and faster", ja: "コンボが貯まると画面いっぱいの電球、スピードはどんどん上がる"}
+    chips:
+      ko: ["콤보 x200 넘게", "60초 피버"]
+      en: ["Combos past x200", "60-second fever"]
+      ja: ["コンボx200超え", "60秒フィーバー"]

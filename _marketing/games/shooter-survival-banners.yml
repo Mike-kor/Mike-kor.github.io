@@ -1,0 +1,248 @@
+# 슈터 서바이벌 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en/ja). 프레임은 t001-trailer 장면과 같은 시점.
+# 근거: games/shooter-survival.yml facts / do_not_claim.
+game: shooter-survival
+name:
+  ko: 슈터 서바이벌
+  en: Shooter Survival
+  ja: シューターサバイバル
+cta:
+  ko: Google Play 에서 무료 다운로드
+  en: Free on Google Play
+  ja: Google Playで無料ダウンロード
+theme:
+  bg: '#0a0820'
+  name: '#7ee8ff'
+  title: '#ffffff'
+  sub: '#ff4fd8'
+  frame: '#7ee8ff'
+sizes:
+- - 1920
+  - 1080
+- - 1200
+  - 628
+- - 1024
+  - 500
+banners:
+- file: 01-swarm
+  bg:
+    clip:
+      ko: _marketing/captures/shooter-survival/01-swarm-endless.mp4
+      en: _marketing/captures/shooter-survival/en/01-swarm-endless.mp4
+      ja: _marketing/captures/shooter-survival/ja/01-swarm-endless.mp4
+    at:
+      ko: 2.1
+      en: 2.1
+      ja: 2.1
+  frames:
+  - clip:
+      ko: _marketing/captures/shooter-survival/01-swarm-endless.mp4
+      en: _marketing/captures/shooter-survival/en/01-swarm-endless.mp4
+      ja: _marketing/captures/shooter-survival/ja/01-swarm-endless.mp4
+    at:
+      ko: 2.1
+      en: 2.1
+      ja: 2.1
+  - clip:
+      ko: _marketing/captures/shooter-survival/07-streak-swarm.mp4
+      en: _marketing/captures/shooter-survival/en/02-auto-aim.mp4
+      ja: _marketing/captures/shooter-survival/ja/02-auto-aim.mp4
+    at:
+      ko: 4.1
+      en: 3.1
+      ja: 5.1
+  - clip:
+      ko: _marketing/captures/shooter-survival/03-boss-warning.mp4
+      en: _marketing/captures/shooter-survival/en/05-boss-warning.mp4
+      ja: _marketing/captures/shooter-survival/ja/05-boss-warning.mp4
+    at:
+      ko: 5.1
+      en: 3.6
+      ja: 3.6
+  head:
+    ko: '화면 가득,
+
+      몰려오는 적'
+    en: 'The screen fills
+
+      with enemies'
+    ja: '画面いっぱいに
+
+      押し寄せる敵'
+  sub:
+    ko: 조준과 사격은 자동, 너는 피하기만 하면 된다
+    en: Aiming and firing are automatic. You just dodge
+    ja: 照準と射撃は自動、きみは避けるだけ
+  chips:
+    ko:
+    - 자동 조준
+    - 무한 생존 모드
+    en:
+    - Auto-aim
+    - Endless survival
+    ja:
+    - オートエイム
+    - 無限サバイバル
+- file: 02-evolution
+  bg:
+    clip:
+      ko: _marketing/captures/shooter-survival/08-evolution.mp4
+      en: _marketing/captures/shooter-survival/en/03-evolution.mp4
+      ja: _marketing/captures/shooter-survival/ja/03-evolution-crossfire.mp4
+    at:
+      ko: 5.0
+      en: 4.5
+      ja: 4.3
+  frames:
+  - clip:
+      ko: _marketing/captures/shooter-survival/08-evolution.mp4
+      en: _marketing/captures/shooter-survival/en/03-evolution.mp4
+      ja: _marketing/captures/shooter-survival/ja/03-evolution-crossfire.mp4
+    at:
+      ko: 3.2
+      en: 2.8
+      ja: 2.8
+  - clip:
+      ko: _marketing/captures/shooter-survival/08-evolution.mp4
+      en: _marketing/captures/shooter-survival/en/03-evolution.mp4
+      ja: _marketing/captures/shooter-survival/ja/03-evolution-crossfire.mp4
+    at:
+      ko: 5.0
+      en: 4.5
+      ja: 4.3
+  - clip:
+      ko: _marketing/captures/shooter-survival/07-streak-swarm.mp4
+      en: _marketing/captures/shooter-survival/en/02-auto-aim.mp4
+      ja: _marketing/captures/shooter-survival/ja/02-auto-aim.mp4
+    at:
+      ko: 4.1
+      en: 3.1
+      ja: 5.1
+  head:
+    ko: '무기를 키우면,
+
+      진화!'
+    en: 'Level up a weapon.
+
+      Evolve it!'
+    ja: '武器を育てれば、
+
+      進化！'
+  sub:
+    ko: 레벨업마다 카드 3장 중 하나, 무기 12종에 초월 융합 9종
+    en: Pick 1 of 3 cards every level. 12 weapons, 9 fusions
+    ja: レベルアップごとに3枚から1枚、武器12種と超越融合9種
+  chips:
+    ko:
+    - 레벨업 카드
+    - 진화
+    - 초월 융합
+    en:
+    - Level-up cards
+    - Evolutions
+    - Fusions
+    ja:
+    - レベルアップカード
+    - 進化
+    - 超越融合
+- file: 03-final-boss
+  bg:
+    clip:
+      ko: _marketing/captures/shooter-survival/03-boss-warning.mp4
+      en: _marketing/captures/shooter-survival/en/05-boss-warning.mp4
+      ja: _marketing/captures/shooter-survival/ja/05-boss-warning.mp4
+    at:
+      ko: 5.1
+      en: 3.6
+      ja: 3.6
+  frames:
+  - clip:
+      ko: _marketing/captures/shooter-survival/03-boss-warning.mp4
+      en: _marketing/captures/shooter-survival/en/05-boss-warning.mp4
+      ja: _marketing/captures/shooter-survival/ja/05-boss-warning.mp4
+    at:
+      ko: 5.1
+      en: 3.6
+      ja: 3.6
+  - clip:
+      ko: _marketing/captures/shooter-survival/04-near-death-gameover.mp4
+      en: _marketing/captures/shooter-survival/en/06-clutch-clear.mp4
+      ja: _marketing/captures/shooter-survival/ja/06-near-death-gameover.mp4
+    at:
+      ko: 11.9
+      en: 5.8
+      ja: 5.9
+  head:
+    ko: '타이머 0,
+
+      최종 보스 등장'
+    en: 'Timer hits zero.
+
+      The final boss arrives'
+    ja: 'タイマー0、
+
+      ラスボス出現'
+  sub:
+    ko: 버텨서 잡아야 클리어, 실드가 바닥나기 전에
+    en: Survive and take it down before your shield runs out
+    ja: 耐えて倒せばクリア、シールドが尽きる前に
+  chips:
+    ko:
+    - 보스 경고
+    - 실드 위험
+    en:
+    - Boss warning
+    - Shield critical
+    ja:
+    - ボス警告
+    - シールド危険
+- file: 04-100-stages
+  bg:
+    clip:
+      ko: _marketing/captures/shooter-survival/shots/09-menu-hangar.jpg
+      en: _marketing/captures/shooter-survival/en/shots/09-menu-hangar.jpg
+      ja: _marketing/captures/shooter-survival/ja/shots/09-menu-hangar.jpg
+    at:
+      ko: 0
+      en: 0
+      ja: 0
+  frames:
+  - clip:
+      ko: _marketing/captures/shooter-survival/shots/09-menu-hangar.jpg
+      en: _marketing/captures/shooter-survival/en/shots/09-menu-hangar.jpg
+      ja: _marketing/captures/shooter-survival/ja/shots/09-menu-hangar.jpg
+    at:
+      ko: 0
+      en: 0
+      ja: 0
+  - clip:
+      ko: _marketing/captures/shooter-survival/01-swarm-endless.mp4
+      en: _marketing/captures/shooter-survival/en/01-swarm-endless.mp4
+      ja: _marketing/captures/shooter-survival/ja/01-swarm-endless.mp4
+    at:
+      ko: 2.1
+      en: 2.1
+      ja: 2.1
+  head:
+    ko: '실제 별을 따라,
+
+      100스테이지'
+    en: '100 stages
+
+      across real stars'
+    ja: '実在の星をたどる
+
+      100ステージ'
+  sub:
+    ko: 캠페인 10섹터, 기체 171종, 무한 생존 모드까지
+    en: 10 sectors, 171 ships, and an endless mode
+    ja: キャンペーン10セクター、機体171種、無限モードも
+  chips:
+    ko:
+    - 기체 171종
+    - 10섹터
+    en:
+    - 171 ships
+    - 10 sectors
+    ja:
+    - 機体171種
+    - 10セクター

@@ -7,7 +7,7 @@ yml: game, name{lang}, cta{lang}, theme{...}, sizes[[w,h],...], banners[ {file, 
 clip 은 {lang} 이 들어간 경로 틀 (예: _marketing/captures/mukgeom-v2/{lang}/01-cave-entry.mp4), at 은 숫자 또는 {lang: 숫자}.
 kits/<game>-<lang>/banners/<file>-<w>x<h>.png 를 쓴다.
 """
-import argparse, os, subprocess, tempfile
+import sys, argparse, os, subprocess, tempfile
 from pathlib import Path
 
 import yaml
@@ -49,6 +49,9 @@ def grab(spec, lang, tmp, cache):
     if key not in cache:
         out = Path(tmp) / f"f{len(cache)}.png"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(at), "-i", str(clip), "-frames:v", "1", str(out)], check=True)
+        if not out.exists():  # at 이 클립 길이를 넘으면 마지막 프레임
+            print(f"  ! {clip.name} {at}s 프레임 없음 → 마지막 프레임", file=sys.stderr)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.2", "-i", str(clip), "-frames:v", "1", str(out)], check=True)
         cache[key] = Image.open(out).convert("RGB")
     return cache[key]
 

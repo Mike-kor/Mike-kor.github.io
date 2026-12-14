@@ -1,0 +1,248 @@
+# 말랑펫 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en/ja). 프레임은 t001-trailer 장면과 같은 시점.
+# 근거: games/tail-pivot.yml facts / do_not_claim.
+game: tail-pivot
+name:
+  ko: 말랑펫
+  en: Mallang Pet
+  ja: マルランペット
+cta:
+  ko: Google Play 에서 무료 다운로드
+  en: Free on Google Play
+  ja: Google Playで無料ダウンロード
+theme:
+  bg: '#1b1636'
+  name: '#ffd6a5'
+  title: '#ffffff'
+  sub: '#ffb3d1'
+  frame: '#ffd6a5'
+sizes:
+- - 1920
+  - 1080
+- - 1200
+  - 628
+- - 1024
+  - 500
+banners:
+- file: 01-picture-book
+  bg:
+    clip:
+      ko: _marketing/captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4
+      en: _marketing/captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4
+      ja: _marketing/captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4
+    at:
+      ko: 21.04
+      en: 21.04
+      ja: 21.04
+  frames:
+  - clip:
+      ko: _marketing/captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4
+      en: _marketing/captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4
+      ja: _marketing/captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4
+    at:
+      ko: 8.16
+      en: 8.16
+      ja: 8.16
+  - clip:
+      ko: _marketing/captures/tail-pivot/01-prologue-left-behind-born-in-box.mp4
+      en: _marketing/captures/tail-pivot/en/01-prologue-left-behind-born-in-box.mp4
+      ja: _marketing/captures/tail-pivot/ja/01-prologue-left-behind-born-in-box.mp4
+    at:
+      ko: 21.04
+      en: 21.04
+      ja: 21.04
+  - clip:
+      ko: _marketing/captures/tail-pivot/02-connect-star-mama-star-lilac.mp4
+      en: _marketing/captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4
+      ja: _marketing/captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4
+    at:
+      ko: 4.28
+      en: 4.28
+      ja: 4.28
+  head:
+    ko: '글 없는 그림동화,
+
+      별이 된 엄마'
+    en: 'A wordless picture book:
+
+      Mom became a star'
+    ja: '文字のない絵本、
+
+      星になったママ'
+  sub:
+    ko: 장면마다 아이가 톡 눌러야 넘어가요
+    en: Your child taps to turn every page
+    ja: 場面ごとに子どもがタップして進みます
+  chips:
+    ko:
+    - 글 몰라도 OK
+    - 11장면
+    en:
+    - No reading needed
+    - 11 scenes
+    ja:
+    - 文字が読めなくてOK
+    - 11場面
+- file: 02-star-rain
+  bg:
+    clip:
+      ko: _marketing/captures/tail-pivot/08-circle-pet-star-rain-card.mp4
+      en: _marketing/captures/tail-pivot/en/08-circle-pet-star-rain-card.mp4
+      ja: _marketing/captures/tail-pivot/ja/08-circle-pet-star-rain-card.mp4
+    at:
+      ko: 3.2
+      en: 3.2
+      ja: 3.2
+  frames:
+  - clip:
+      ko: _marketing/captures/tail-pivot/08-circle-pet-star-rain-card.mp4
+      en: _marketing/captures/tail-pivot/en/08-circle-pet-star-rain-card.mp4
+      ja: _marketing/captures/tail-pivot/ja/08-circle-pet-star-rain-card.mp4
+    at:
+      ko: 3.2
+      en: 3.2
+      ja: 3.2
+  - clip:
+      ko: _marketing/captures/tail-pivot/02-connect-star-mama-star-lilac.mp4
+      en: _marketing/captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4
+      ja: _marketing/captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4
+    at:
+      ko: 4.28
+      en: 4.28
+      ja: 4.28
+  - clip:
+      ko: _marketing/captures/tail-pivot/02-connect-star-mama-star-lilac.mp4
+      en: _marketing/captures/tail-pivot/en/02-connect-star-mama-star-lilac.mp4
+      ja: _marketing/captures/tail-pivot/ja/02-connect-star-mama-star-lilac.mp4
+    at:
+      ko: 11.8
+      en: 11.8
+      ja: 11.8
+  head:
+    ko: '빙글빙글 돌리면,
+
+      별비가 쏟아져요'
+    en: 'Swirl your finger,
+
+      stars rain down'
+    ja: 'くるくる回すと、
+
+      星の雨が降る'
+  sub:
+    ko: 떨어지는 별을 톡톡 잡아요, 하루 3번
+    en: Tap the falling stars, three times a day
+    ja: 落ちてくる星をタップでキャッチ、1日3回
+  chips:
+    ko:
+    - 나만의 별 색
+    - 별비
+    en:
+    - Your own star color
+    - Star rain
+    ja:
+    - 自分だけの星の色
+    - 星の雨
+- file: 03-constellations
+  bg:
+    clip:
+      ko: _marketing/captures/tail-pivot/09-cat-constellation-complete.mp4
+      en: _marketing/captures/tail-pivot/en/09-cat-constellation-complete.mp4
+      ja: _marketing/captures/tail-pivot/ja/09-cat-constellation-complete.mp4
+    at:
+      ko: 14.54
+      en: 14.54
+      ja: 14.54
+  frames:
+  - clip:
+      ko: _marketing/captures/tail-pivot/09-cat-constellation-complete.mp4
+      en: _marketing/captures/tail-pivot/en/09-cat-constellation-complete.mp4
+      ja: _marketing/captures/tail-pivot/ja/09-cat-constellation-complete.mp4
+    at:
+      ko: 14.54
+      en: 14.54
+      ja: 14.54
+  - clip:
+      ko: _marketing/captures/tail-pivot/08-circle-pet-star-rain-card.mp4
+      en: _marketing/captures/tail-pivot/en/08-circle-pet-star-rain-card.mp4
+      ja: _marketing/captures/tail-pivot/ja/08-circle-pet-star-rain-card.mp4
+    at:
+      ko: 3.2
+      en: 3.2
+      ja: 3.2
+  head:
+    ko: '모은 별로,
+
+      별자리 완성'
+    en: 'Light up
+
+      the constellations'
+    ja: '集めた星で、
+
+      星座を完成'
+  sub:
+    ko: 엄마별이 그려 둔 동물 별자리 8개
+    en: Eight animal constellations drawn by Mama Star
+    ja: ママ星が描いた動物の星座8つ
+  chips:
+    ko:
+    - 고양이
+    - 고래
+    - 하트
+    en:
+    - Cat
+    - Whale
+    - Heart
+    ja:
+    - ネコ
+    - クジラ
+    - ハート
+- file: 04-dress-up
+  bg:
+    clip:
+      ko: _marketing/captures/tail-pivot/10-wardrobe-crown.mp4
+      en: _marketing/captures/tail-pivot/en/10-wardrobe-crown.mp4
+      ja: _marketing/captures/tail-pivot/ja/10-wardrobe-crown.mp4
+    at:
+      ko: 22.04
+      en: 22.04
+      ja: 22.04
+  frames:
+  - clip:
+      ko: _marketing/captures/tail-pivot/10-wardrobe-crown.mp4
+      en: _marketing/captures/tail-pivot/en/10-wardrobe-crown.mp4
+      ja: _marketing/captures/tail-pivot/ja/10-wardrobe-crown.mp4
+    at:
+      ko: 22.04
+      en: 22.04
+      ja: 22.04
+  - clip:
+      ko: _marketing/captures/tail-pivot/04-umbrella-blanket-milk.mp4
+      en: _marketing/captures/tail-pivot/en/04-umbrella-blanket-milk.mp4
+      ja: _marketing/captures/tail-pivot/ja/04-umbrella-blanket-milk.mp4
+    at:
+      ko: 6.84
+      en: 6.84
+      ja: 6.84
+  head:
+    ko: '왕관 쓰고,
+
+      쓰담쓰담'
+    en: 'Put on a crown,
+
+      pet, pet, pet'
+    ja: '王冠をかぶって、
+
+      なでなで'
+  sub:
+    ko: 광고, 계정 없이 인터넷 없이도 돼요
+    en: No ads, no accounts, works offline
+    ja: 広告なし、アカウント不要、オフラインOK
+  chips:
+    ko:
+    - 옷 입히기
+    - 간식 먹이기
+    en:
+    - Dress up
+    - Feed snacks
+    ja:
+    - 着せ替え
+    - おやつ

@@ -1,0 +1,140 @@
+# 집값의 신: 한 달만 더 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko). 프레임은 t001-trailer 장면과 같은 시점.
+# 근거: games/apt-market.yml facts / do_not_claim.
+game: apt-market
+name:
+  ko: '집값의 신: 한 달만 더'
+  en: God of Housing Prices
+cta:
+  ko: Google Play 에서 무료 다운로드
+  en: Free on Google Play
+theme:
+  bg: '#0f1420'
+  name: '#ffd35c'
+  title: '#ffffff'
+  sub: '#ff7b6b'
+  frame: '#ffd35c'
+sizes:
+- - 1920
+  - 1080
+- - 1200
+  - 628
+- - 1024
+  - 500
+banners:
+- file: 01-grandpa-ghost
+  bg:
+    clip:
+      ko: _marketing/captures/apt-market/02-grandpa-ghost-one-more-month.mp4
+    at:
+      ko: 7.76
+  frames:
+  - clip:
+      ko: _marketing/captures/apt-market/02-grandpa-ghost-one-more-month.mp4
+    at:
+      ko: 7.76
+  - clip:
+      ko: _marketing/captures/apt-market/05-buy-grandpa-pick-loan.mp4
+    at:
+      ko: 6.6
+  head:
+    ko: '"죽어 보니까,
+
+      부동산이 보이더라"'
+    en: x
+  sub:
+    ko: 할아버지 유령이 매달 살 집을 찍어 준다
+    en: x
+  chips:
+    ko:
+    - 유산 5천만 원
+    - 할아버지 픽
+    en:
+    - x
+- file: 02-flip
+  bg:
+    clip:
+      ko: _marketing/captures/apt-market/06-reno-reno-sell-profit.mp4
+    at:
+      ko: 21.1
+  frames:
+  - clip:
+      ko: _marketing/captures/apt-market/05-buy-grandpa-pick-loan.mp4
+    at:
+      ko: 6.6
+  - clip:
+      ko: _marketing/captures/apt-market/06-reno-reno-sell-profit.mp4
+    at:
+      ko: 21.1
+  head:
+    ko: '사고, 고치고,
+
+      팔고'
+    en: x
+  sub:
+    ko: '''다음 달''을 눌러야 시간이 가는 턴제 부동산'
+    en: x
+  chips:
+    ko:
+    - 대출
+    - 리모델링
+    - 다음 달
+    en:
+    - x
+- file: 03-news
+  bg:
+    clip:
+      ko: _marketing/captures/apt-market/08-subway-news-brag-card.mp4
+    at:
+      ko: 11.92
+  frames:
+  - clip:
+      ko: _marketing/captures/apt-market/08-subway-news-brag-card.mp4
+    at:
+      ko: 11.92
+  - clip:
+      ko: _marketing/captures/apt-market/08-subway-news-brag-card.mp4
+    at:
+      ko: 6.6
+  head:
+    ko: '"지하철 개통 확정!"
+
+      집값이 출렁'
+    en: x
+  sub:
+    ko: 뉴스와 이벤트로 오르락내리락, 큰돈 벌면 자랑 카드
+    en: x
+  chips:
+    ko:
+    - 자랑 카드
+    - 칭호
+    en:
+    - x
+- file: 04-100-cities
+  bg:
+    clip:
+      ko: _marketing/captures/apt-market/09-seoul-clear-to-busan.mp4
+    at:
+      ko: 11.1
+  frames:
+  - clip:
+      ko: _marketing/captures/apt-market/09-seoul-clear-to-busan.mp4
+    at:
+      ko: 11.1
+  - clip:
+      ko: _marketing/captures/apt-market/shots/20-busan-postcard.jpg
+    at:
+      ko: 0
+  head:
+    ko: '서울 클리어,
+
+      다음은 부산'
+    en: x
+  sub:
+    ko: 100개 도시, 목표 자산을 채우면 클리어
+    en: x
+  chips:
+    ko:
+    - 100개 도시
+    - 별 3개
+    en:
+    - x

@@ -11,3 +11,8 @@
 - 트레일러는 게임 소리 없이 자체 합성 BGM. 유튜브에 올린 뒤 Play 등록정보 '동영상'에 링크를 넣는다 (게시 전 대표 승인).
 
 다시 만들기: `_marketing/games/tail-pivot-store-shots.yml` + `pipeline/store_shots.py`, `_marketing/shorts/tail-pivot/t001-trailer/short.yml` + `render_short.py --no-voice` → `pipeline/landscape.sh`.
+
+## 2026-12-14 추가: 가로형 홍보 배너·홍보글
+- `<언어>/banners/`: 장점 4종 × 3크기 (1920×1080, 1200×628 SNS, 1024×500 Play 그래픽 이미지). 언어: ko,en,ja
+- `<언어>/posts.md`: SNS 홍보글
+- 다시 만들기: `_marketing/games/tail-pivot-banners.yml` + `pipeline/promo_banners.py` (프레임은 t001-trailer 장면과 같은 시점)

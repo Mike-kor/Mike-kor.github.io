@@ -1,0 +1,174 @@
+# 엔드리스 엣지: 37번째 선장 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en). 프레임은 t001-trailer 장면과 같은 시점.
+# 근거: games/endless-edge.yml facts / do_not_claim.
+game: endless-edge
+name:
+  ko: '엔드리스 엣지: 37번째 선장'
+  en: 'Endless Edge: The 37th Captain'
+cta:
+  ko: Google Play 에서 다운로드
+  en: Get it on Google Play
+theme:
+  bg: '#120c0a'
+  name: '#e9b46a'
+  title: '#fff3e0'
+  sub: '#ff6a3d'
+  frame: '#e9b46a'
+layout: landscape
+sizes:
+- - 1920
+  - 1080
+- - 1200
+  - 628
+- - 1024
+  - 500
+banners:
+- file: 01-grandfather
+  bg:
+    clip:
+      ko: _marketing/captures/endless-edge/03-grandfather-strike-or-lower.mp4
+      en: _marketing/captures/endless-edge/en/03-grandfather-strike-or-lower.mp4
+    at:
+      ko: 9.4
+      en: 9.4
+  frames:
+  - clip:
+      ko: _marketing/captures/endless-edge/03-grandfather-strike-or-lower.mp4
+      en: _marketing/captures/endless-edge/en/03-grandfather-strike-or-lower.mp4
+    at:
+      ko: 9.4
+      en: 9.4
+  - clip:
+      ko: _marketing/captures/endless-edge/05-duel-perfect-counter.mp4
+      en: _marketing/captures/endless-edge/en/05-duel-perfect-counter.mp4
+    at:
+      ko: 6.6
+      en: 4.1
+  head:
+    ko: '"…할아버지?"'
+    en: '"...Grandfather?"'
+  sub:
+    ko: 왕좌의 너에게, 백 년 만에 찾아온 어린 사냥꾼
+    en: A young hunter reaches your throne after a hundred years
+  chips:
+    ko:
+    - 37번째 선장
+    - 혈통 이야기
+    en:
+    - The 37th Captain
+    - A bloodline story
+- file: 02-parry
+  bg:
+    clip:
+      ko: _marketing/captures/endless-edge/05-duel-perfect-counter.mp4
+      en: _marketing/captures/endless-edge/en/05-duel-perfect-counter.mp4
+    at:
+      ko: 6.6
+      en: 4.1
+  frames:
+  - clip:
+      ko: _marketing/captures/endless-edge/05-duel-perfect-counter.mp4
+      en: _marketing/captures/endless-edge/en/05-duel-perfect-counter.mp4
+    at:
+      ko: 6.6
+      en: 4.1
+  - clip:
+      ko: _marketing/captures/endless-edge/06-iron-brute-red-dodge-break.mp4
+      en: _marketing/captures/endless-edge/en/06-iron-brute-red-dodge-break.mp4
+    at:
+      ko: 10.1
+      en: 3.6
+  head:
+    ko: '빛나는 쪽으로 그어,
+
+      막아라'
+    en: 'Swipe toward the glow.
+
+      Parry.'
+  sub:
+    ko: 마지막 순간에 막으면 완벽한 역습, 반격 2.2배
+    en: Parry at the last moment for a Perfect Counter, 2.2x damage
+  chips:
+    ko:
+    - 완벽한 역습
+    - 패리 붕괴
+    - 빨간 공격은 회피
+    en:
+    - Perfect Counter
+    - Guard Break
+    - Dodge the red
+- file: 03-ashen-warden
+  bg:
+    clip:
+      ko: _marketing/captures/endless-edge/07-boss-ashen-warden-entrance.mp4
+      en: _marketing/captures/endless-edge/en/07-boss-ashen-warden-entrance.mp4
+    at:
+      ko: 4.6
+      en: 4.6
+  frames:
+  - clip:
+      ko: _marketing/captures/endless-edge/07-boss-ashen-warden-entrance.mp4
+      en: _marketing/captures/endless-edge/en/07-boss-ashen-warden-entrance.mp4
+    at:
+      ko: 4.6
+      en: 4.6
+  - clip:
+      ko: _marketing/captures/endless-edge/07-boss-ashen-warden-entrance.mp4
+      en: _marketing/captures/endless-edge/en/07-boss-ashen-warden-entrance.mp4
+    at:
+      ko: 12.6
+      en: 12.6
+  head:
+    ko: '보스
+
+      잿빛 파수꾼'
+    en: 'Boss:
+
+      The Ashen Warden'
+  sub:
+    ko: 방향을 바꿔 그으면 콤보, 배율이 x30까지
+    en: Change direction mid-swipe for combos up to x30
+  chips:
+    ko:
+    - 콤보 x30
+    - 별똥비
+    en:
+    - x30 combos
+    - Stardust skills
+- file: 04-dragon-raid
+  bg:
+    clip:
+      ko: _marketing/captures/endless-edge/10-dragon-raid-sky-heart.mp4
+      en: _marketing/captures/endless-edge/en/10-dragon-raid-sky-heart.mp4
+    at:
+      ko: 13.1
+      en: 11.6
+  frames:
+  - clip:
+      ko: _marketing/captures/endless-edge/09-dragon-raid-weak-points.mp4
+      en: _marketing/captures/endless-edge/en/09-dragon-raid-weak-points.mp4
+    at:
+      ko: 4.6
+      en: 4.6
+  - clip:
+      ko: _marketing/captures/endless-edge/10-dragon-raid-sky-heart.mp4
+      en: _marketing/captures/endless-edge/en/10-dragon-raid-sky-heart.mp4
+    at:
+      ko: 13.1
+      en: 11.6
+  head:
+    ko: '용 재날개,
+
+      하늘로 올라 심장을'
+    en: 'Raid the dragon.
+
+      Climb to its heart.'
+  sub:
+    ko: 땅에서 약점, 하늘에서 작살과 사슬, 마지막은 심장
+    en: Weak points on the ground, harpoons in the sky, then the heart
+  chips:
+    ko:
+    - 레이드 보스
+    - 약점 공략
+    en:
+    - Raid boss
+    - Weak points

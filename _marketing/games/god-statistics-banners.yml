@@ -1,0 +1,235 @@
+# 신과 통계 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en/ja). 프레임은 t001-trailer 장면과 같은 시점.
+# 근거: games/god-statistics.yml facts / do_not_claim.
+game: god-statistics
+name:
+  ko: 신과 통계
+  en: God & Statistics
+  ja: 神と統計
+cta:
+  ko: Google Play 에서 무료 다운로드
+  en: Free on Google Play
+  ja: Google Playで無料ダウンロード
+theme:
+  bg: '#1a0d10'
+  name: '#f2c46d'
+  title: '#fff4e2'
+  sub: '#ff6b5a'
+  frame: '#f2c46d'
+sizes:
+- - 1920
+  - 1080
+- - 1200
+  - 628
+- - 1024
+  - 500
+banners:
+- file: 01-grandpa-vs-mudang
+  bg:
+    clip:
+      ko: _marketing/captures/god-statistics/01-prologue-grandpa-vs-mudang.mp4
+      en: _marketing/captures/god-statistics/en/01-prologue-grandpa-vs-mudang.mp4
+      ja: _marketing/captures/god-statistics/ja/01-prologue-grandpa-vs-mudang.mp4
+    at:
+      ko: 19.1
+      en: 31.7
+      ja: 19.9
+  frames:
+  - clip:
+      ko: _marketing/captures/god-statistics/01-prologue-grandpa-vs-mudang.mp4
+      en: _marketing/captures/god-statistics/en/01-prologue-grandpa-vs-mudang.mp4
+      ja: _marketing/captures/god-statistics/ja/01-prologue-grandpa-vs-mudang.mp4
+    at:
+      ko: 19.1
+      en: 31.7
+      ja: 19.9
+  - clip:
+      ko: _marketing/captures/god-statistics/02-name-birth-hour-hot-sun.mp4
+      en: _marketing/captures/god-statistics/en/02-name-birth-hour-hot-sun.mp4
+      ja: _marketing/captures/god-statistics/ja/02-name-birth-hour-hot-sun.mp4
+    at:
+      ko: 18.6
+      en: 18.1
+      ja: 16.7
+  head:
+    ko: '사주 할배 vs
+
+      신점 무당'
+    en: 'Saju grandpa vs
+
+      shrine shaman'
+    ja: '四柱のおじいさん vs
+
+      神占の巫女'
+  sub:
+    ko: 두 사람이 티격태격하며 운세를 봐 준다
+    en: Two fortune-tellers bicker while they read your fate
+    ja: ふたりが言い合いながら運勢を占う
+  chips:
+    ko:
+    - 사주
+    - 신점
+    en:
+    - Saju reading
+    - Shrine reading
+    ja:
+    - 四柱推命
+    - 神占い
+- file: 02-hot-sun
+  bg:
+    clip:
+      ko: _marketing/captures/god-statistics/02-name-birth-hour-hot-sun.mp4
+      en: _marketing/captures/god-statistics/en/02-name-birth-hour-hot-sun.mp4
+      ja: _marketing/captures/god-statistics/ja/02-name-birth-hour-hot-sun.mp4
+    at:
+      ko: 18.6
+      en: 18.1
+      ja: 16.7
+  frames:
+  - clip:
+      ko: _marketing/captures/god-statistics/02-name-birth-hour-hot-sun.mp4
+      en: _marketing/captures/god-statistics/en/02-name-birth-hour-hot-sun.mp4
+      ja: _marketing/captures/god-statistics/ja/02-name-birth-hour-hot-sun.mp4
+    at:
+      ko: 18.6
+      en: 18.1
+      ja: 16.7
+  - clip:
+      ko: _marketing/captures/god-statistics/04-saju-four-pillars.mp4
+      en: _marketing/captures/god-statistics/en/04-saju-four-pillars.mp4
+      ja: _marketing/captures/god-statistics/ja/04-saju-four-pillars.mp4
+    at:
+      ko: 18.16
+      en: 26.16
+      ja: 19.16
+  head:
+    ko: '생일 넣었더니,
+
+      ''뜨거운 태양''!'
+    en: 'Enter your birthday.
+
+      You''re the ''Blazing Sun''!'
+    ja: '誕生日を入れたら
+
+      「燃える太陽」！'
+  sub:
+    ko: 네 기둥을 한 칸씩 열고, 사주풀이서까지
+    en: Open your four pillars one by one, all the way to your full report
+    ja: 四つの柱を一つずつ開いて、鑑定書まで
+  chips:
+    ko:
+    - 한마디 타입
+    - 네 기둥
+    - 사주풀이서
+    en:
+    - One-line type
+    - Four pillars
+    - Full report
+    ja:
+    - ひとこと診断
+    - 四つの柱
+    - 鑑定書
+- file: 03-shrine
+  bg:
+    clip:
+      ko: _marketing/captures/god-statistics/08-ohbanggi-flags.mp4
+      en: _marketing/captures/god-statistics/en/08-ohbanggi-flags.mp4
+      ja: _marketing/captures/god-statistics/ja/08-ohbanggi-flags.mp4
+    at:
+      ko: 5.6
+      en: 6.1
+      ja: 5.9
+  frames:
+  - clip:
+      ko: _marketing/captures/god-statistics/08-ohbanggi-flags.mp4
+      en: _marketing/captures/god-statistics/en/08-ohbanggi-flags.mp4
+      ja: _marketing/captures/god-statistics/ja/08-ohbanggi-flags.mp4
+    at:
+      ko: 5.6
+      en: 6.1
+      ja: 5.9
+  - clip:
+      ko: _marketing/captures/god-statistics/09-shrine-coins-charm.mp4
+      en: _marketing/captures/god-statistics/en/09-shrine-coins-charm.mp4
+      ja: _marketing/captures/god-statistics/ja/09-shrine-coins-charm.mp4
+    at:
+      ko: 38.16
+      en: 51.66
+      ja: 38.16
+  head:
+    ko: '오방기 뽑고,
+
+      부적까지'
+    en: 'Draw the five flags,
+
+      get your charm'
+    ja: '五方旗を引いて、
+
+      お札まで'
+  sub:
+    ko: 고민을 고르면 무당이 점을 치고 부적을 직접 써 준다
+    en: Pick a worry. The shaman reads it and writes you a charm
+    ja: 悩みを選べば巫女が占い、お札を書いてくれる
+  chips:
+    ko:
+    - 오방기
+    - 엽전
+    - 부적 10종
+    en:
+    - Five flags
+    - Coins
+    - 10 charms
+    ja:
+    - 五方旗
+    - 古銭
+    - お札10種
+- file: 04-battle
+  bg:
+    clip:
+      ko: _marketing/captures/god-statistics/12-battle-health-verdict.mp4
+      en: _marketing/captures/god-statistics/en/12-battle-health-verdict.mp4
+      ja: _marketing/captures/god-statistics/ja/12-battle-health-verdict.mp4
+    at:
+      ko: 17.28
+      en: 35.28
+      ja: 23.28
+  frames:
+  - clip:
+      ko: _marketing/captures/god-statistics/12-battle-health-verdict.mp4
+      en: _marketing/captures/god-statistics/en/12-battle-health-verdict.mp4
+      ja: _marketing/captures/god-statistics/ja/12-battle-health-verdict.mp4
+    at:
+      ko: 17.28
+      en: 35.28
+      ja: 23.28
+  - clip:
+      ko: _marketing/captures/god-statistics/shots/40-home-battle.jpg
+      en: _marketing/captures/god-statistics/en/shots/40-home-battle.jpg
+      ja: _marketing/captures/god-statistics/ja/shots/40-home-battle.jpg
+    at:
+      ko: 0
+      en: 0
+      ja: 0
+  head:
+    ko: '누가 더 잘 맞히나,
+
+      맞짱!'
+    en: 'Who reads you better?
+
+      Showdown!'
+    ja: 'どっちが当たる？
+
+      直接対決！'
+  sub:
+    ko: 같은 날 둘 다 보면 돈, 사랑, 일, 건강 4판 대결
+    en: Get both readings on the same day for a 4-round showdown
+    ja: 同じ日に両方占うと、お金・恋・仕事・健康の4本勝負
+  chips:
+    ko:
+    - 사주 vs 신점
+    - 4판 대결
+    en:
+    - Saju vs shrine
+    - 4 rounds
+    ja:
+    - 四柱 vs 神占
+    - 4本勝負

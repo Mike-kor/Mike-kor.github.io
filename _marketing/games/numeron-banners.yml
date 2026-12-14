@@ -1,0 +1,245 @@
+# NUMERON 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en/ja). 프레임은 t001-trailer 장면과 같은 시점.
+# 근거: games/numeron.yml facts / do_not_claim.
+game: numeron
+name:
+  ko: NUMERON
+  en: 'NUMERON: Vector Survival'
+  ja: NUMERON
+cta:
+  ko: Google Play 에서 무료 다운로드
+  en: Free on Google Play
+  ja: Google Playで無料ダウンロード
+theme:
+  bg: '#050a1a'
+  name: '#5ff3ff'
+  title: '#ffffff'
+  sub: '#ffcf4a'
+  frame: '#5ff3ff'
+sizes:
+- - 1920
+  - 1080
+- - 1200
+  - 628
+- - 1024
+  - 500
+banners:
+- file: 01-my-star
+  bg:
+    clip:
+      ko: _marketing/captures/numeron/01-my-star-birth-year.mp4
+      en: _marketing/captures/numeron/en/01-my-star-birth-year.mp4
+      ja: _marketing/captures/numeron/ja/01-my-star-birth-year.mp4
+    at:
+      ko: 8.36
+      en: 8.36
+      ja: 8.36
+  frames:
+  - clip:
+      ko: _marketing/captures/numeron/01-my-star-birth-year.mp4
+      en: _marketing/captures/numeron/en/01-my-star-birth-year.mp4
+      ja: _marketing/captures/numeron/ja/01-my-star-birth-year.mp4
+    at:
+      ko: 2.4
+      en: 2.4
+      ja: 2.4
+  - clip:
+      ko: _marketing/captures/numeron/01-my-star-birth-year.mp4
+      en: _marketing/captures/numeron/en/01-my-star-birth-year.mp4
+      ja: _marketing/captures/numeron/ja/01-my-star-birth-year.mp4
+    at:
+      ko: 8.36
+      en: 8.36
+      ja: 8.36
+  - clip:
+      ko: _marketing/captures/numeron/02-light-years-tutorial.mp4
+      en: _marketing/captures/numeron/en/02-light-years-tutorial.mp4
+      ja: _marketing/captures/numeron/ja/02-light-years-tutorial.mp4
+    at:
+      ko: 13.1
+      en: 13.1
+      ja: 13.1
+  head:
+    ko: '당신이 태어난 해,
+
+      그해 떠난 별빛'
+    en: 'The year you were born,
+
+      the starlight that left'
+    ja: 'あなたが生まれた年、
+
+      その年に旅立った星の光'
+  sub:
+    ko: 오늘 밤 지구에 닿는 '내 별'을 찾아 준다
+    en: It finds 'your star', whose light reaches Earth tonight
+    ja: 今夜地球に届く「わたしの星」を探してくれる
+  chips:
+    ko:
+    - 내 별 찾기
+    - 올해 − 태어난 해 = 광년
+    en:
+    - Find your star
+    - This year − birth year = light-years
+    ja:
+    - わたしの星
+    - 今年 − 生まれ年 = 光年
+- file: 02-target
+  bg:
+    clip:
+      ko: _marketing/captures/numeron/03-first-star-combo.mp4
+      en: _marketing/captures/numeron/en/03-first-star-combo.mp4
+      ja: _marketing/captures/numeron/ja/03-first-star-combo.mp4
+    at:
+      ko: 5.04
+      en: 5.04
+      ja: 5.04
+  frames:
+  - clip:
+      ko: _marketing/captures/numeron/03-first-star-combo.mp4
+      en: _marketing/captures/numeron/en/03-first-star-combo.mp4
+      ja: _marketing/captures/numeron/ja/03-first-star-combo.mp4
+    at:
+      ko: 5.04
+      en: 5.04
+      ja: 5.04
+  - clip:
+      ko: _marketing/captures/numeron/04-dyson-sphere-built.mp4
+      en: _marketing/captures/numeron/en/04-dyson-sphere-built.mp4
+      ja: _marketing/captures/numeron/ja/04-dyson-sphere-built.mp4
+    at:
+      ko: 2.54
+      en: 2.54
+      ja: 2.54
+  head:
+    ko: '숫자를 이어,
+
+      TARGET 폭발!'
+    en: 'Link numbers.
+
+      Hit the TARGET!'
+    ja: '数字をつないで
+
+      TARGETを爆破！'
+  sub:
+    ko: 다가오는 숫자 도형으로 수식을 만드는 실시간 산수 서바이벌
+    en: 'A real-time math survival game: build equations from incoming numbers'
+    ja: 迫る数字で式を作る、リアルタイム算数サバイバル
+  chips:
+    ko:
+    - 콤보
+    - 피버
+    en:
+    - Combos
+    - Overdrive fever
+    ja:
+    - コンボ
+    - フィーバー
+- file: 03-galaxy
+  bg:
+    clip:
+      ko: _marketing/captures/numeron/shots/11-galaxy-map.jpg
+      en: _marketing/captures/numeron/en/shots/11-galaxy-map.jpg
+      ja: _marketing/captures/numeron/ja/shots/11-galaxy-map.jpg
+    at:
+      ko: 0
+      en: 0
+      ja: 0
+  frames:
+  - clip:
+      ko: _marketing/captures/numeron/shots/11-galaxy-map.jpg
+      en: _marketing/captures/numeron/en/shots/11-galaxy-map.jpg
+      ja: _marketing/captures/numeron/ja/shots/11-galaxy-map.jpg
+    at:
+      ko: 0
+      en: 0
+      ja: 0
+  - clip:
+      ko: _marketing/captures/numeron/04-dyson-sphere-built.mp4
+      en: _marketing/captures/numeron/en/04-dyson-sphere-built.mp4
+      ja: _marketing/captures/numeron/ja/04-dyson-sphere-built.mp4
+    at:
+      ko: 2.54
+      en: 2.54
+      ja: 2.54
+  - clip:
+      ko: _marketing/captures/numeron/05-boss-barnards-star.mp4
+      en: _marketing/captures/numeron/en/05-boss-barnards-star.mp4
+      ja: _marketing/captures/numeron/ja/05-boss-barnards-star.mp4
+    at:
+      ko: 10.78
+      en: 10.78
+      ja: 10.78
+  head:
+    ko: '실제 별을 따라,
+
+      은하 정복'
+    en: 'Conquer the galaxy,
+
+      star by real star'
+    ja: '実在の星をたどって
+
+      銀河を制覇'
+  sub:
+    ko: 다이슨 스피어를 짓고 다음 별로, 5번째 별마다 점령자 보스
+    en: Build Dyson spheres, warp on, and beat a boss every 5th star
+    ja: ダイソン球を建てて次の星へ、5つ目ごとに占領者ボス
+  chips:
+    ko:
+    - 실제 별 155개
+    - 다이슨 스피어
+    en:
+    - 155 real stars
+    - Dyson spheres
+    ja:
+    - 実在の星155個
+    - ダイソン球
+- file: 04-endless
+  bg:
+    clip:
+      ko: _marketing/captures/numeron/09-endless-mode.mp4
+      en: _marketing/captures/numeron/en/09-endless-mode.mp4
+      ja: _marketing/captures/numeron/ja/09-endless-mode.mp4
+    at:
+      ko: 22.16
+      en: 22.16
+      ja: 22.16
+  frames:
+  - clip:
+      ko: _marketing/captures/numeron/09-endless-mode.mp4
+      en: _marketing/captures/numeron/en/09-endless-mode.mp4
+      ja: _marketing/captures/numeron/ja/09-endless-mode.mp4
+    at:
+      ko: 22.16
+      en: 22.16
+      ja: 22.16
+  - clip:
+      ko: _marketing/captures/numeron/03-first-star-combo.mp4
+      en: _marketing/captures/numeron/en/03-first-star-combo.mp4
+      ja: _marketing/captures/numeron/ja/03-first-star-combo.mp4
+    at:
+      ko: 5.04
+      en: 5.04
+      ja: 5.04
+  head:
+    ko: '무한 모드,
+
+      갈수록 빨라진다'
+    en: 'Endless mode.
+
+      Faster and faster.'
+    ja: '無限モード、
+
+      どんどん速くなる'
+  sub:
+    ko: 스킬 카드를 골라 내 기록을 넘어라
+    en: Pick skill cards and beat your own record
+    ja: スキルカードを選んで自己ベストを超えろ
+  chips:
+    ko:
+    - 스킬 카드
+    - 14개 언어
+    en:
+    - Skill cards
+    - 14 languages
+    ja:
+    - スキルカード
+    - 14言語
