@@ -18,9 +18,9 @@
 | 09 | fight-gunship-allkill | ~6s | 건십 vs 철갑게, 완벽한 올킬 | 3 |
 | 10 | act1-battle-gags | 30s | 1막 2장, 하프킬·기습·코믹 말풍선 (0.5.3) | 6 · 14 |
 | 11 | act1-battle-victory | 30s | 보병 근접전 → 작전 성공 별 3개 | 26 |
-| 12 | act3-drone-island | 30s | 3막 1장 "팔려간 섬" (정식판) | 16 (격파) · 24 (하프킬) |
-| 13 | act3-allkill-victory | 30s | 3막 근접전, 올킬 → 작전 성공 (정식판) | 20 (올킬) |
-| 14 | act3-thunderstorm-landing | 30s | 3막 4장 "폭풍 속 상륙", 비·번개, 올킬 (정식판) | 16 |
+| 12 | act3-drone-island | 30s | 3막 1장 "팔려간 섬" (안드로이드는 정식판, 스팀은 기본 포함) | 16 (격파) · 24 (하프킬) |
+| 13 | act3-allkill-victory | 30s | 3막 근접전, 올킬 → 작전 성공 (안드로이드는 정식판, 스팀은 기본 포함) | 20 (올킬) |
+| 14 | act3-thunderstorm-landing | 30s | 3막 4장 "폭풍 속 상륙", 비·번개, 올킬 (안드로이드는 정식판, 스팀은 기본 포함) | 16 |
 | 15 | act1-fortress-film | 30s | 1막 9장 마무리 영상 → 작전 성공 | 14 |
 | 16 | chapter-select | 8s | 타이틀 장 선택 화면 (1·2·3막) | 2 |
 
