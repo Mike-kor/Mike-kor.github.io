@@ -27,24 +27,24 @@ banners:
 - file: 01-acorn-to-universe
   bg:
     clip:
-      ko: _marketing/captures/snowball-apocalypse/07-galaxy-blackhole.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/07-galaxy-blackhole.mp4
       en: _marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4
     at:
-      ko: 12.0
+      ko: 16.0
       en: 16.0
       ja: 16.0
   frames:
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/02-first-run-sparrow-boss.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/02-first-run-sparrow-boss.mp4
       en: _marketing/captures/snowball-apocalypse/en/02-first-run-sparrow-boss.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/02-first-run-sparrow-boss.mp4
     at:
-      ko: 1.0
+      ko: 2.0
       en: 2.0
       ja: 2.0
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/05-ceo-skyscraper-boss.mp4
       en: _marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4
     at:
@@ -52,11 +52,11 @@ banners:
       en: 4.0
       ja: 4.0
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/07-galaxy-blackhole.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/07-galaxy-blackhole.mp4
       en: _marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4
     at:
-      ko: 12.0
+      ko: 16.0
       en: 16.0
       ja: 16.0
   head:
@@ -86,32 +86,32 @@ banners:
 - file: 02-boss-parade
   bg:
     clip:
-      ko: _marketing/captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/05-ceo-skyscraper-boss.mp4
       en: _marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4
     at:
-      ko: 7.5
+      ko: 8.0
       en: 8.0
       ja: 8.0
   frames:
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/04-quit-rudolph-boss.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/04-quit-rudolph-boss.mp4
       en: _marketing/captures/snowball-apocalypse/en/04-quit-rudolph-boss.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/04-quit-rudolph-boss.mp4
     at:
-      ko: 4.5
+      ko: 5.0
       en: 5.0
       ja: 5.0
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/05-ceo-skyscraper-boss.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/05-ceo-skyscraper-boss.mp4
       en: _marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4
     at:
-      ko: 7.5
+      ko: 8.0
       en: 8.0
       ja: 8.0
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/06-earth-boss-crash.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/06-earth-boss-crash.mp4
       en: _marketing/captures/snowball-apocalypse/en/06-earth-boss-crash.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/06-earth-boss-crash.mp4
     at:
@@ -148,28 +148,28 @@ banners:
 - file: 03-mom-final-boss
   bg:
     clip:
-      ko: _marketing/captures/snowball-apocalypse/08-final-boss-mom-appears.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/08-final-boss-mom-appears.mp4
       en: _marketing/captures/snowball-apocalypse/en/08-final-boss-mom-appears.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/08-final-boss-mom-appears.mp4
     at:
-      ko: 6.0
+      ko: 4.5
       en: 4.5
       ja: 4.5
   frames:
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/08-final-boss-mom-appears.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/08-final-boss-mom-appears.mp4
       en: _marketing/captures/snowball-apocalypse/en/08-final-boss-mom-appears.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/08-final-boss-mom-appears.mp4
     at:
-      ko: 6.0
+      ko: 4.5
       en: 4.5
       ja: 4.5
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/09-final-boss-cleared-receipt-infinity.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/09-final-boss-cleared-receipt-infinity.mp4
       en: _marketing/captures/snowball-apocalypse/en/09-final-boss-cleared-receipt-infinity.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/09-final-boss-cleared-receipt-infinity.mp4
     at:
-      ko: 11.0
+      ko: 12.5
       en: 12.5
       ja: 12.5
   head:
@@ -199,24 +199,24 @@ banners:
 - file: 04-endless-fever
   bg:
     clip:
-      ko: _marketing/captures/snowball-apocalypse/10-endless-christmas-fever.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/10-endless-christmas-fever.mp4
       en: _marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4
     at:
-      ko: 24.0
+      ko: 20.0
       en: 20.0
       ja: 20.0
   frames:
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/10-endless-christmas-fever.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/10-endless-christmas-fever.mp4
       en: _marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4
     at:
-      ko: 24.0
+      ko: 20.0
       en: 20.0
       ja: 20.0
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/03-receipt-first-run.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/03-receipt-first-run.mp4
       en: _marketing/captures/snowball-apocalypse/en/03-receipt-first-run.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/03-receipt-first-run.mp4
     at:
@@ -224,7 +224,7 @@ banners:
       en: 6.0
       ja: 6.0
   - clip:
-      ko: _marketing/captures/snowball-apocalypse/10-endless-christmas-fever.mp4
+      ko: _marketing/captures/snowball-apocalypse/ko-v2/10-endless-christmas-fever.mp4
       en: _marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4
       ja: _marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4
     at:

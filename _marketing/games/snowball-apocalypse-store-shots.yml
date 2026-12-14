@@ -1,4 +1,4 @@
-# 눈덩이 대재앙 en/ja 스토어 스샷 8장 (지금 스토어엔 한국어 스샷). 최신 빌드 91837de 녹화. 오프닝은 연출 장면.
+# 눈덩이 대재앙 ko/en/ja 스토어 스샷 8장 (지금 스토어엔 한국어 스샷). 최신 빌드 91837de 녹화. 오프닝은 연출 장면.
 game: snowball-apocalypse
 name:
   ko: 눈덩이 대재앙
@@ -18,103 +18,135 @@ shots:
   clip:
     en: _marketing/captures/snowball-apocalypse/en/01-cold-open-earth-mukbang.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/01-cold-open-earth-mukbang.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/01-cold-open-earth-mukbang.mp4
   at:
     en: 1.5
     ja: 1.5
+    ko: 1.5
   title:
     en: 'Today''s mukbang menu: Earth'
     ja: 今日の大食いメニュー：地球
+    ko: '오늘의 먹방 메뉴: 지구'
   sub:
     en: The snowball that swallowed everything
     ja: すべてを飲み込んだ雪玉
+    ko: 모든 걸 삼킨 눈덩이
 - file: 02-backyard
   clip:
     en: _marketing/captures/snowball-apocalypse/en/02-first-run-sparrow-boss.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/02-first-run-sparrow-boss.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/02-first-run-sparrow-boss.mp4
   at:
     en: 7.5
     ja: 7.5
+    ko: 7.5
   title:
     en: Tap to push, it swallows everything
     ja: タップで押せば、何でも飲み込む
+    ko: 탭해서 밀면 뭐든 꿀꺽
   sub:
     en: Starting from a kid's backyard
     ja: 子どもの裏庭から
+    ko: 아이네 집 뒷마당에서 시작
 - file: 03-rudolph
   clip:
     en: _marketing/captures/snowball-apocalypse/en/04-quit-rudolph-boss.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/04-quit-rudolph-boss.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/04-quit-rudolph-boss.mp4
   at:
     en: 5.0
     ja: 5.0
+    ko: 5.0
   title:
     en: 'Boss: Rudolph, Who Just Quit'
     ja: ボス：退職したルドルフ
+    ko: '보스: 퇴사한 루돌프'
   sub:
     en: Every map has a bittersweet boss
     ja: マップごとに笑えて切ないボス
+    ko: 맵마다 웃픈 보스
 - file: 04-ceo
   clip:
     en: _marketing/captures/snowball-apocalypse/en/05-ceo-skyscraper-boss.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/05-ceo-skyscraper-boss.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/05-ceo-skyscraper-boss.mp4
   at:
     en: 8.0
     ja: 8.0
+    ko: 8.0
   title:
     en: 'Boss: the 100th-floor CEO'
     ja: ボス：100階の残業社長
+    ko: '보스: 100층 야근 대표이사'
   sub:
     en: Roll through the overtime skyscrapers
     ja: 残業ビル群を転がり抜けろ
+    ko: 야근 마천루를 굴러 넘어라
 - file: 05-galaxy
   clip:
     en: _marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/07-galaxy-blackhole.mp4
   at:
     en: 12.0
     ja: 12.0
+    ko: 12.0
   title:
     en: Big enough to roll through galaxies
     ja: 銀河を転がるほど大きく
+    ko: 은하를 굴러다닐 만큼 크게
   sub:
     en: Sizes measured in light-years
     ja: サイズは光年単位
+    ko: 크기는 광년 단위
 - file: 06-blackhole
   clip:
     en: _marketing/captures/snowball-apocalypse/en/07-galaxy-blackhole.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/07-galaxy-blackhole.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/07-galaxy-blackhole.mp4
   at:
     en: 16.0
     ja: 16.0
+    ko: 16.0
   title:
     en: 'Boss: the mukbang black hole'
     ja: ボス：大食い配信ブラックホール
+    ko: '보스: 먹방 유튜버 블랙홀'
   sub:
     en: Who eats whom?
     ja: どっちが食べる？
+    ko: 누가 누굴 먹을까?
 - file: 07-mom
   clip:
     en: _marketing/captures/snowball-apocalypse/en/08-final-boss-mom-appears.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/08-final-boss-mom-appears.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/08-final-boss-mom-appears.mp4
   at:
     en: 4.5
     ja: 4.5
+    ko: 4.5
   title:
     en: 'Final boss: Mom, "Dinner''s ready!"'
     ja: ラスボス：「ごはんよ！」お母さん
+    ko: '최종 보스: "밥 먹어!" 엄마'
   sub:
     en: At the edge of the observable universe
     ja: 観測可能な宇宙の果てで
+    ko: 관측 가능한 우주 끝에서
 - file: 08-endless
   clip:
     en: _marketing/captures/snowball-apocalypse/en/10-endless-christmas-fever.mp4
     ja: _marketing/captures/snowball-apocalypse/ja/10-endless-christmas-fever.mp4
+    ko: _marketing/captures/snowball-apocalypse/ko-v2/10-endless-christmas-fever.mp4
   at:
     en: 20.0
     ja: 20.0
+    ko: 20.0
   title:
     en: 'Endless mode: keep rolling'
     ja: 無限モード：どこまでも転がれ
+    ko: '무한 모드: 끝까지 굴러라'
   sub:
     en: Combos stack, speed climbs
     ja: コンボが重なり、スピードが上がる
+    ko: 콤보가 쌓이면 속도도 올라간다
