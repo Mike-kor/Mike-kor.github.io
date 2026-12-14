@@ -1,0 +1,51 @@
+# 골디락스 가로형 홍보 이미지 (장점 4가지 x 3크기 x ko/en). 일본어는 게임 번역이 HUD뿐이라 안 만듦.
+# ko 클립은 captures/goldilocks/ 바로 아래, en 은 en/. 근거: games/goldilocks.yml. 리더보드·멀티·1인 개발·실제 물리 시뮬 같은 말 안 씀.
+game: goldilocks
+name: {ko: "골디락스: 행성 정복", en: "GOLDILOCKS"}
+cta: {ko: "Google Play 에서 무료 다운로드", en: "Free on Google Play"}
+theme: {bg: "#060b16", name: "#4fe3c1", title: "#eaf6ff", sub: "#ffb35a", frame: "#4fe3c1"}
+sizes: [[1920, 1080], [1200, 628], [1024, 500]]
+banners:
+  - file: 01-frozen-to-green
+    bg: {clip: {ko: "_marketing/captures/goldilocks/04-thaw-to-green.mp4", en: "_marketing/captures/goldilocks/en/04-thaw-to-green.mp4"}, at: 14.0}
+    frames:
+      - {clip: {ko: "_marketing/captures/goldilocks/02-intro-to-frozen-earth.mp4", en: "_marketing/captures/goldilocks/en/02-intro-to-frozen-earth.mp4"}, at: 7.0}
+      - {clip: {ko: "_marketing/captures/goldilocks/04-thaw-to-green.mp4", en: "_marketing/captures/goldilocks/en/04-thaw-to-green.mp4"}, at: 14.0}
+      - {clip: {ko: "_marketing/captures/goldilocks/06-life-birth.mp4", en: "_marketing/captures/goldilocks/en/06-life-birth.mp4"}, at: 5.5}
+    head: {ko: "얼어붙은 지구를,\n탭해서 초록으로", en: "Tap frozen Earth\nback to green"}
+    sub: {ko: "바다가 돌아오고, 대륙이 초록으로, 그리고 생명 탄생", en: "Oceans return, continents turn green, and life begins"}
+    chips:
+      ko: ["연타 콤보 공명 x25", "생명 탄생", "행성 개척"]
+      en: ["Resonance x25 combos", "Life begins", "Terraform worlds"]
+  - file: 02-last-human
+    bg: {clip: {ko: "_marketing/captures/goldilocks/01-new-cold-open-2699.mp4", en: "_marketing/captures/goldilocks/en/01-new-cold-open-2699.mp4"}, at: 9.0}
+    frames:
+      - {clip: {ko: "_marketing/captures/goldilocks/01-new-cold-open-2699.mp4", en: "_marketing/captures/goldilocks/en/01-new-cold-open-2699.mp4"}, at: 9.0}
+      - {clip: {ko: "_marketing/captures/goldilocks/12-new-ep2-earth-choice.mp4", en: "_marketing/captures/goldilocks/en/12-new-ep2-earth-choice.mp4"}, at: 2.0}
+    head: {ko: "서기 2699년,\n인류 마지막 생존자 사망", en: "2699.\nThe last human is gone."}
+    sub: {ko: "IO가 묻는다. 이 행성을 분해하시겠습니까?", en: "IO asks: dismantle this planet?"}
+    chips:
+      ko: ["AI인 당신의 선택", "에피소드 2"]
+      en: ["You are the AI", "Episode 2"]
+  - file: 03-real-science
+    bg: {clip: {ko: "_marketing/captures/goldilocks/03-science-codex-cards.mp4", en: "_marketing/captures/goldilocks/en/03-science-codex-cards.mp4"}, at: {ko: 12.0, en: 10.0}}
+    frames:
+      - {clip: {ko: "_marketing/captures/goldilocks/03-science-codex-cards.mp4", en: "_marketing/captures/goldilocks/en/03-science-codex-cards.mp4"}, at: {ko: 12.0, en: 10.0}}
+      - {clip: {ko: "_marketing/captures/goldilocks/05-combo-x10-x25.mp4", en: "_marketing/captures/goldilocks/en/05-combo-x10-x25.mp4"}, at: {ko: 8.0, en: 6.6}}
+      - {clip: {ko: "_marketing/captures/goldilocks/04-thaw-to-green.mp4", en: "_marketing/captures/goldilocks/en/04-thaw-to-green.mp4"}, at: 14.0}
+    head: {ko: "게임하다 보면,\n과학이 쌓인다", en: "Play it,\nlearn real science"}
+    sub: {ko: "실제 과학사를 담은 과학 카드 43장", en: "43 science cards drawn from real history"}
+    chips:
+      ko: ["별의 먼지", "온실 효과", "골디락스 존"]
+      en: ["We Are Stardust", "Greenhouse Effect", "Goldilocks Zone"]
+  - file: 04-solar-flare
+    bg: {clip: {ko: "_marketing/captures/goldilocks/11-new-ep2-solar-flare.mp4", en: "_marketing/captures/goldilocks/en/11-new-ep2-solar-flare.mp4"}, at: 6.0}
+    frames:
+      - {clip: {ko: "_marketing/captures/goldilocks/11-new-ep2-solar-flare.mp4", en: "_marketing/captures/goldilocks/en/11-new-ep2-solar-flare.mp4"}, at: 6.0}
+      - {clip: {ko: "_marketing/captures/goldilocks/12-new-ep2-earth-choice.mp4", en: "_marketing/captures/goldilocks/en/12-new-ep2-earth-choice.mp4"}, at: 2.0}
+      - {clip: {ko: "_marketing/captures/goldilocks/02-intro-to-frozen-earth.mp4", en: "_marketing/captures/goldilocks/en/02-intro-to-frozen-earth.mp4"}, at: 7.0}
+    head: {ko: "지구를 분해할까,\n지킬까", en: "Dismantle Earth,\nor keep it?"}
+    sub: {ko: "에피소드 2, 태양 플레어를 막고 다음 별로", en: "Episode 2: stop the solar flare, then reach for the next star"}
+    chips:
+      ko: ["태양 플레어", "은하 끝까지"]
+      en: ["Solar flares", "To the edge of the galaxy"]

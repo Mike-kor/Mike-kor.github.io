@@ -1,0 +1,46 @@
+# 골디락스 영어 스토어 스샷 8장 (세로 1080x1920). 지금 en 스토어엔 한국어 스샷이 올라가 있어서 새로 만듦.
+# 프레임: captures/goldilocks/en (540x960). 07 워프 장면은 한국어가 섞여 있어 안 씀. 과학 카드에 작은 한글 배지가 남아 있음.
+game: goldilocks
+name: {ko: "골디락스: 행성 정복", en: "GOLDILOCKS"}
+theme: {bg: "#060b16", top: "#0e2236", bot: "#060b16", name: "#4fe3c1", title: "#eaf6ff", stroke: "#000000", sub: "#ffb35a", frame: "#4fe3c1"}
+shots:
+  - file: 01-dismantle
+    clip: {en: _marketing/captures/goldilocks/en/01-new-cold-open-2699.mp4}
+    at: {en: 9.0}
+    title: {en: "2699. The last human is gone."}
+    sub: {en: "IO asks: dismantle this planet?"}
+  - file: 02-frozen-earth
+    clip: {en: _marketing/captures/goldilocks/en/02-intro-to-frozen-earth.mp4}
+    at: {en: 7.0}
+    title: {en: "Bring frozen Earth back to life"}
+    sub: {en: "Tap the planet to mine elements"}
+  - file: 03-turns-green
+    clip: {en: _marketing/captures/goldilocks/en/04-thaw-to-green.mp4}
+    at: {en: 14.0}
+    title: {en: "Tap until Earth turns green"}
+    sub: {en: "Oceans first, then green continents"}
+  - file: 04-resonance
+    clip: {en: _marketing/captures/goldilocks/en/05-combo-x10-x25.mp4}
+    at: {en: 6.6}
+    title: {en: "Tap combos: Resonance x25"}
+    sub: {en: "Keep tapping, multiply the harvest"}
+  - file: 05-life-begins
+    clip: {en: _marketing/captures/goldilocks/en/06-life-birth.mp4}
+    at: {en: 5.5}
+    title: {en: "Life begins!"}
+    sub: {en: "From the first cells to fish"}
+  - file: 06-science-cards
+    clip: {en: _marketing/captures/goldilocks/en/03-science-codex-cards.mp4}
+    at: {en: 10.0}
+    title: {en: "43 science cards from real history"}
+    sub: {en: "Learn as you play, from stardust to the greenhouse effect"}
+  - file: 07-solar-flare
+    clip: {en: _marketing/captures/goldilocks/en/11-new-ep2-solar-flare.mp4}
+    at: {en: 6.0}
+    title: {en: "Episode 2: the solar flare"}
+    sub: {en: "Tap the star in time to raise the shield"}
+  - file: 08-earth-choice
+    clip: {en: _marketing/captures/goldilocks/en/12-new-ep2-earth-choice.mp4}
+    at: {en: 2.0}
+    title: {en: "Dismantle Earth, or keep it?"}
+    sub: {en: "You are the AI. The choice is yours."}

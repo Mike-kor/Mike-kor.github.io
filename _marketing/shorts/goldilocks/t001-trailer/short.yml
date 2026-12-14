@@ -1,5 +1,5 @@
 # 골디락스 스토어 트레일러 (한국어, 내레이션·게임 소리 없음 · 자체 합성 BGM). 가로판은 pipeline/landscape.sh.
-# en/ja 는 게임 언어를 바꾼 녹화가 생기면 같은 장면으로 추가한다.
+# en 는 게임 언어를 바꾼 녹화가 생기면 같은 장면으로 추가한다.
 id: gl-t001-trailer
 game: goldilocks
 angle: frozen-earth
@@ -23,10 +23,17 @@ scenes:
       video: ../../../captures/goldilocks/01-new-cold-open-2699.mp4
       start: 8.3
       end: 11.8
+    en:
+      video: ../../../captures/goldilocks/en/01-new-cold-open-2699.mp4
+      start: 8.3
+      end: 11.8
   caption:
     ko: '"이 행성을
 
       분해하시겠습니까?"'
+    en: '"Dismantle
+
+      this planet?"'
   pos: top
   caption_style:
     plate: true
@@ -40,10 +47,17 @@ scenes:
       video: ../../../captures/goldilocks/02-intro-to-frozen-earth.mp4
       start: 4.8
       end: 8.3
+    en:
+      video: ../../../captures/goldilocks/en/02-intro-to-frozen-earth.mp4
+      start: 4.8
+      end: 8.3
   caption:
     ko: '얼어붙은 지구를
 
       다시 살려라'
+    en: 'Bring frozen Earth
+
+      back to life'
   pos: top
   caption_style:
     plate: true
@@ -55,10 +69,17 @@ scenes:
       video: ../../../captures/goldilocks/04-thaw-to-green.mp4
       start: 12.0
       end: 16.0
+    en:
+      video: ../../../captures/goldilocks/en/04-thaw-to-green.mp4
+      start: 12.0
+      end: 16.0
   caption:
     ko: '탭할수록 바다가,
 
       대륙이 초록으로'
+    en: 'Tap until Earth
+
+      turns green'
   pos: top
   caption_style:
     plate: true
@@ -70,10 +91,17 @@ scenes:
       video: ../../../captures/goldilocks/05-combo-x10-x25.mp4
       start: 6.5
       end: 10.5
+    en:
+      video: ../../../captures/goldilocks/en/05-combo-x10-x25.mp4
+      start: 5.0
+      end: 9.0
   caption:
     ko: '연타 콤보
 
       공명 x25'
+    en: 'Tap combos
+
+      Resonance x25'
   pos: top
   caption_style:
     plate: true
@@ -88,8 +116,13 @@ scenes:
       video: ../../../captures/goldilocks/06-life-birth.mp4
       start: 3.8
       end: 7.3
+    en:
+      video: ../../../captures/goldilocks/en/06-life-birth.mp4
+      start: 3.6
+      end: 7.1
   caption:
     ko: 생명 탄생!
+    en: Life begins!
   pos: top
   caption_style:
     plate: true
@@ -101,10 +134,17 @@ scenes:
       video: ../../../captures/goldilocks/03-science-codex-cards.mp4
       start: 10.5
       end: 14.0
+    en:
+      video: ../../../captures/goldilocks/en/03-science-codex-cards.mp4
+      start: 8.5
+      end: 12.0
   caption:
     ko: '실제 과학사를 담은
 
       과학 카드 43장'
+    en: '43 science cards
+
+      from real history'
   pos: top
   caption_style:
     plate: true
@@ -116,10 +156,17 @@ scenes:
       video: ../../../captures/goldilocks/07-goldilocks-100-warp.mp4
       start: 11.5
       end: 15.0
+    en:
+      video: ../../../captures/goldilocks/en/07-goldilocks-100-warp.mp4
+      start: 11.0
+      end: 14.5
   caption:
     ko: '다음은 프록시마 b
 
       4.24광년'
+    en: 'Next stop: Proxima b
+
+      4.24 light-years'
   pos: top
   caption_style:
     plate: true
@@ -130,15 +177,22 @@ scenes:
     ko:
       image: ../../../captures/goldilocks/shots/21-new-ending-galaxy.jpg
       move: zoom_out
+    en:
+      video: ../../../captures/goldilocks/en/14-new-ending-how-far.mp4
+      start: 6.0
+      end: 6.6
   pos_y: 1000
   caption_style:
     plate: true
   caption:
     ko: '골디락스: 행성 정복'
+    en: GOLDILOCKS
   sub:
     ko: 얼어붙은 지구에서 은하 끝까지
+    en: From frozen Earth to the edge of the galaxy
   cta:
     ko: Google Play  골디락스
+    en: Google Play  GOLDILOCKS
   hide_brand: true
   sfx:
   - ding
@@ -146,9 +200,14 @@ upload:
   youtube:
     title:
       ko: '골디락스: 행성 정복 — 공식 트레일러'
+      en: GOLDILOCKS — Official Trailer
     text:
       ko: '얼어붙은 지구를 탭해서 생명의 행성으로 ''골디락스''
 
         Google Play에서 받기 👉 {link}'
+      en: 'Tap frozen Earth back into a living planet. ''GOLDILOCKS''
+
+        Get it on Google Play 👉 {link}'
     tags:
       ko: '#골디락스 #행성 #방치형 #안드로이드게임'
+      en: '#GOLDILOCKS #planet #idlegame #AndroidGame'
