@@ -1,6 +1,6 @@
 # 게임 트레일러 유튜브 목록 (ASO용)
 
-채널: INDANG (미경 계정) · 갱신 2026-12-18
+채널: INDANG (미경 계정) · 갱신 2026-12-19
 
 Play 콘솔 → 기본 스토어 등록정보(언어별) → **동영상** 칸에 아래 링크를 넣으면 됩니다. 가로(1920×1080) 영상이라 Play 프로모션 동영상 규격에 맞습니다.
 공개 = 출시된 앱, 일부 공개 = 아직 스토어 미공개 앱(링크로만 시청, ASO 등록은 가능).
@@ -12,17 +12,17 @@ Play 콘솔 → 기본 스토어 등록정보(언어별) → **동영상** 칸�
 | 벨키퍼 (Steam) | en | https://youtu.be/HsFg6395QfQ | 일부 공개 | `bellkeeper/en/trailer/bk-trailer.en.mp4` |
 | 내가 총사령관 | ko | https://youtu.be/HNnH_9h66IU | 일부 공개 | `commander/ko/trailer/cm-trailer.ko.mp4` |
 | 내가 총사령관 | en | https://youtu.be/N9PgwzRg4YY | 일부 공개 | `commander/en/trailer/cm-trailer.en.mp4` |
-| 내가 총사령관 | ja | ⏳ 업로드 대기 (일일 한도) | 일부 공개 | `commander/ja/trailer/cm-trailer.ja.mp4` |
-| 엔드리스 엣지 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `endless-edge/ko/trailer/ee-trailer-landscape.ko.mp4` |
+| 내가 총사령관 | ja | https://youtu.be/EcspJnO9Sbs | 일부 공개 | `commander/ja/trailer/cm-trailer.ja.mp4` |
+| 엔드리스 엣지 | ko | https://youtu.be/hZR1bSya9y0 | 공개 | `endless-edge/ko/trailer/ee-trailer-landscape.ko.mp4` |
 | 엔드리스 엣지 | en | https://youtu.be/CZNSBkJWh2U | 공개 | `endless-edge/en/trailer/ee-trailer-landscape.en.mp4` |
-| 신과 통계 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `god-statistics/ko/trailer/gs-trailer-landscape.ko.mp4` |
-| 신과 통계 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `god-statistics/en/trailer/gs-trailer-landscape.en.mp4` |
-| 신과 통계 | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `god-statistics/ja/trailer/gs-trailer-landscape.ja.mp4` |
-| 골디락스 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `goldilocks/ko/trailer/gl-trailer-landscape.ko.mp4` |
-| 골디락스 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `goldilocks/en/trailer/gl-trailer-landscape.en.mp4` |
-| 귀문 | ko | ⏳ 업로드 대기 (일일 한도) | 일부 공개 | `gwimun/ko/trailer/gw-trailer.ko.mp4` |
-| 귀문 | en | ⏳ 업로드 대기 (일일 한도) | 일부 공개 | `gwimun/en/trailer/gw-trailer.en.mp4` |
-| 묵검 (v2 업데이트) | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `mukgeom-v2/ko/trailer/mk-trailer-v2-landscape.ko.mp4` |
+| 신과 통계 | ko | https://youtu.be/OxBliVkmmxU | 공개 | `god-statistics/ko/trailer/gs-trailer-landscape.ko.mp4` |
+| 신과 통계 | en | https://youtu.be/6cf-FhbY9JI | 공개 | `god-statistics/en/trailer/gs-trailer-landscape.en.mp4` |
+| 신과 통계 | ja | https://youtu.be/2jnXPI-309A | 공개 | `god-statistics/ja/trailer/gs-trailer-landscape.ja.mp4` |
+| 골디락스 | ko | https://youtu.be/xrrLyj2ZtrU | 공개 | `goldilocks/ko/trailer/gl-trailer-landscape.ko.mp4` |
+| 골디락스 | en | https://youtu.be/VmkZvCBwEyU | 공개 | `goldilocks/en/trailer/gl-trailer-landscape.en.mp4` |
+| 귀문 | ko | https://youtu.be/zxq3P_DrYtM | 일부 공개 | `gwimun/ko/trailer/gw-trailer.ko.mp4` |
+| 귀문 | en | https://youtu.be/urBb6GljBPU | 일부 공개 | `gwimun/en/trailer/gw-trailer.en.mp4` |
+| 묵검 (v2 업데이트) | ko | https://youtu.be/Rezc-On6RqI | 공개 | `mukgeom-v2/ko/trailer/mk-trailer-v2-landscape.ko.mp4` |
 | 묵검 (v2 업데이트) | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `mukgeom-v2/en/trailer/mk-trailer-v2-landscape.en.mp4` |
 | 묵검 (v2 업데이트) | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `mukgeom-v2/ja/trailer/mk-trailer-v2-landscape.ja.mp4` |
 | 뉴메론 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `numeron/ko/trailer/nm-trailer-landscape.ko.mp4` |
