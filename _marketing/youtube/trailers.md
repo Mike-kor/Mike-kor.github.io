@@ -1,6 +1,6 @@
 # 게임 트레일러 유튜브 목록 (ASO용)
 
-채널: INDANG (미경 계정) · 갱신 2026-12-19
+채널: INDANG (미경 계정) · 갱신 2026-12-20
 
 Play 콘솔 → 기본 스토어 등록정보(언어별) → **동영상** 칸에 아래 링크를 넣으면 됩니다. 가로(1920×1080) 영상이라 Play 프로모션 동영상 규격에 맞습니다.
 공개 = 출시된 앱, 일부 공개 = 아직 스토어 미공개 앱(링크로만 시청, ASO 등록은 가능).
@@ -23,16 +23,16 @@ Play 콘솔 → 기본 스토어 등록정보(언어별) → **동영상** 칸�
 | 귀문 | ko | https://youtu.be/zxq3P_DrYtM | 일부 공개 | `gwimun/ko/trailer/gw-trailer.ko.mp4` |
 | 귀문 | en | https://youtu.be/urBb6GljBPU | 일부 공개 | `gwimun/en/trailer/gw-trailer.en.mp4` |
 | 묵검 (v2 업데이트) | ko | https://youtu.be/Rezc-On6RqI | 공개 | `mukgeom-v2/ko/trailer/mk-trailer-v2-landscape.ko.mp4` |
-| 묵검 (v2 업데이트) | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `mukgeom-v2/en/trailer/mk-trailer-v2-landscape.en.mp4` |
-| 묵검 (v2 업데이트) | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `mukgeom-v2/ja/trailer/mk-trailer-v2-landscape.ja.mp4` |
-| 뉴메론 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `numeron/ko/trailer/nm-trailer-landscape.ko.mp4` |
-| 뉴메론 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `numeron/en/trailer/nm-trailer-landscape.en.mp4` |
-| 뉴메론 | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `numeron/ja/trailer/nm-trailer-landscape.ja.mp4` |
-| 퇴사 좀 시켜줘! | ko | ⏳ 업로드 대기 (일일 한도) | 일부 공개 | `quitverse/ko/trailer/qv-trailer-landscape.ko.mp4` |
-| 퇴사 좀 시켜줘! | en | ⏳ 업로드 대기 (일일 한도) | 일부 공개 | `quitverse/en/trailer/qv-trailer-landscape.en.mp4` |
-| 슈터 서바이벌 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `shooter-survival/ko/trailer/ss-trailer-landscape.ko.mp4` |
-| 슈터 서바이벌 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `shooter-survival/en/trailer/ss-trailer-landscape.en.mp4` |
-| 슈터 서바이벌 | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `shooter-survival/ja/trailer/ss-trailer-landscape.ja.mp4` |
+| 묵검 (v2 업데이트) | en | https://youtu.be/DBL57_phLA4 | 공개 | `mukgeom-v2/en/trailer/mk-trailer-v2-landscape.en.mp4` |
+| 묵검 (v2 업데이트) | ja | https://youtu.be/UvTxxoV-H04 | 공개 | `mukgeom-v2/ja/trailer/mk-trailer-v2-landscape.ja.mp4` |
+| 뉴메론 | ko | https://youtu.be/E3TDVLq8USA | 공개 | `numeron/ko/trailer/nm-trailer-landscape.ko.mp4` |
+| 뉴메론 | en | https://youtu.be/tx0z4NhVnkg | 공개 | `numeron/en/trailer/nm-trailer-landscape.en.mp4` |
+| 뉴메론 | ja | https://youtu.be/B3hipxEVwEE | 공개 | `numeron/ja/trailer/nm-trailer-landscape.ja.mp4` |
+| 퇴사 좀 시켜줘! | ko | https://youtu.be/-ZPzuQZvvcE | 일부 공개 | `quitverse/ko/trailer/qv-trailer-landscape.ko.mp4` |
+| 퇴사 좀 시켜줘! | en | https://youtu.be/Q0wbFizAUIY | 일부 공개 | `quitverse/en/trailer/qv-trailer-landscape.en.mp4` |
+| 슈터 서바이벌 | ko | https://youtu.be/ObUk1Pog9ms | 공개 | `shooter-survival/ko/trailer/ss-trailer-landscape.ko.mp4` |
+| 슈터 서바이벌 | en | https://youtu.be/fsETWR6mbrs | 공개 | `shooter-survival/en/trailer/ss-trailer-landscape.en.mp4` |
+| 슈터 서바이벌 | ja | https://youtu.be/-YEgNgHQA5M | 공개 | `shooter-survival/ja/trailer/ss-trailer-landscape.ja.mp4` |
 | 눈덩이 대재앙 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `snowball-apocalypse/ko/trailer/sb-trailer-landscape.ko.mp4` |
 | 눈덩이 대재앙 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `snowball-apocalypse/en/trailer/sb-trailer-landscape.en.mp4` |
 | 눈덩이 대재앙 | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `snowball-apocalypse/ja/trailer/sb-trailer-landscape.ja.mp4` |
