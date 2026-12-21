@@ -1,6 +1,6 @@
 # 게임 트레일러 유튜브 목록 (ASO용)
 
-채널: INDANG (미경 계정) · 갱신 2026-12-20
+채널: INDANG (미경 계정) · 갱신 2026-12-21 · 35편 업로드 완료
 
 Play 콘솔 → 기본 스토어 등록정보(언어별) → **동영상** 칸에 아래 링크를 넣으면 됩니다. 가로(1920×1080) 영상이라 Play 프로모션 동영상 규격에 맞습니다.
 공개 = 출시된 앱, 일부 공개 = 아직 스토어 미공개 앱(링크로만 시청, ASO 등록은 가능).
@@ -33,15 +33,15 @@ Play 콘솔 → 기본 스토어 등록정보(언어별) → **동영상** 칸�
 | 슈터 서바이벌 | ko | https://youtu.be/ObUk1Pog9ms | 공개 | `shooter-survival/ko/trailer/ss-trailer-landscape.ko.mp4` |
 | 슈터 서바이벌 | en | https://youtu.be/fsETWR6mbrs | 공개 | `shooter-survival/en/trailer/ss-trailer-landscape.en.mp4` |
 | 슈터 서바이벌 | ja | https://youtu.be/-YEgNgHQA5M | 공개 | `shooter-survival/ja/trailer/ss-trailer-landscape.ja.mp4` |
-| 눈덩이 대재앙 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `snowball-apocalypse/ko/trailer/sb-trailer-landscape.ko.mp4` |
-| 눈덩이 대재앙 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `snowball-apocalypse/en/trailer/sb-trailer-landscape.en.mp4` |
-| 눈덩이 대재앙 | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `snowball-apocalypse/ja/trailer/sb-trailer-landscape.ja.mp4` |
-| 말랑펫 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `tail-pivot/ko/trailer/tp-trailer-landscape.ko.mp4` |
-| 말랑펫 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `tail-pivot/en/trailer/tp-trailer-landscape.en.mp4` |
-| 말랑펫 | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `tail-pivot/ja/trailer/tp-trailer-landscape.ja.mp4` |
-| 귀환의 서 | ko | ⏳ 업로드 대기 (일일 한도) | 공개 | `tome-of-return/ko/trailer/tr-trailer-landscape.ko.mp4` |
-| 귀환의 서 | en | ⏳ 업로드 대기 (일일 한도) | 공개 | `tome-of-return/en/trailer/tr-trailer-landscape.en.mp4` |
-| 귀환의 서 | ja | ⏳ 업로드 대기 (일일 한도) | 공개 | `tome-of-return/ja/trailer/tr-trailer-landscape.ja.mp4` |
+| 눈덩이 대재앙 | ko | https://youtu.be/vHZdqWNM6Rw | 공개 | `snowball-apocalypse/ko/trailer/sb-trailer-landscape.ko.mp4` |
+| 눈덩이 대재앙 | en | https://youtu.be/fay-Z3Ozu-E | 공개 | `snowball-apocalypse/en/trailer/sb-trailer-landscape.en.mp4` |
+| 눈덩이 대재앙 | ja | https://youtu.be/yBHsCpim008 | 공개 | `snowball-apocalypse/ja/trailer/sb-trailer-landscape.ja.mp4` |
+| 말랑펫 | ko | https://youtu.be/E8TdR4gfVcs | 공개 | `tail-pivot/ko/trailer/tp-trailer-landscape.ko.mp4` |
+| 말랑펫 | en | https://youtu.be/r6aCEpVT-wE | 공개 | `tail-pivot/en/trailer/tp-trailer-landscape.en.mp4` |
+| 말랑펫 | ja | https://youtu.be/sKnv8KCPvaw | 공개 | `tail-pivot/ja/trailer/tp-trailer-landscape.ja.mp4` |
+| 귀환의 서 | ko | https://youtu.be/Ow39h1xOuSY | 공개 | `tome-of-return/ko/trailer/tr-trailer-landscape.ko.mp4` |
+| 귀환의 서 | en | https://youtu.be/OhyxvNEgWDM | 공개 | `tome-of-return/en/trailer/tr-trailer-landscape.en.mp4` |
+| 귀환의 서 | ja | https://youtu.be/TQBcthHkdlg | 공개 | `tome-of-return/ja/trailer/tr-trailer-landscape.ja.mp4` |
 
 ## 이미 있던 영상 (다시 올리지 않음)
 
@@ -57,4 +57,6 @@ Play 콘솔 → 기본 스토어 등록정보(언어별) → **동영상** 칸�
 - 세로 트레일러(`*-vertical.*.mp4`)는 같은 내용이라 중복을 피하려고 올리지 않았습니다.
 - 지구를 떠나지 마는 세로 영상만 있어 Play 동영상 칸에는 맞지 않습니다(가로판이 필요).
 - 내가 총사령관 설명의 크레딧은 'CC BY 4.0 / CC BY 3.0' 요약만 들어가 있습니다. 게임 `data/credits.json`의 저작자 이름으로 바꿔야 합니다.
+- 채널에 남은 초안 2개('cm trailer ja' 업로드 실패분, '내가 총사령관: 한 수로 전세를 뒤집는 턴제 전략' 옛 초안)는 지우지 않고 두었습니다. 필요 없으면 스튜디오에서 삭제하시면 됩니다.
+- 말랑펫 트레일러 3편은 유아용 앱이라 '아동용'으로 설정했습니다.
 - 업로드 대기열 데이터: `trailer-upload-queue.json` (제목·설명·공개 상태).
