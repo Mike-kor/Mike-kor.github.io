@@ -112,7 +112,7 @@
     let visible = 0;
     cards.forEach((card) => {
       const platforms = card.dataset.platform.split(/\s+/);
-      const platformMatch = currentFilter === "all" || (currentFilter === "preparing" ? card.dataset.stage === "preparing" : platforms.includes(currentFilter));
+      const platformMatch = currentFilter === "all" || (currentFilter === "preparing" ? ["preparing", "testing"].includes(card.dataset.stage) : platforms.includes(currentFilter));
       const text = `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase("ko");
       const textMatch = !query || text.includes(query);
       const show = platformMatch && textMatch;
@@ -141,7 +141,7 @@
   search.addEventListener("input", applyFilters);
   document.querySelectorAll("[data-count]").forEach((count) => {
     const filter = count.dataset.count;
-    count.textContent = cards.filter((card) => filter === "all" || (filter === "preparing" ? card.dataset.stage === "preparing" : card.dataset.platform.split(/\s+/).includes(filter))).length;
+    count.textContent = cards.filter((card) => filter === "all" || (filter === "preparing" ? ["preparing", "testing"].includes(card.dataset.stage) : card.dataset.platform.split(/\s+/).includes(filter))).length;
   });
   document.querySelectorAll("[data-metric]").forEach((metric) => {
     metric.textContent = String((metric.dataset.metric === "all" ? cards.length : cards.filter((card) => card.dataset.platform.split(/\s+/).includes(metric.dataset.metric)).length)).padStart(2, "0");
