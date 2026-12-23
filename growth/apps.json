@@ -313,16 +313,16 @@
     "slug": "technoking",
     "name": "로켓킹: Billy Boom",
     "short": "ROCKET KING",
-    "stage": "Google Play · 비공개 테스트",
+    "stage": "Google Play · 출시",
     "platform": "android",
     "art": "/assets/promotions/technoking-banner.svg",
     "hook": "로켓킹: Billy Boom을 만나보세요.",
-    "audience": "로켓킹 신작을 먼저 확인하고 싶은 플레이어",
-    "description": "로켓킹: Billy Boom은 인당소프트의 모바일 게임입니다. 현재 Google Play 비공개 테스트 중으로 참여 자격이 필요할 수 있습니다.",
-    "loop": "테스터 계정으로 Google Play에서 참여 가능 여부를 확인하세요.",
+    "audience": "우주 개척과 로그라이트 게임을 좋아하는 플레이어",
+    "description": "로켓킹: Billy Boom은 인당소프트의 모바일 게임입니다. 가상의 억만장자 빌리 붐이 되어 여러 선택을 거듭하며 화성 정착에 도전하세요.",
+    "loop": "Google Play에서 게임을 설치하고 빌리 붐의 모험을 시작하세요.",
     "facts": [
       "Android 모바일 게임",
-      "Google Play 비공개 테스트 진행 중"
+      "Google Play 정식 출시"
     ],
     "keywords": [
       "로켓킹",

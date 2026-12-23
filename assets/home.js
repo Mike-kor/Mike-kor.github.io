@@ -105,20 +105,31 @@
   const search = document.getElementById("project-search");
   const status = document.getElementById("filter-status");
   const emptyState = document.getElementById("empty-state");
+  const groups = [...document.querySelectorAll("[data-portfolio-group]")];
   let currentFilter = "all";
+
+  function matchesFilter(card, filter) {
+    const platforms = card.dataset.platform.split(/\s+/);
+    const pending = ["preparing", "testing"].includes(card.dataset.stage);
+    if (filter === "all") return true;
+    if (filter === "preparing") return pending;
+    if (filter === "released") return !pending;
+    if (filter === "released-android") return !pending && platforms.includes("android");
+    return platforms.includes(filter);
+  }
 
   function applyFilters() {
     const query = search.value.trim().toLocaleLowerCase("ko");
     let visible = 0;
     cards.forEach((card) => {
-      const platforms = card.dataset.platform.split(/\s+/);
-      const platformMatch = currentFilter === "all" || (currentFilter === "preparing" ? ["preparing", "testing"].includes(card.dataset.stage) : platforms.includes(currentFilter));
+      const platformMatch = matchesFilter(card, currentFilter);
       const text = `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase("ko");
       const textMatch = !query || text.includes(query);
       const show = platformMatch && textMatch;
       card.hidden = !show;
       if (show) visible += 1;
     });
+    groups.forEach((group) => { group.hidden = ![...group.querySelectorAll(".project-card")].some((card) => !card.hidden); });
     emptyState.hidden = visible > 0;
     status.textContent = query ? `검색 결과 ${visible}개 표시` : `프로젝트 ${visible}개 표시`;
   }
@@ -141,10 +152,10 @@
   search.addEventListener("input", applyFilters);
   document.querySelectorAll("[data-count]").forEach((count) => {
     const filter = count.dataset.count;
-    count.textContent = cards.filter((card) => filter === "all" || (filter === "preparing" ? ["preparing", "testing"].includes(card.dataset.stage) : card.dataset.platform.split(/\s+/).includes(filter))).length;
+    count.textContent = cards.filter((card) => matchesFilter(card, filter)).length;
   });
   document.querySelectorAll("[data-metric]").forEach((metric) => {
-    metric.textContent = String((metric.dataset.metric === "all" ? cards.length : cards.filter((card) => card.dataset.platform.split(/\s+/).includes(metric.dataset.metric)).length)).padStart(2, "0");
+    metric.textContent = String(cards.filter((card) => matchesFilter(card, metric.dataset.metric)).length).padStart(2, "0");
   });
 
   const header = document.querySelector(".header");
