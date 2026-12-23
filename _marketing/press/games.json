@@ -1,5 +1,276 @@
 [
  {
+  "slug": "numeron",
+  "name": "뉴메론 (NUMERON)",
+  "en": "NUMERON",
+  "genre": "PUZZLE · SURVIVAL",
+  "desc": "숫자 노드를 이어 목표식을 완성하고 코어를 지켜 별을 정복하는 우주 생존 퍼즐.",
+  "package": "com.mikekor.numeron",
+  "kit": "numeron",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "E3TDVLq8USA",
+   "en": "tx0z4NhVnkg",
+   "ja": "B3hipxEVwEE"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "numeron"
+ },
+ {
+  "slug": "shooter-survival",
+  "name": "슈터서바이벌",
+  "en": "SHOOTER SURVIVAL",
+  "genre": "ACTION · SURVIVAL",
+  "desc": "자동 조준과 무기 진화로 네온 전장을 돌파하세요. 스테이지와 보스, 끝없는 생존 모드.",
+  "package": "com.shootersurvival.app",
+  "kit": "shooter-survival",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "ObUk1Pog9ms",
+   "en": "fsETWR6mbrs",
+   "ja": "-YEgNgHQA5M"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "shooter-survival"
+ },
+ {
+  "slug": "goldilocks",
+  "name": "GOLDILOCKS: Planet Conquest",
+  "en": "GOLDILOCKS",
+  "genre": "SPACE · STRATEGY",
+  "desc": "낯선 행성을 테라포밍하고, 방어선을 세워 은하의 새 보금자리를 확장하세요.",
+  "package": "com.indangsoft.goldilocks",
+  "kit": "goldilocks",
+  "langs": [
+   "ko",
+   "en"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "xrrLyj2ZtrU",
+   "en": "VmkZvCBwEyU"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "goldilocks"
+ },
+ {
+  "slug": "tome-of-return",
+  "name": "귀환의 서",
+  "en": "TOME OF RETURN",
+  "genre": "FANTASY · VERTICAL RPG",
+  "desc": "기사·마법사·요정을 키워 사냥터를 탐험하고, 전리품 판매와 장비 강화로 더 위험한 지역에 도전하세요.",
+  "package": "com.vectormud.afterglow",
+  "kit": "tome-of-return",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "Ow39h1xOuSY",
+   "en": "OhyxvNEgWDM",
+   "ja": "TQBcthHkdlg"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "tome-of-return"
+ },
+ {
+  "slug": "snowball-apocalypse",
+  "name": "눈덩이 대재앙",
+  "en": "SNOWBALL APOCALYPSE",
+  "genre": "PHYSICS · DESTRUCTION",
+  "desc": "눈을 모아 눈덩이를 키우고 나무와 건물을 부수세요. 연구소에서 업그레이드해 더 큰 파괴에 도전합니다.",
+  "package": "com.indangsoft.drawsnowball",
+  "kit": "snowball-apocalypse",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "vHZdqWNM6Rw",
+   "en": "fay-Z3Ozu-E",
+   "ja": "yBHsCpim008"
+  },
+  "vertical": false,
+  "stage": "live"
+ },
+ {
+  "slug": "mukgeom",
+  "name": "묵검: 천마의 길",
+  "en": "MUKGEOM",
+  "genre": "WUXIA · RPG",
+  "desc": "검 속의 혼 묵혼과 함께 사냥터를 누비는 세로형 무협 RPG. 전투와 장비 성장을 이어 천마의 길을 개척합니다.",
+  "package": "com.indangsoft.chunma",
+  "kit": "mukgeom-v2",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "Rezc-On6RqI",
+   "en": "DBL57_phLA4",
+   "ja": "UvTxxoV-H04"
+  },
+  "vertical": false,
+  "stage": "live"
+ },
+ {
+  "slug": "isekai-idol",
+  "name": "이세계 아이돌 키우기",
+  "en": "ISEKAI IDOL",
+  "genre": "IDLE · IDOL RPG",
+  "desc": "아이돌을 키우고 스케줄과 무대를 운영하세요. 장비·코디를 성장시키고 몬스터와 보스에 맞섭니다.",
+  "package": "com.isekaiidol.app",
+  "kit": "",
+  "langs": [],
+  "shots": "screenshots",
+  "youtube": {},
+  "vertical": false,
+  "stage": "live",
+  "art": "/assets/promotions/isekai-idol-banner.webp",
+  "artSize": "1024x500"
+ },
+ {
+  "slug": "apt-market",
+  "name": "집값의 신: 한 달만 더",
+  "en": "APT MARKET",
+  "genre": "ECONOMY · SIMULATION",
+  "desc": "도시별 매물과 호재·악재를 살펴 투자하세요. 임대 수익·세금·매매 차익을 따져 자산 목표에 도전하는 부동산 시뮬레이션.",
+  "package": "com.indangsoft.aptmarket",
+  "kit": "apt-market",
+  "langs": [
+   "ko"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "qs-HR0IcnCI"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "apt-market"
+ },
+ {
+  "slug": "quitverse",
+  "name": "퇴사 좀 시켜줘! QUITVERSE",
+  "en": "QUITVERSE",
+  "genre": "IDLE · ECONOMY",
+  "desc": "퇴사하려던 사장이 우주를 인수했다! 자동 구매와 다섯 가지 미니게임으로 회사를 은하계까지 키우세요.",
+  "package": "com.indangsoft.quitverse",
+  "kit": "quitverse",
+  "langs": [
+   "ko",
+   "en"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "-ZPzuQZvvcE",
+   "en": "Q0wbFizAUIY"
+  },
+  "vertical": false,
+  "stage": "live"
+ },
+ {
+  "slug": "god-statistics",
+  "name": "신과 통계",
+  "en": "GOD & STATISTICS",
+  "genre": "SAJU · SHINJEOM",
+  "desc": "만세력으로 사주를 풀고 신당에서 오방기·엽전·산통 의식을 체험하세요. 두 결과를 비교하고 풀이서를 PDF로 저장합니다.",
+  "package": "com.indangsoft.godstatistics",
+  "kit": "god-statistics",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "OxBliVkmmxU",
+   "en": "6cf-FhbY9JI",
+   "ja": "2jnXPI-309A"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "god-statistics",
+  "icon": "/assets/app-icons/god-statistics-console-reference.png"
+ },
+ {
+  "slug": "tail-pivot",
+  "name": "꼬옥펫",
+  "en": "TAIL PIVOT",
+  "genre": "COZY · PET COLLECTION",
+  "desc": "수채화풍 펫 친구들과 함께 일하고 모험하며, 포근한 집을 꾸미는 힐링 육성 게임.",
+  "package": "com.mikekor.tailpivot",
+  "kit": "tail-pivot",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "E8TdR4gfVcs",
+   "en": "r6aCEpVT-wE",
+   "ja": "sKnv8KCPvaw"
+  },
+  "vertical": false,
+  "stage": "live"
+ },
+ {
+  "slug": "technoking",
+  "name": "로켓킹",
+  "en": "Billy Boom",
+  "genre": "ANDROID GAME",
+  "desc": "가상의 억만장자 빌리 붐과 함께 선택을 거듭하며 화성 정착에 도전하는 로그라이트.",
+  "package": "com.mikekor.technoking",
+  "kit": "",
+  "langs": [],
+  "shots": "screenshots",
+  "youtube": {},
+  "vertical": false,
+  "stage": "live",
+  "art": "/assets/promotions/technoking-banner.svg",
+  "artSize": "SVG"
+ },
+ {
+  "slug": "endless-edge",
+  "name": "엔드리스엣지",
+  "en": "Endless Edge: Action RPG Games",
+  "genre": "DARK FANTASY · SWIPE DUEL",
+  "desc": "어두운 요새에서 공격을 읽고 스와이프·패링·회피로 맞서는 1대1 검투 액션. 쓰러진 전사의 다음 혈통이 장비와 힘을 이어갑니다.",
+  "package": "com.mikekor.endlessedge",
+  "kit": "endless-edge",
+  "langs": [
+   "ko",
+   "en"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "hZR1bSya9y0",
+   "en": "CZNSBkJWh2U"
+  },
+  "vertical": false,
+  "stage": "live"
+ },
+ {
   "slug": "commander",
   "name": "내가 총사령관",
   "en": "I Am the Commander: Hex War",
@@ -19,7 +290,8 @@
    "ja": "EcspJnO9Sbs"
   },
   "vertical": false,
-  "note": "크레딧: 3D 유닛 모델 CC BY 4.0, 효과음 일부 CC BY 3.0 (게임 내 credits 문구 표기)"
+  "note": "크레딧: 3D 유닛 모델 CC BY 4.0, 효과음 일부 CC BY 3.0 (게임 내 credits 문구 표기)",
+  "stage": "upcoming"
  },
  {
   "slug": "gwimun",
@@ -38,7 +310,8 @@
    "ko": "zxq3P_DrYtM",
    "en": "urBb6GljBPU"
   },
-  "vertical": false
+  "vertical": false,
+  "stage": "upcoming"
  },
  {
   "slug": "dont-leave-earth",
@@ -60,7 +333,8 @@
    "ja": "dVHNEmu79tk"
   },
   "vertical": true,
-  "note": "이용등급: 성인(강한 유혈 표현). 트레일러는 세로형(쇼츠)입니다."
+  "note": "이용등급: 성인(강한 유혈 표현). 트레일러는 세로형(쇼츠)입니다.",
+  "stage": "upcoming"
  },
  {
   "slug": "bellkeeper",
@@ -79,7 +353,8 @@
    "ko": "73-4pAm7DGo",
    "en": "HsFg6395QfQ"
   },
-  "vertical": false
+  "vertical": false,
+  "stage": "upcoming"
  },
  {
   "slug": "one-more-day",
@@ -89,7 +364,8 @@
   "desc": "딸에게 남은 10분. 악마와 계약한 아빠가 적을 베어 시간을 벌어주는 도트 횡스크롤 액션.",
   "package": "com.indangsoft.onemoreday",
   "langs": [],
-  "youtube": {}
+  "youtube": {},
+  "stage": "upcoming"
  },
  {
   "slug": "fishwalk",
@@ -99,7 +375,8 @@
   "desc": "일상 공간을 낚시터로 바꾸고 다양한 물고기를 만나는 AR 낚시 게임.",
   "package": "com.indangsoft.sabangocean",
   "langs": [],
-  "youtube": {}
+  "youtube": {},
+  "stage": "upcoming"
  },
  {
   "slug": "color-hunter",
@@ -109,7 +386,8 @@
   "desc": "5초 동안 기억한 색을 주변에서 찾아 카메라로 찍는 색 찾기 대결.",
   "package": "com.indangsoft.colorhunter",
   "langs": [],
-  "youtube": {}
+  "youtube": {},
+  "stage": "upcoming"
  },
  {
   "slug": "swordwithin",
@@ -119,7 +397,8 @@
   "desc": "검을 뽑지 않고 쓰러진 아버지의 비밀을 좇아 경공과 무공으로 강호를 누비는 도트 무협 액션.",
   "package": "com.indangsoft.swordwithin",
   "langs": [],
-  "youtube": {}
+  "youtube": {},
+  "stage": "upcoming"
  },
  {
   "slug": "songattack",
@@ -129,6 +408,7 @@
   "desc": "악기 수리공이 음공을 익혀 오래전 비극을 일으킨 곡의 비밀을 추적하는 도트 무협 액션.",
   "package": "com.indangsoft.songattack",
   "langs": [],
-  "youtube": {}
+  "youtube": {},
+  "stage": "upcoming"
  }
 ]

@@ -1,5 +1,281 @@
 [
  {
+  "slug": "numeron",
+  "name": "뉴메론 (NUMERON)",
+  "en": "NUMERON",
+  "genre": "PUZZLE · SURVIVAL",
+  "desc": "숫자 노드를 이어 목표식을 완성하고 코어를 지켜 별을 정복하는 우주 생존 퍼즐.",
+  "icon": "/assets/app-icons/numeron.png",
+  "portfolio": "/assets/promotions/numeron-portfolio.webp",
+  "youtube": {
+   "ko": "E3TDVLq8USA",
+   "en": "tx0z4NhVnkg",
+   "ja": "B3hipxEVwEE"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.mikekor.numeron",
+  "vertical": false,
+  "banners": [
+   "/press/numeron/ko/thumbs/01-my-star.webp",
+   "/press/numeron/ko/thumbs/02-target.webp",
+   "/press/numeron/ko/thumbs/03-galaxy.webp",
+   "/press/numeron/ko/thumbs/04-endless.webp"
+  ]
+ },
+ {
+  "slug": "shooter-survival",
+  "name": "슈터서바이벌",
+  "en": "SHOOTER SURVIVAL",
+  "genre": "ACTION · SURVIVAL",
+  "desc": "자동 조준과 무기 진화로 네온 전장을 돌파하세요. 스테이지와 보스, 끝없는 생존 모드.",
+  "icon": "/assets/app-icons/shooter-survival.png",
+  "portfolio": "/assets/promotions/shooter-survival-portfolio.webp",
+  "youtube": {
+   "ko": "ObUk1Pog9ms",
+   "en": "fsETWR6mbrs",
+   "ja": "-YEgNgHQA5M"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.shootersurvival.app",
+  "vertical": false,
+  "banners": [
+   "/press/shooter-survival/ko/thumbs/01-swarm.webp",
+   "/press/shooter-survival/ko/thumbs/02-evolution.webp",
+   "/press/shooter-survival/ko/thumbs/03-final-boss.webp",
+   "/press/shooter-survival/ko/thumbs/04-100-stages.webp"
+  ]
+ },
+ {
+  "slug": "goldilocks",
+  "name": "GOLDILOCKS: Planet Conquest",
+  "en": "GOLDILOCKS",
+  "genre": "SPACE · STRATEGY",
+  "desc": "낯선 행성을 테라포밍하고, 방어선을 세워 은하의 새 보금자리를 확장하세요.",
+  "icon": "/assets/app-icons/goldilocks.png",
+  "portfolio": "/assets/promotions/goldilocks-portfolio.webp",
+  "youtube": {
+   "ko": "xrrLyj2ZtrU",
+   "en": "VmkZvCBwEyU"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.goldilocks",
+  "vertical": false,
+  "banners": [
+   "/press/goldilocks/ko/thumbs/01-frozen-to-green.webp",
+   "/press/goldilocks/ko/thumbs/02-last-human.webp",
+   "/press/goldilocks/ko/thumbs/03-real-science.webp",
+   "/press/goldilocks/ko/thumbs/04-solar-flare.webp"
+  ]
+ },
+ {
+  "slug": "tome-of-return",
+  "name": "귀환의 서",
+  "en": "TOME OF RETURN",
+  "genre": "FANTASY · VERTICAL RPG",
+  "desc": "기사·마법사·요정을 키워 사냥터를 탐험하고, 전리품 판매와 장비 강화로 더 위험한 지역에 도전하세요.",
+  "icon": "/assets/app-icons/tome-of-return.png",
+  "portfolio": "/assets/promotions/tome-of-return-portfolio.webp",
+  "youtube": {
+   "ko": "Ow39h1xOuSY",
+   "en": "OhyxvNEgWDM",
+   "ja": "TQBcthHkdlg"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.vectormud.afterglow",
+  "vertical": false,
+  "banners": [
+   "/press/tome-of-return/ko/thumbs/01-enchant.webp",
+   "/press/tome-of-return/ko/thumbs/02-golden.webp",
+   "/press/tome-of-return/ko/thumbs/03-classes.webp",
+   "/press/tome-of-return/ko/thumbs/04-voyage.webp"
+  ]
+ },
+ {
+  "slug": "snowball-apocalypse",
+  "name": "눈덩이 대재앙",
+  "en": "SNOWBALL APOCALYPSE",
+  "genre": "PHYSICS · DESTRUCTION",
+  "desc": "눈을 모아 눈덩이를 키우고 나무와 건물을 부수세요. 연구소에서 업그레이드해 더 큰 파괴에 도전합니다.",
+  "icon": "/assets/app-icons/snowball-apocalypse.png",
+  "portfolio": "/assets/promotions/snowball-apocalypse-portfolio.webp",
+  "youtube": {
+   "ko": "vHZdqWNM6Rw",
+   "en": "fay-Z3Ozu-E",
+   "ja": "yBHsCpim008"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.drawsnowball",
+  "vertical": false,
+  "banners": [
+   "/press/snowball-apocalypse/ko/thumbs/01-acorn-to-universe.webp",
+   "/press/snowball-apocalypse/ko/thumbs/02-boss-parade.webp",
+   "/press/snowball-apocalypse/ko/thumbs/03-mom-final-boss.webp",
+   "/press/snowball-apocalypse/ko/thumbs/04-endless-fever.webp"
+  ]
+ },
+ {
+  "slug": "mukgeom",
+  "name": "묵검: 천마의 길",
+  "en": "MUKGEOM",
+  "genre": "WUXIA · RPG",
+  "desc": "검 속의 혼 묵혼과 함께 사냥터를 누비는 세로형 무협 RPG. 전투와 장비 성장을 이어 천마의 길을 개척합니다.",
+  "icon": "/assets/app-icons/mukgeom.png",
+  "portfolio": "/assets/promotions/mukgeom-portfolio.webp",
+  "youtube": {
+   "ko": "Rezc-On6RqI",
+   "en": "DBL57_phLA4",
+   "ja": "UvTxxoV-H04"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.chunma",
+  "vertical": false,
+  "banners": [
+   "/press/mukgeom/ko/thumbs/01-wuxia-craving.webp",
+   "/press/mukgeom/ko/thumbs/02-black-wind-cave.webp",
+   "/press/mukgeom/ko/thumbs/03-refine-gamble.webp",
+   "/press/mukgeom/ko/thumbs/04-heroes-redrawn.webp"
+  ]
+ },
+ {
+  "slug": "isekai-idol",
+  "name": "이세계 아이돌 키우기",
+  "en": "ISEKAI IDOL",
+  "genre": "IDLE · IDOL RPG",
+  "desc": "아이돌을 키우고 스케줄과 무대를 운영하세요. 장비·코디를 성장시키고 몬스터와 보스에 맞섭니다.",
+  "icon": "/assets/app-icons/isekai-idol.png",
+  "portfolio": "/assets/promotions/isekai-idol-banner.webp",
+  "youtube": {},
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.isekaiidol.app",
+  "vertical": false,
+  "banners": []
+ },
+ {
+  "slug": "apt-market",
+  "name": "집값의 신: 한 달만 더",
+  "en": "APT MARKET",
+  "genre": "ECONOMY · SIMULATION",
+  "desc": "도시별 매물과 호재·악재를 살펴 투자하세요. 임대 수익·세금·매매 차익을 따져 자산 목표에 도전하는 부동산 시뮬레이션.",
+  "icon": "/assets/app-icons/apt-market.png",
+  "portfolio": "/assets/promotions/apt-market-portfolio.webp",
+  "youtube": {
+   "ko": "qs-HR0IcnCI"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.aptmarket",
+  "vertical": false,
+  "banners": [
+   "/press/apt-market/ko/thumbs/01-grandpa-ghost.webp",
+   "/press/apt-market/ko/thumbs/02-flip.webp",
+   "/press/apt-market/ko/thumbs/03-news.webp",
+   "/press/apt-market/ko/thumbs/04-100-cities.webp"
+  ]
+ },
+ {
+  "slug": "quitverse",
+  "name": "퇴사 좀 시켜줘! QUITVERSE",
+  "en": "QUITVERSE",
+  "genre": "IDLE · ECONOMY",
+  "desc": "퇴사하려던 사장이 우주를 인수했다! 자동 구매와 다섯 가지 미니게임으로 회사를 은하계까지 키우세요.",
+  "icon": "/assets/app-icons/quitverse.png",
+  "portfolio": "/assets/promotions/quitverse-portfolio.webp",
+  "youtube": {
+   "ko": "-ZPzuQZvvcE",
+   "en": "Q0wbFizAUIY"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.quitverse",
+  "vertical": false,
+  "banners": [
+   "/press/quitverse/ko/thumbs/01-denied.webp",
+   "/press/quitverse/ko/thumbs/02-gag-cards.webp",
+   "/press/quitverse/ko/thumbs/03-events.webp",
+   "/press/quitverse/ko/thumbs/04-approved.webp"
+  ]
+ },
+ {
+  "slug": "god-statistics",
+  "name": "신과 통계",
+  "en": "GOD & STATISTICS",
+  "genre": "SAJU · SHINJEOM",
+  "desc": "만세력으로 사주를 풀고 신당에서 오방기·엽전·산통 의식을 체험하세요. 두 결과를 비교하고 풀이서를 PDF로 저장합니다.",
+  "icon": "/assets/app-icons/god-statistics-console-reference.png",
+  "portfolio": "/assets/promotions/god-statistics-portfolio.webp",
+  "youtube": {
+   "ko": "OxBliVkmmxU",
+   "en": "6cf-FhbY9JI",
+   "ja": "2jnXPI-309A"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics",
+  "vertical": false,
+  "banners": [
+   "/press/god-statistics/ko/thumbs/01-grandpa-vs-mudang.webp",
+   "/press/god-statistics/ko/thumbs/02-hot-sun.webp",
+   "/press/god-statistics/ko/thumbs/03-shrine.webp",
+   "/press/god-statistics/ko/thumbs/04-battle.webp"
+  ]
+ },
+ {
+  "slug": "tail-pivot",
+  "name": "꼬옥펫",
+  "en": "TAIL PIVOT",
+  "genre": "COZY · PET COLLECTION",
+  "desc": "수채화풍 펫 친구들과 함께 일하고 모험하며, 포근한 집을 꾸미는 힐링 육성 게임.",
+  "icon": "/assets/app-icons/tail-pivot.png",
+  "portfolio": "/assets/promotions/tail-pivot-portfolio.webp",
+  "youtube": {
+   "ko": "E8TdR4gfVcs",
+   "en": "r6aCEpVT-wE",
+   "ja": "sKnv8KCPvaw"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.mikekor.tailpivot",
+  "vertical": false,
+  "banners": [
+   "/press/tail-pivot/ko/thumbs/01-picture-book.webp",
+   "/press/tail-pivot/ko/thumbs/02-star-rain.webp",
+   "/press/tail-pivot/ko/thumbs/03-constellations.webp",
+   "/press/tail-pivot/ko/thumbs/04-dress-up.webp"
+  ]
+ },
+ {
+  "slug": "technoking",
+  "name": "로켓킹",
+  "en": "Billy Boom",
+  "genre": "ANDROID GAME",
+  "desc": "가상의 억만장자 빌리 붐과 함께 선택을 거듭하며 화성 정착에 도전하는 로그라이트.",
+  "icon": "",
+  "portfolio": "/assets/promotions/technoking-banner.svg",
+  "youtube": {},
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.mikekor.technoking",
+  "vertical": false,
+  "banners": []
+ },
+ {
+  "slug": "endless-edge",
+  "name": "엔드리스엣지",
+  "en": "Endless Edge: Action RPG Games",
+  "genre": "DARK FANTASY · SWIPE DUEL",
+  "desc": "어두운 요새에서 공격을 읽고 스와이프·패링·회피로 맞서는 1대1 검투 액션. 쓰러진 전사의 다음 혈통이 장비와 힘을 이어갑니다.",
+  "icon": "/assets/app-icons/endless-edge.png",
+  "portfolio": "/assets/promotions/endless-edge-portfolio.webp",
+  "youtube": {
+   "ko": "hZR1bSya9y0",
+   "en": "CZNSBkJWh2U"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.mikekor.endlessedge",
+  "vertical": false,
+  "banners": [
+   "/press/endless-edge/ko/thumbs/01-grandfather.webp",
+   "/press/endless-edge/ko/thumbs/02-parry.webp",
+   "/press/endless-edge/ko/thumbs/03-ashen-warden.webp",
+   "/press/endless-edge/ko/thumbs/04-dragon-raid.webp"
+  ]
+ },
+ {
   "slug": "commander",
   "name": "내가 총사령관",
   "en": "I Am the Commander: Hex War",
@@ -12,6 +288,8 @@
    "en": "N9PgwzRg4YY",
    "ja": "EcspJnO9Sbs"
   },
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.commander",
   "vertical": false,
   "banners": [
    "/press/commander/ko/thumbs/01-one-move.webp",
@@ -33,6 +311,8 @@
    "ko": "zxq3P_DrYtM",
    "en": "urBb6GljBPU"
   },
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.gwimun",
   "vertical": false,
   "banners": [
    "/press/gwimun/ko/thumbs/01-own-funeral.webp",
@@ -54,6 +334,8 @@
    "en": "dc2B4QD3hIU",
    "ja": "dVHNEmu79tk"
   },
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.dontleaveearth",
   "vertical": true,
   "banners": [
    "/press/dont-leave-earth/ko/thumbs/01-eaten.webp",
@@ -74,6 +356,8 @@
    "ko": "73-4pAm7DGo",
    "en": "HsFg6395QfQ"
   },
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.bellkeeper",
   "vertical": false,
   "banners": [
    "/press/bellkeeper/ko/thumbs/01-stolen-name.webp",
@@ -91,6 +375,8 @@
   "icon": "",
   "portfolio": "/assets/promotions/one-more-day-portfolio.webp",
   "youtube": {},
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.onemoreday",
   "vertical": false,
   "banners": []
  },
@@ -103,6 +389,8 @@
   "icon": "",
   "portfolio": "/assets/promotions/fishwalk-portfolio.webp",
   "youtube": {},
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.sabangocean",
   "vertical": false,
   "banners": []
  },
@@ -115,6 +403,8 @@
   "icon": "",
   "portfolio": "/assets/promotions/color-hunter-portfolio.webp",
   "youtube": {},
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.colorhunter",
   "vertical": false,
   "banners": []
  },
@@ -127,6 +417,8 @@
   "icon": "",
   "portfolio": "/assets/promotions/swordwithin-portfolio.webp",
   "youtube": {},
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.swordwithin",
   "vertical": false,
   "banners": []
  },
@@ -139,6 +431,8 @@
   "icon": "",
   "portfolio": "/assets/promotions/songattack-portfolio.webp",
   "youtube": {},
+  "stage": "upcoming",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.songattack",
   "vertical": false,
   "banners": []
  }

@@ -31,15 +31,16 @@ def save_jpg(src, dst, quality=90, width=None):
 def build_game(g):
     slug = g['slug']
     g['assets'] = {}
-    icon = os.path.join(ROOT, 'assets', 'app-icons', slug + '.png')
-    g['icon'] = f'/assets/app-icons/{slug}.png' if os.path.exists(icon) else ''
-    g['portfolio'] = f'/assets/promotions/{slug}-portfolio.webp'
+    icon = os.path.join(ROOT, g['icon'].lstrip('/')) if g.get('icon') else os.path.join(ROOT, 'assets', 'app-icons', slug + '.png')
+    g['icon'] = '/' + os.path.relpath(icon, ROOT) if os.path.exists(icon) else ''
+    g['portfolio'] = g.get('art') or f'/assets/promotions/{slug}-portfolio.webp'
     g['play'] = f"https://play.google.com/store/apps/details?id={g['package']}"
     for lang in g.get('langs', []):
         kit = os.path.join(KITS, g['kit'], lang)
         dst = os.path.join(OUT, slug, lang)
         banners = {}
-        for f in sorted(os.listdir(os.path.join(kit, 'banners'))):
+        bdir = os.path.join(kit, 'banners')
+        for f in (sorted(os.listdir(bdir)) if os.path.isdir(bdir) else []):
             m = SIZE_RE.match(f)
             if not m:
                 continue
@@ -49,7 +50,11 @@ def build_game(g):
             if size == '1920x1080':
                 save_jpg(os.path.join(kit, 'banners', f), os.path.join(dst, 'thumbs', f'{key}.webp'), 80, 960)
         shots = []
-        for f in sorted(glob.glob(os.path.join(kit, g['shots'], '*.png'))):
+        srcs = sorted(glob.glob(os.path.join(kit, g['shots'], '*.png')))
+        if not srcs and g.get('capture'):
+            srcs = [f for f in sorted(glob.glob(os.path.join(ROOT, '_marketing', 'captures', g['capture'], 'shots', '*.jpg')))
+                    if 'SENSITIVE' not in f][:8]
+        for f in srcs:
             name = os.path.splitext(os.path.basename(f))[0]
             save_jpg(f, os.path.join(dst, 'screenshots', name + '.jpg'), 90)
             save_jpg(f, os.path.join(dst, 'thumbs', 'shot-' + name + '.webp'), 78, 640)
@@ -58,10 +63,10 @@ def build_game(g):
         zpath = os.path.join(OUT, slug, f'{slug}-press-kit-{lang}.zip')
         with zipfile.ZipFile(zpath, 'w', zipfile.ZIP_STORED) as z:
             for sub in ('banners', 'screenshots'):
-                for f in sorted(os.listdir(os.path.join(dst, sub))):
+                for f in (sorted(os.listdir(os.path.join(dst, sub))) if os.path.isdir(os.path.join(dst, sub)) else []):
                     z.write(os.path.join(dst, sub, f), f'{slug}-{lang}/{sub}/{f}')
             if g['icon']:
-                z.write(icon, f'{slug}-{lang}/icon-512.png')
+                z.write(icon, f'{slug}-{lang}/icon' + os.path.splitext(icon)[1])
             z.writestr(f'{slug}-{lang}/README.txt', readme(g, lang))
         g['assets'][lang] = {
             'banners': [{'key': k, 'sizes': sorted(v, key=lambda s: -int(s.split('x')[0]))} for k, v in banners.items()],
@@ -75,7 +80,7 @@ def build_game(g):
 def readme(g, lang):
     yt = g['youtube'].get(lang)
     lines = [f"{g['name']} ({g['en']})" if g['en'] else g['name'], '',
-             g['desc'], '', f"Android package: {g['package']}", f"Google Play: {g['play']} (정식 출시 후 열림)"]
+             g['desc'], '', f"Android package: {g['package']}", f"Google Play: {g['play']}" + ('' if g['stage'] == 'live' else ' (정식 출시 후 열림)')]
     if yt:
         lines.append(f'Trailer (YouTube): https://youtu.be/{yt}')
     lines += [f"Press page: https://mike-kor.github.io/press/#{g['slug']}", 'Contact: indangsoft@gmail.com', '',
@@ -137,11 +142,11 @@ def game_section(i, g):
                   f'<a class="pk-zip" href="{a["zip"]}" download>{LANG_LABEL[lang]} 자료 한 번에 받기 (ZIP · {a["zipMB"]}MB) ↓</a></div>')
     if not langs:
         panes = (f'<div class="pk-pane"><figure class="pk-banner pk-banner-solo"><img src="{g["portfolio"]}" alt="{e(g["name"])} 공식 배너" loading="lazy" width="820" height="400">'
-                 f'<figcaption><a href="{g["portfolio"]}" download>820x400</a></figcaption></figure>'
+                 f'<figcaption><a href="{g["portfolio"]}" download>{g.get("artSize", "820x400")}</a></figcaption></figure>'
                  '<p class="pk-pending">트레일러·고해상도 배너·스크린샷은 준비되는 대로 이 자리에 추가됩니다.</p></div>')
     facts = (f'<dl class="pk-facts"><div><dt>플랫폼</dt><dd>Android (Google Play)</dd></div>'
              f'<div><dt>패키지</dt><dd><code>{e(g["package"])}</code></dd></div>'
-             f'<div><dt>상태</dt><dd>프로덕션 출시 심사 대기</dd></div>'
+             f'<div><dt>상태</dt><dd>{"Google Play 출시 중" if g["stage"] == "live" else "정식 출시 준비 중"}</dd></div>'
              f'<div><dt>언어 자료</dt><dd>{" · ".join(LANG_LABEL[l] for l in langs) or "준비 중"}</dd></div></dl>')
     note = f'<p class="pk-note">{e(g["note"])}</p>' if g.get('note') else ''
     return (f'<section class="pk-game" id="{slug}"><header class="pk-head"><span class="pk-no">{i:02d}</span>{icon}'
@@ -152,17 +157,25 @@ def game_section(i, g):
 
 
 def page(games):
-    nav = ''.join(f'<a href="#{g["slug"]}">{e(g["name"].split(":")[0])}</a>' for g in games)
-    body = ''.join(game_section(i + 1, g) for i, g in enumerate(games))
+    def short(n):
+        return e(re.split(r'[:(]', n)[0].strip())
+    live = [g for g in games if g['stage'] == 'live']
+    up = [g for g in games if g['stage'] != 'live']
+    nav = ''.join(f'<a href="#{g["slug"]}">{short(g["name"])}</a>' for g in live) + \
+        '<a class="jump-sep" href="#upcoming">출시 예정 ↓</a>'
+    body = (f'<h2 class="pk-group" id="live">Google Play 출시 중 <span>{len(live)}종</span></h2>' +
+            ''.join(game_section(i + 1, g) for i, g in enumerate(live)) +
+            f'<h2 class="pk-group" id="upcoming">출시 예정 신작 <span>{len(up)}종 · 정식 출시 준비 중</span></h2>' +
+            ''.join(game_section(i + 1, g) for i, g in enumerate(up)))
     tpl = open(os.path.join(os.path.dirname(__file__), 'template.html'), encoding='utf-8').read()
-    return tpl.replace('{{NAV}}', nav).replace('{{GAMES}}', body).replace('{{COUNT}}', str(len(games)))
+    return tpl.replace('{{NAV}}', nav).replace('{{GAMES}}', body).replace('{{LIVE}}', str(len(live))).replace('{{UP}}', str(len(up)))
 
 
 def main():
     games = [build_game(dict(g)) for g in GAMES]
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page(games))
-    showcase = [{k: g[k] for k in ('slug', 'name', 'en', 'genre', 'desc', 'icon', 'portfolio', 'youtube')} |
+    showcase = [{k: g[k] for k in ('slug', 'name', 'en', 'genre', 'desc', 'icon', 'portfolio', 'youtube', 'stage', 'play')} |
                 {'vertical': bool(g.get('vertical')),
                  'banners': [f'/press/{g["slug"]}/ko/thumbs/{b["key"]}.webp' for b in g['assets'].get('ko', {}).get('banners', [])]}
                 for g in games]
