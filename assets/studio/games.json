@@ -1,0 +1,2857 @@
+[
+  {
+    "slug": "endless-edge",
+    "status": "live",
+    "category": "action",
+    "genre": "DARK FANTASY · SWIPE DUEL",
+    "art": "/assets/promotions/endless-edge-share-2026-12-01.png",
+    "package": "com.mikekor.endlessedge",
+    "store": "https://play.google.com/store/apps/details?id=com.mikekor.endlessedge",
+    "website": null,
+    "legacy": "/go/endless-edge/",
+    "install": "/install/endless-edge/",
+    "youtube": {
+      "ko": "hZR1bSya9y0",
+      "en": "CZNSBkJWh2U"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/01-grandfather.webp",
+          "full": "/press/endless-edge/ko/banners/01-grandfather-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/02-parry.webp",
+          "full": "/press/endless-edge/ko/banners/02-parry-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/03-ashen-warden.webp",
+          "full": "/press/endless-edge/ko/banners/03-ashen-warden-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/04-dragon-raid.webp",
+          "full": "/press/endless-edge/ko/banners/04-dragon-raid-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/shot-01-grandfather.webp",
+          "full": "/press/endless-edge/ko/screenshots/01-grandfather.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/shot-02-perfect-counter.webp",
+          "full": "/press/endless-edge/ko/screenshots/02-perfect-counter.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/shot-03-red-dodge.webp",
+          "full": "/press/endless-edge/ko/screenshots/03-red-dodge.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/ko/thumbs/shot-04-ashen-warden.webp",
+          "full": "/press/endless-edge/ko/screenshots/04-ashen-warden.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/endless-edge/en/thumbs/01-grandfather.webp",
+          "full": "/press/endless-edge/en/banners/01-grandfather-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/02-parry.webp",
+          "full": "/press/endless-edge/en/banners/02-parry-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/03-ashen-warden.webp",
+          "full": "/press/endless-edge/en/banners/03-ashen-warden-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/04-dragon-raid.webp",
+          "full": "/press/endless-edge/en/banners/04-dragon-raid-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-01-grandfather.webp",
+          "full": "/press/endless-edge/en/screenshots/01-grandfather.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-02-perfect-counter.webp",
+          "full": "/press/endless-edge/en/screenshots/02-perfect-counter.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-03-red-dodge.webp",
+          "full": "/press/endless-edge/en/screenshots/03-red-dodge.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-04-ashen-warden.webp",
+          "full": "/press/endless-edge/en/screenshots/04-ashen-warden.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/endless-edge/en/thumbs/01-grandfather.webp",
+          "full": "/press/endless-edge/en/banners/01-grandfather-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/02-parry.webp",
+          "full": "/press/endless-edge/en/banners/02-parry-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/03-ashen-warden.webp",
+          "full": "/press/endless-edge/en/banners/03-ashen-warden-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/04-dragon-raid.webp",
+          "full": "/press/endless-edge/en/banners/04-dragon-raid-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-01-grandfather.webp",
+          "full": "/press/endless-edge/en/screenshots/01-grandfather.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-02-perfect-counter.webp",
+          "full": "/press/endless-edge/en/screenshots/02-perfect-counter.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-03-red-dodge.webp",
+          "full": "/press/endless-edge/en/screenshots/03-red-dodge.jpg"
+        },
+        {
+          "thumb": "/press/endless-edge/en/thumbs/shot-04-ashen-warden.webp",
+          "full": "/press/endless-edge/en/screenshots/04-ashen-warden.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/endless-edge/endless-edge-press-kit-ko.zip",
+      "en": "/press/endless-edge/endless-edge-press-kit-en.zip",
+      "zh": "/press/endless-edge/endless-edge-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "엔드리스엣지",
+        "tagline": "스와이프 한 번, 운명이 갈린다.",
+        "description": "어두운 요새에서 공격을 읽고 스와이프·패링·회피로 맞서는 1대1 검투 액션. 쓰러진 전사의 다음 혈통이 장비와 힘을 이어갑니다."
+      },
+      "en": {
+        "title": "Endless Edge",
+        "tagline": "One strike changes everything.",
+        "description": "Read each attack, parry, dodge and strike in dark fantasy duels. When a warrior falls, their legacy lives through the next bloodline."
+      },
+      "ja": {
+        "title": "Endless Edge",
+        "tagline": "一閃が、運命を変える。",
+        "description": "敵の攻撃を見切り、スワイプ・パリィ・回避で戦うダークファンタジーの決闘アクション。倒れた戦士の力は次の血統へ。"
+      },
+      "zh": {
+        "title": "Endless Edge",
+        "tagline": "一剑之间，命运改写。",
+        "description": "在黑暗奇幻的一对一决斗中观察攻击、滑动出招、格挡与闪避。战士倒下后，力量由下一代继承。"
+      }
+    }
+  },
+  {
+    "slug": "mukgeom",
+    "status": "live",
+    "category": "rpg",
+    "genre": "WUXIA · RPG",
+    "art": "/assets/promotions/mukgeom-banner.webp",
+    "package": "com.indangsoft.chunma",
+    "store": "https://play.google.com/store/apps/details?id=com.indangsoft.chunma",
+    "website": null,
+    "legacy": "/go/mukgeom/",
+    "install": "/install/mukgeom/",
+    "youtube": {
+      "ko": "Rezc-On6RqI",
+      "en": "DBL57_phLA4",
+      "ja": "UvTxxoV-H04"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/01-wuxia-craving.webp",
+          "full": "/press/mukgeom/ko/banners/01-wuxia-craving-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/02-black-wind-cave.webp",
+          "full": "/press/mukgeom/ko/banners/02-black-wind-cave-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/03-refine-gamble.webp",
+          "full": "/press/mukgeom/ko/banners/03-refine-gamble-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/04-heroes-redrawn.webp",
+          "full": "/press/mukgeom/ko/banners/04-heroes-redrawn-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/shot-01-cave-entry.webp",
+          "full": "/press/mukgeom/ko/screenshots/01-cave-entry.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/shot-02-cave-mid-boss.webp",
+          "full": "/press/mukgeom/ko/screenshots/02-cave-mid-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/shot-03-cave-final-boss.webp",
+          "full": "/press/mukgeom/ko/screenshots/03-cave-final-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ko/thumbs/shot-04-hero-gear.webp",
+          "full": "/press/mukgeom/ko/screenshots/04-hero-gear.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/mukgeom/en/thumbs/01-wuxia-craving.webp",
+          "full": "/press/mukgeom/en/banners/01-wuxia-craving-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/02-black-wind-cave.webp",
+          "full": "/press/mukgeom/en/banners/02-black-wind-cave-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/03-refine-gamble.webp",
+          "full": "/press/mukgeom/en/banners/03-refine-gamble-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/04-heroes-redrawn.webp",
+          "full": "/press/mukgeom/en/banners/04-heroes-redrawn-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-01-cave-entry.webp",
+          "full": "/press/mukgeom/en/screenshots/01-cave-entry.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-02-cave-mid-boss.webp",
+          "full": "/press/mukgeom/en/screenshots/02-cave-mid-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-03-cave-final-boss.webp",
+          "full": "/press/mukgeom/en/screenshots/03-cave-final-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-04-hero-gear.webp",
+          "full": "/press/mukgeom/en/screenshots/04-hero-gear.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/01-wuxia-craving.webp",
+          "full": "/press/mukgeom/ja/banners/01-wuxia-craving-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/02-black-wind-cave.webp",
+          "full": "/press/mukgeom/ja/banners/02-black-wind-cave-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/03-refine-gamble.webp",
+          "full": "/press/mukgeom/ja/banners/03-refine-gamble-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/04-heroes-redrawn.webp",
+          "full": "/press/mukgeom/ja/banners/04-heroes-redrawn-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/shot-01-cave-entry.webp",
+          "full": "/press/mukgeom/ja/screenshots/01-cave-entry.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/shot-02-cave-mid-boss.webp",
+          "full": "/press/mukgeom/ja/screenshots/02-cave-mid-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/shot-03-cave-final-boss.webp",
+          "full": "/press/mukgeom/ja/screenshots/03-cave-final-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/ja/thumbs/shot-04-hero-gear.webp",
+          "full": "/press/mukgeom/ja/screenshots/04-hero-gear.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/mukgeom/en/thumbs/01-wuxia-craving.webp",
+          "full": "/press/mukgeom/en/banners/01-wuxia-craving-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/02-black-wind-cave.webp",
+          "full": "/press/mukgeom/en/banners/02-black-wind-cave-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/03-refine-gamble.webp",
+          "full": "/press/mukgeom/en/banners/03-refine-gamble-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/04-heroes-redrawn.webp",
+          "full": "/press/mukgeom/en/banners/04-heroes-redrawn-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-01-cave-entry.webp",
+          "full": "/press/mukgeom/en/screenshots/01-cave-entry.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-02-cave-mid-boss.webp",
+          "full": "/press/mukgeom/en/screenshots/02-cave-mid-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-03-cave-final-boss.webp",
+          "full": "/press/mukgeom/en/screenshots/03-cave-final-boss.jpg"
+        },
+        {
+          "thumb": "/press/mukgeom/en/thumbs/shot-04-hero-gear.webp",
+          "full": "/press/mukgeom/en/screenshots/04-hero-gear.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/mukgeom/mukgeom-press-kit-ko.zip",
+      "en": "/press/mukgeom/mukgeom-press-kit-en.zip",
+      "ja": "/press/mukgeom/mukgeom-press-kit-ja.zip",
+      "zh": "/press/mukgeom/mukgeom-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "묵검: 천마의 길",
+        "tagline": "먹빛 강호, 검 하나로.",
+        "description": "검 속의 혼 묵혼과 함께 사냥터를 누비는 세로형 무협 RPG. 전투와 장비 성장을 이어 천마의 길을 개척합니다."
+      },
+      "en": {
+        "title": "MUKGEOM: Path of the Heavenly Demon",
+        "tagline": "One blade. A world of ink.",
+        "description": "Journey through an ink-painted martial world with the spirit in your blade. Fight, refine gear, and carve your own path."
+      },
+      "ja": {
+        "title": "墨剣：天魔の道",
+        "tagline": "墨で描かれた江湖へ。",
+        "description": "剣に宿る魂と共に狩場を巡り、装備を鍛えて天魔への道を切り開く水墨武侠RPG。"
+      },
+      "zh": {
+        "title": "墨剑：天魔之路",
+        "tagline": "一剑入江湖。",
+        "description": "与剑中之魂并肩闯荡水墨武侠世界，挑战敌人、强化装备，开辟自己的天魔之路。"
+      }
+    }
+  },
+  {
+    "slug": "tome-of-return",
+    "status": "live",
+    "category": "rpg",
+    "genre": "FANTASY · VERTICAL RPG",
+    "art": "/assets/promotions/tome-of-return-kakao-banner-v1.png",
+    "package": "com.vectormud.afterglow",
+    "store": "https://play.google.com/store/apps/details?id=com.vectormud.afterglow",
+    "website": null,
+    "legacy": "/go/tome-of-return/",
+    "install": "/install/tome-of-return/",
+    "youtube": {
+      "ko": "Ow39h1xOuSY",
+      "en": "OhyxvNEgWDM",
+      "ja": "TQBcthHkdlg"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/01-enchant.webp",
+          "full": "/press/tome-of-return/ko/banners/01-enchant-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/02-golden.webp",
+          "full": "/press/tome-of-return/ko/banners/02-golden-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/03-classes.webp",
+          "full": "/press/tome-of-return/ko/banners/03-classes-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/04-voyage.webp",
+          "full": "/press/tome-of-return/ko/banners/04-voyage-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/shot-01-title-keyart.webp",
+          "full": "/press/tome-of-return/ko/screenshots/01-title-keyart.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/shot-02-class-select.webp",
+          "full": "/press/tome-of-return/ko/screenshots/02-class-select.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/shot-03-tutorial-big-hit-read-scroll.webp",
+          "full": "/press/tome-of-return/ko/screenshots/03-tutorial-big-hit-read-scroll.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ko/thumbs/shot-04-enchant-fail-shatter.webp",
+          "full": "/press/tome-of-return/ko/screenshots/04-enchant-fail-shatter.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/01-enchant.webp",
+          "full": "/press/tome-of-return/en/banners/01-enchant-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/02-golden.webp",
+          "full": "/press/tome-of-return/en/banners/02-golden-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/03-classes.webp",
+          "full": "/press/tome-of-return/en/banners/03-classes-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/04-voyage.webp",
+          "full": "/press/tome-of-return/en/banners/04-voyage-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-01-title-keyart.webp",
+          "full": "/press/tome-of-return/en/screenshots/01-title-keyart.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-02-class-select.webp",
+          "full": "/press/tome-of-return/en/screenshots/02-class-select.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-03-tutorial-big-hit-read-scroll.webp",
+          "full": "/press/tome-of-return/en/screenshots/03-tutorial-big-hit-read-scroll.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-04-enchant-fail-shatter.webp",
+          "full": "/press/tome-of-return/en/screenshots/04-enchant-fail-shatter.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/01-enchant.webp",
+          "full": "/press/tome-of-return/ja/banners/01-enchant-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/02-golden.webp",
+          "full": "/press/tome-of-return/ja/banners/02-golden-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/03-classes.webp",
+          "full": "/press/tome-of-return/ja/banners/03-classes-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/04-voyage.webp",
+          "full": "/press/tome-of-return/ja/banners/04-voyage-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/shot-01-title-keyart.webp",
+          "full": "/press/tome-of-return/ja/screenshots/01-title-keyart.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/shot-02-class-select.webp",
+          "full": "/press/tome-of-return/ja/screenshots/02-class-select.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/shot-03-tutorial-big-hit-read-scroll.webp",
+          "full": "/press/tome-of-return/ja/screenshots/03-tutorial-big-hit-read-scroll.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/ja/thumbs/shot-04-enchant-fail-shatter.webp",
+          "full": "/press/tome-of-return/ja/screenshots/04-enchant-fail-shatter.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/01-enchant.webp",
+          "full": "/press/tome-of-return/en/banners/01-enchant-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/02-golden.webp",
+          "full": "/press/tome-of-return/en/banners/02-golden-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/03-classes.webp",
+          "full": "/press/tome-of-return/en/banners/03-classes-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/04-voyage.webp",
+          "full": "/press/tome-of-return/en/banners/04-voyage-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-01-title-keyart.webp",
+          "full": "/press/tome-of-return/en/screenshots/01-title-keyart.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-02-class-select.webp",
+          "full": "/press/tome-of-return/en/screenshots/02-class-select.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-03-tutorial-big-hit-read-scroll.webp",
+          "full": "/press/tome-of-return/en/screenshots/03-tutorial-big-hit-read-scroll.jpg"
+        },
+        {
+          "thumb": "/press/tome-of-return/en/thumbs/shot-04-enchant-fail-shatter.webp",
+          "full": "/press/tome-of-return/en/screenshots/04-enchant-fail-shatter.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/tome-of-return/tome-of-return-press-kit-ko.zip",
+      "en": "/press/tome-of-return/tome-of-return-press-kit-en.zip",
+      "ja": "/press/tome-of-return/tome-of-return-press-kit-ja.zip",
+      "zh": "/press/tome-of-return/tome-of-return-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "귀환의 서",
+        "tagline": "다시 돌아올 이유가 있다.",
+        "description": "기사·마법사·요정을 키우고, 사냥과 장비 강화로 더 위험한 지역에 도전하는 머드 스타일 텍스트 RPG."
+      },
+      "en": {
+        "title": "Tome of Return",
+        "tagline": "Every journey brings you home.",
+        "description": "A MUD-inspired text RPG of exploration, combat and choice. Build a knight, mage or elf, gather loot and prepare for the next hunt."
+      },
+      "ja": {
+        "title": "帰還の書",
+        "tagline": "帰る場所が、冒険を変える。",
+        "description": "騎士・魔法使い・エルフを育て、狩りと装備強化を重ねるMUD風テキストRPG。"
+      },
+      "zh": {
+        "title": "归还之书",
+        "tagline": "每次归来，都是新的出发。",
+        "description": "MUD风文字RPG。培养骑士、法师或精灵，探索狩猎场、收集战利品、强化装备，挑战更危险的区域。"
+      }
+    }
+  },
+  {
+    "slug": "numeron",
+    "status": "live",
+    "category": "puzzle",
+    "genre": "PUZZLE · SURVIVAL",
+    "art": "/assets/promotions/numeron-banner.webp",
+    "package": "com.mikekor.numeron",
+    "store": "https://play.google.com/store/apps/details?id=com.mikekor.numeron",
+    "website": null,
+    "legacy": "/go/numeron/",
+    "install": "/install/numeron/",
+    "youtube": {
+      "ko": "E3TDVLq8USA",
+      "en": "tx0z4NhVnkg",
+      "ja": "B3hipxEVwEE"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/numeron/ko/thumbs/01-my-star.webp",
+          "full": "/press/numeron/ko/banners/01-my-star-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ko/thumbs/02-target.webp",
+          "full": "/press/numeron/ko/banners/02-target-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ko/thumbs/03-galaxy.webp",
+          "full": "/press/numeron/ko/banners/03-galaxy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ko/thumbs/04-endless.webp",
+          "full": "/press/numeron/ko/banners/04-endless-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ko/thumbs/shot-01-my-star-denebola.webp",
+          "full": "/press/numeron/ko/screenshots/01-my-star-denebola.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ko/thumbs/shot-02-light-years-2026-1990.webp",
+          "full": "/press/numeron/ko/screenshots/02-light-years-2026-1990.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ko/thumbs/shot-03-combo.webp",
+          "full": "/press/numeron/ko/screenshots/03-combo.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ko/thumbs/shot-04-dyson-built.webp",
+          "full": "/press/numeron/ko/screenshots/04-dyson-built.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/numeron/en/thumbs/01-my-star.webp",
+          "full": "/press/numeron/en/banners/01-my-star-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/02-target.webp",
+          "full": "/press/numeron/en/banners/02-target-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/03-galaxy.webp",
+          "full": "/press/numeron/en/banners/03-galaxy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/04-endless.webp",
+          "full": "/press/numeron/en/banners/04-endless-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-01-my-star-denebola.webp",
+          "full": "/press/numeron/en/screenshots/01-my-star-denebola.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-02-light-years-2026-1990.webp",
+          "full": "/press/numeron/en/screenshots/02-light-years-2026-1990.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-03-combo.webp",
+          "full": "/press/numeron/en/screenshots/03-combo.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-04-dyson-built.webp",
+          "full": "/press/numeron/en/screenshots/04-dyson-built.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/numeron/ja/thumbs/01-my-star.webp",
+          "full": "/press/numeron/ja/banners/01-my-star-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ja/thumbs/02-target.webp",
+          "full": "/press/numeron/ja/banners/02-target-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ja/thumbs/03-galaxy.webp",
+          "full": "/press/numeron/ja/banners/03-galaxy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ja/thumbs/04-endless.webp",
+          "full": "/press/numeron/ja/banners/04-endless-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ja/thumbs/shot-01-my-star-denebola.webp",
+          "full": "/press/numeron/ja/screenshots/01-my-star-denebola.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ja/thumbs/shot-02-light-years-2026-1990.webp",
+          "full": "/press/numeron/ja/screenshots/02-light-years-2026-1990.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ja/thumbs/shot-03-combo.webp",
+          "full": "/press/numeron/ja/screenshots/03-combo.jpg"
+        },
+        {
+          "thumb": "/press/numeron/ja/thumbs/shot-04-dyson-built.webp",
+          "full": "/press/numeron/ja/screenshots/04-dyson-built.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/numeron/en/thumbs/01-my-star.webp",
+          "full": "/press/numeron/en/banners/01-my-star-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/02-target.webp",
+          "full": "/press/numeron/en/banners/02-target-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/03-galaxy.webp",
+          "full": "/press/numeron/en/banners/03-galaxy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/04-endless.webp",
+          "full": "/press/numeron/en/banners/04-endless-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-01-my-star-denebola.webp",
+          "full": "/press/numeron/en/screenshots/01-my-star-denebola.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-02-light-years-2026-1990.webp",
+          "full": "/press/numeron/en/screenshots/02-light-years-2026-1990.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-03-combo.webp",
+          "full": "/press/numeron/en/screenshots/03-combo.jpg"
+        },
+        {
+          "thumb": "/press/numeron/en/thumbs/shot-04-dyson-built.webp",
+          "full": "/press/numeron/en/screenshots/04-dyson-built.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/numeron/numeron-press-kit-ko.zip",
+      "en": "/press/numeron/numeron-press-kit-en.zip",
+      "ja": "/press/numeron/numeron-press-kit-ja.zip",
+      "zh": "/press/numeron/numeron-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "뉴메론 (NUMERON)",
+        "tagline": "숫자가 전장의 무기가 된다.",
+        "description": "숫자 노드를 이어 목표식을 완성하고 코어를 지켜 별을 정복하는 우주 생존 퍼즐."
+      },
+      "en": {
+        "title": "NUMERON",
+        "tagline": "Make every number count.",
+        "description": "Connect number nodes to hit the target, defend your core and conquer the stars in a real-time cosmic puzzle."
+      },
+      "ja": {
+        "title": "NUMERON",
+        "tagline": "数字が武器になる。",
+        "description": "数字をつないで目標式を作り、コアを守りながら星を攻略する宇宙サバイバルパズル。"
+      },
+      "zh": {
+        "title": "NUMERON",
+        "tagline": "让每个数字成为武器。",
+        "description": "连接数字节点完成目标算式，守护核心并征服星辰的实时太空生存解谜游戏。"
+      }
+    }
+  },
+  {
+    "slug": "shooter-survival",
+    "status": "live",
+    "category": "action",
+    "genre": "ACTION · SURVIVAL",
+    "art": "/assets/promotions/shooter-survival-banner.webp",
+    "package": "com.shootersurvival.app",
+    "store": "https://play.google.com/store/apps/details?id=com.shootersurvival.app",
+    "website": null,
+    "legacy": "/go/shooter-survival/",
+    "install": "/install/shooter-survival/",
+    "youtube": {
+      "ko": "ObUk1Pog9ms",
+      "en": "fsETWR6mbrs",
+      "ja": "-YEgNgHQA5M"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/01-swarm.webp",
+          "full": "/press/shooter-survival/ko/banners/01-swarm-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/02-evolution.webp",
+          "full": "/press/shooter-survival/ko/banners/02-evolution-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/03-final-boss.webp",
+          "full": "/press/shooter-survival/ko/banners/03-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/04-100-stages.webp",
+          "full": "/press/shooter-survival/ko/banners/04-100-stages-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/shot-01-swarm-endless.webp",
+          "full": "/press/shooter-survival/ko/screenshots/01-swarm-endless.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/shot-02-levelup-cards.webp",
+          "full": "/press/shooter-survival/ko/screenshots/02-levelup-cards.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/shot-03-boss-warning.webp",
+          "full": "/press/shooter-survival/ko/screenshots/03-boss-warning.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ko/thumbs/shot-04-shield-danger.webp",
+          "full": "/press/shooter-survival/ko/screenshots/04-shield-danger.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/01-swarm.webp",
+          "full": "/press/shooter-survival/en/banners/01-swarm-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/02-evolution.webp",
+          "full": "/press/shooter-survival/en/banners/02-evolution-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/03-final-boss.webp",
+          "full": "/press/shooter-survival/en/banners/03-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/04-100-stages.webp",
+          "full": "/press/shooter-survival/en/banners/04-100-stages-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-01-swarm-endless.webp",
+          "full": "/press/shooter-survival/en/screenshots/01-swarm-endless.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-02-levelup-cards.webp",
+          "full": "/press/shooter-survival/en/screenshots/02-levelup-cards.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-03-boss-warning.webp",
+          "full": "/press/shooter-survival/en/screenshots/03-boss-warning.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-04-shield-danger.webp",
+          "full": "/press/shooter-survival/en/screenshots/04-shield-danger.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/01-swarm.webp",
+          "full": "/press/shooter-survival/ja/banners/01-swarm-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/02-evolution.webp",
+          "full": "/press/shooter-survival/ja/banners/02-evolution-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/03-final-boss.webp",
+          "full": "/press/shooter-survival/ja/banners/03-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/04-100-stages.webp",
+          "full": "/press/shooter-survival/ja/banners/04-100-stages-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/shot-01-swarm-endless.webp",
+          "full": "/press/shooter-survival/ja/screenshots/01-swarm-endless.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/shot-02-levelup-cards.webp",
+          "full": "/press/shooter-survival/ja/screenshots/02-levelup-cards.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/shot-03-boss-warning.webp",
+          "full": "/press/shooter-survival/ja/screenshots/03-boss-warning.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/ja/thumbs/shot-04-shield-danger.webp",
+          "full": "/press/shooter-survival/ja/screenshots/04-shield-danger.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/01-swarm.webp",
+          "full": "/press/shooter-survival/en/banners/01-swarm-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/02-evolution.webp",
+          "full": "/press/shooter-survival/en/banners/02-evolution-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/03-final-boss.webp",
+          "full": "/press/shooter-survival/en/banners/03-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/04-100-stages.webp",
+          "full": "/press/shooter-survival/en/banners/04-100-stages-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-01-swarm-endless.webp",
+          "full": "/press/shooter-survival/en/screenshots/01-swarm-endless.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-02-levelup-cards.webp",
+          "full": "/press/shooter-survival/en/screenshots/02-levelup-cards.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-03-boss-warning.webp",
+          "full": "/press/shooter-survival/en/screenshots/03-boss-warning.jpg"
+        },
+        {
+          "thumb": "/press/shooter-survival/en/thumbs/shot-04-shield-danger.webp",
+          "full": "/press/shooter-survival/en/screenshots/04-shield-danger.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/shooter-survival/shooter-survival-press-kit-ko.zip",
+      "en": "/press/shooter-survival/shooter-survival-press-kit-en.zip",
+      "ja": "/press/shooter-survival/shooter-survival-press-kit-ja.zip",
+      "zh": "/press/shooter-survival/shooter-survival-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "슈터 서바이벌",
+        "tagline": "탄막을 가르고 살아남아라.",
+        "description": "자동 조준과 무기 진화로 네온 전장을 돌파하세요. 스테이지와 보스, 끝없는 생존 모드."
+      },
+      "en": {
+        "title": "Shooter Survival",
+        "tagline": "Outlast the swarm.",
+        "description": "Survive neon battlefields with auto-aim, evolving weapons and powerful builds. Take on stages, bosses and endless survival."
+      },
+      "ja": {
+        "title": "Shooter Survival",
+        "tagline": "弾幕を抜け、生き残れ。",
+        "description": "自動照準と武器進化でネオンの戦場を突破し、ステージ、ボス、無限サバイバルに挑戦。"
+      },
+      "zh": {
+        "title": "Shooter Survival",
+        "tagline": "穿越弹幕，活到最后。",
+        "description": "利用自动瞄准和武器进化突破霓虹战场，挑战关卡、首领与无尽生存。"
+      }
+    }
+  },
+  {
+    "slug": "goldilocks",
+    "status": "live",
+    "category": "strategy",
+    "genre": "SPACE · STRATEGY",
+    "art": "/assets/promotions/goldilocks-kakao-banner-v2.png",
+    "package": "com.indangsoft.goldilocks",
+    "store": "https://play.google.com/store/apps/details?id=com.indangsoft.goldilocks",
+    "website": null,
+    "legacy": "/go/goldilocks/",
+    "install": "/install/goldilocks/",
+    "youtube": {
+      "ko": "xrrLyj2ZtrU",
+      "en": "VmkZvCBwEyU"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/01-frozen-to-green.webp",
+          "full": "/press/goldilocks/ko/banners/01-frozen-to-green-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/02-last-human.webp",
+          "full": "/press/goldilocks/ko/banners/02-last-human-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/03-real-science.webp",
+          "full": "/press/goldilocks/ko/banners/03-real-science-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/04-solar-flare.webp",
+          "full": "/press/goldilocks/ko/banners/04-solar-flare-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/shot-01-new-2699-swarm.webp",
+          "full": "/press/goldilocks/ko/screenshots/01-new-2699-swarm.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/shot-02-new-dismantle-question.webp",
+          "full": "/press/goldilocks/ko/screenshots/02-new-dismantle-question.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/shot-03-new-memory-restore.webp",
+          "full": "/press/goldilocks/ko/screenshots/03-new-memory-restore.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/ko/thumbs/shot-04-intro-2387.webp",
+          "full": "/press/goldilocks/ko/screenshots/04-intro-2387.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/goldilocks/en/thumbs/01-frozen-to-green.webp",
+          "full": "/press/goldilocks/en/banners/01-frozen-to-green-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/02-last-human.webp",
+          "full": "/press/goldilocks/en/banners/02-last-human-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/03-real-science.webp",
+          "full": "/press/goldilocks/en/banners/03-real-science-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/04-solar-flare.webp",
+          "full": "/press/goldilocks/en/banners/04-solar-flare-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-01-dismantle.webp",
+          "full": "/press/goldilocks/en/screenshots/01-dismantle.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-02-frozen-earth.webp",
+          "full": "/press/goldilocks/en/screenshots/02-frozen-earth.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-03-turns-green.webp",
+          "full": "/press/goldilocks/en/screenshots/03-turns-green.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-04-resonance.webp",
+          "full": "/press/goldilocks/en/screenshots/04-resonance.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/goldilocks/en/thumbs/01-frozen-to-green.webp",
+          "full": "/press/goldilocks/en/banners/01-frozen-to-green-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/02-last-human.webp",
+          "full": "/press/goldilocks/en/banners/02-last-human-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/03-real-science.webp",
+          "full": "/press/goldilocks/en/banners/03-real-science-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/04-solar-flare.webp",
+          "full": "/press/goldilocks/en/banners/04-solar-flare-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-01-dismantle.webp",
+          "full": "/press/goldilocks/en/screenshots/01-dismantle.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-02-frozen-earth.webp",
+          "full": "/press/goldilocks/en/screenshots/02-frozen-earth.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-03-turns-green.webp",
+          "full": "/press/goldilocks/en/screenshots/03-turns-green.jpg"
+        },
+        {
+          "thumb": "/press/goldilocks/en/thumbs/shot-04-resonance.webp",
+          "full": "/press/goldilocks/en/screenshots/04-resonance.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/goldilocks/goldilocks-press-kit-ko.zip",
+      "en": "/press/goldilocks/goldilocks-press-kit-en.zip",
+      "zh": "/press/goldilocks/goldilocks-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "골디락스: Planet Conquest",
+        "tagline": "낯선 행성에 생명을 심다.",
+        "description": "낯선 행성을 테라포밍하고, 방어선을 세워 은하의 새 보금자리를 확장하세요."
+      },
+      "en": {
+        "title": "Goldilocks: Planet Conquest",
+        "tagline": "Make another world habitable.",
+        "description": "Terraform unfamiliar planets, build defenses and expand your living worlds across the galaxy."
+      },
+      "ja": {
+        "title": "Goldilocks: Planet Conquest",
+        "tagline": "未知の惑星に命を。",
+        "description": "惑星をテラフォーミングし、防衛線を築き、銀河に新たな居住地を広げる宇宙戦略ゲーム。"
+      },
+      "zh": {
+        "title": "Goldilocks: Planet Conquest",
+        "tagline": "让陌生行星重获生机。",
+        "description": "改造行星环境、建立防线，在银河中不断扩展宜居世界的太空策略游戏。"
+      }
+    }
+  },
+  {
+    "slug": "snowball-apocalypse",
+    "status": "live",
+    "category": "action",
+    "genre": "PHYSICS · DESTRUCTION",
+    "art": "/assets/promotions/snowball-apocalypse-kakao-banner-v2.png",
+    "package": "com.indangsoft.drawsnowball",
+    "store": "https://play.google.com/store/apps/details?id=com.indangsoft.drawsnowball",
+    "website": null,
+    "legacy": "/go/snowball-apocalypse/",
+    "install": "/install/snowball-apocalypse/",
+    "youtube": {
+      "ko": "vHZdqWNM6Rw",
+      "en": "fay-Z3Ozu-E",
+      "ja": "yBHsCpim008"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/01-acorn-to-universe.webp",
+          "full": "/press/snowball-apocalypse/ko/banners/01-acorn-to-universe-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/02-boss-parade.webp",
+          "full": "/press/snowball-apocalypse/ko/banners/02-boss-parade-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/03-mom-final-boss.webp",
+          "full": "/press/snowball-apocalypse/ko/banners/03-mom-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/04-endless-fever.webp",
+          "full": "/press/snowball-apocalypse/ko/banners/04-endless-fever-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/shot-01-earth-mukbang.webp",
+          "full": "/press/snowball-apocalypse/ko/screenshots/01-earth-mukbang.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/shot-02-backyard.webp",
+          "full": "/press/snowball-apocalypse/ko/screenshots/02-backyard.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/shot-03-rudolph.webp",
+          "full": "/press/snowball-apocalypse/ko/screenshots/03-rudolph.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ko/thumbs/shot-04-ceo.webp",
+          "full": "/press/snowball-apocalypse/ko/screenshots/04-ceo.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/01-acorn-to-universe.webp",
+          "full": "/press/snowball-apocalypse/en/banners/01-acorn-to-universe-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/02-boss-parade.webp",
+          "full": "/press/snowball-apocalypse/en/banners/02-boss-parade-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/03-mom-final-boss.webp",
+          "full": "/press/snowball-apocalypse/en/banners/03-mom-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/04-endless-fever.webp",
+          "full": "/press/snowball-apocalypse/en/banners/04-endless-fever-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-01-earth-mukbang.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/01-earth-mukbang.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-02-backyard.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/02-backyard.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-03-rudolph.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/03-rudolph.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-04-ceo.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/04-ceo.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/01-acorn-to-universe.webp",
+          "full": "/press/snowball-apocalypse/ja/banners/01-acorn-to-universe-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/02-boss-parade.webp",
+          "full": "/press/snowball-apocalypse/ja/banners/02-boss-parade-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/03-mom-final-boss.webp",
+          "full": "/press/snowball-apocalypse/ja/banners/03-mom-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/04-endless-fever.webp",
+          "full": "/press/snowball-apocalypse/ja/banners/04-endless-fever-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/shot-01-earth-mukbang.webp",
+          "full": "/press/snowball-apocalypse/ja/screenshots/01-earth-mukbang.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/shot-02-backyard.webp",
+          "full": "/press/snowball-apocalypse/ja/screenshots/02-backyard.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/shot-03-rudolph.webp",
+          "full": "/press/snowball-apocalypse/ja/screenshots/03-rudolph.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/ja/thumbs/shot-04-ceo.webp",
+          "full": "/press/snowball-apocalypse/ja/screenshots/04-ceo.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/01-acorn-to-universe.webp",
+          "full": "/press/snowball-apocalypse/en/banners/01-acorn-to-universe-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/02-boss-parade.webp",
+          "full": "/press/snowball-apocalypse/en/banners/02-boss-parade-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/03-mom-final-boss.webp",
+          "full": "/press/snowball-apocalypse/en/banners/03-mom-final-boss-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/04-endless-fever.webp",
+          "full": "/press/snowball-apocalypse/en/banners/04-endless-fever-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-01-earth-mukbang.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/01-earth-mukbang.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-02-backyard.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/02-backyard.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-03-rudolph.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/03-rudolph.jpg"
+        },
+        {
+          "thumb": "/press/snowball-apocalypse/en/thumbs/shot-04-ceo.webp",
+          "full": "/press/snowball-apocalypse/en/screenshots/04-ceo.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/snowball-apocalypse/snowball-apocalypse-press-kit-ko.zip",
+      "en": "/press/snowball-apocalypse/snowball-apocalypse-press-kit-en.zip",
+      "ja": "/press/snowball-apocalypse/snowball-apocalypse-press-kit-ja.zip",
+      "zh": "/press/snowball-apocalypse/snowball-apocalypse-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "눈덩이 대재앙",
+        "tagline": "작은 눈덩이, 거대한 대재앙.",
+        "description": "눈을 모아 눈덩이를 키우고 나무와 건물을 부수세요. 연구소에서 업그레이드해 더 큰 파괴에 도전합니다."
+      },
+      "en": {
+        "title": "Snowball Apocalypse",
+        "tagline": "Start small. Roll big.",
+        "description": "Grow a snowball, smash through obstacles and upgrade your power in a playful physics-driven destruction game."
+      },
+      "ja": {
+        "title": "Snowball Apocalypse",
+        "tagline": "小さな雪玉、大きな大災害。",
+        "description": "雪を集めて雪玉を育て、物理衝突と研究所の強化でさらなる破壊に挑戦。"
+      },
+      "zh": {
+        "title": "雪球大灾难",
+        "tagline": "小雪球，大灾难。",
+        "description": "收集积雪壮大雪球，利用物理碰撞与研究所升级挑战更大规模的破坏。"
+      }
+    }
+  },
+  {
+    "slug": "isekai-idol",
+    "status": "live",
+    "category": "rpg",
+    "genre": "IDLE · IDOL RPG",
+    "art": "/assets/promotions/isekai-idol-banner.webp",
+    "package": "com.isekaiidol.app",
+    "store": "https://play.google.com/store/apps/details?id=com.isekaiidol.app",
+    "website": null,
+    "legacy": "/go/isekai-idol/",
+    "install": "/install/isekai-idol/",
+    "youtube": {},
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/assets/studio/gallery/isekai-idol-1.webp",
+          "full": "/assets/studio/gallery/isekai-idol-1.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/isekai-idol-2.webp",
+          "full": "/assets/studio/gallery/isekai-idol-2.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/isekai-idol-3.webp",
+          "full": "/assets/studio/gallery/isekai-idol-3.webp"
+        }
+      ]
+    },
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "이세계 아이돌 키우기",
+        "tagline": "무대 너머, 또 다른 모험.",
+        "description": "아이돌을 키우고 스케줄과 무대를 운영하세요. 장비·코디를 성장시키고 몬스터와 보스에 맞섭니다."
+      },
+      "en": {
+        "title": "Isekai Idol",
+        "tagline": "A stage in another world.",
+        "description": "Raise idols, manage schedules and performances, develop gear and outfits, and take on monsters and bosses."
+      },
+      "ja": {
+        "title": "異世界アイドル育成",
+        "tagline": "ステージの先に冒険がある。",
+        "description": "アイドルのスケジュールとライブを運営し、装備やコーデを育ててモンスターに挑む育成RPG。"
+      },
+      "zh": {
+        "title": "异世界偶像养成",
+        "tagline": "舞台之外，还有冒险。",
+        "description": "管理偶像的行程与演出，培养装备与造型，迎战怪物和首领的养成RPG。"
+      }
+    },
+    "portraitGallery": true
+  },
+  {
+    "slug": "apt-market",
+    "status": "live",
+    "category": "simulation",
+    "genre": "ECONOMY · SIMULATION",
+    "art": "/assets/promotions/apt-market-banner.webp",
+    "package": "com.indangsoft.aptmarket",
+    "store": "https://play.google.com/store/apps/details?id=com.indangsoft.aptmarket",
+    "website": null,
+    "legacy": "/go/apt-market/",
+    "install": "/install/apt-market/",
+    "youtube": {
+      "ko": "qs-HR0IcnCI"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/apt-market/ko/thumbs/01-grandpa-ghost.webp",
+          "full": "/press/apt-market/ko/banners/01-grandpa-ghost-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/apt-market/ko/thumbs/02-flip.webp",
+          "full": "/press/apt-market/ko/banners/02-flip-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/apt-market/ko/thumbs/03-news.webp",
+          "full": "/press/apt-market/ko/banners/03-news-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/apt-market/ko/thumbs/04-100-cities.webp",
+          "full": "/press/apt-market/ko/banners/04-100-cities-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/apt-market/ko/thumbs/shot-02-inheritance-50m.webp",
+          "full": "/press/apt-market/ko/screenshots/02-inheritance-50m.jpg"
+        },
+        {
+          "thumb": "/press/apt-market/ko/thumbs/shot-03-ghost-wake-up.webp",
+          "full": "/press/apt-market/ko/screenshots/03-ghost-wake-up.jpg"
+        },
+        {
+          "thumb": "/press/apt-market/ko/thumbs/shot-04-ghost-real-estate.webp",
+          "full": "/press/apt-market/ko/screenshots/04-ghost-real-estate.jpg"
+        },
+        {
+          "thumb": "/press/apt-market/ko/thumbs/shot-05-ghost-one-more-month.webp",
+          "full": "/press/apt-market/ko/screenshots/05-ghost-one-more-month.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/apt-market/apt-market-press-kit-ko.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "집값의 신: 한 달만 더",
+        "tagline": "당신의 선택이 도시를 바꾼다.",
+        "description": "도시별 매물과 호재·악재를 살펴 투자하세요. 임대 수익·세금·매매 차익을 따져 자산 목표에 도전하는 부동산 시뮬레이션."
+      },
+      "en": {
+        "title": "APT Market: One More Month",
+        "tagline": "Own the next move.",
+        "description": "Read city markets, compare properties and balance rental income, tax and resale gains in a property investment simulation."
+      },
+      "ja": {
+        "title": "不動産の神：あと一か月",
+        "tagline": "次の一手で街が変わる。",
+        "description": "都市ごとの物件や市場動向を読み、家賃・税金・売却益から資産目標を目指す投資シミュレーション。"
+      },
+      "zh": {
+        "title": "房价之神：再过一个月",
+        "tagline": "每次选择，都改变一座城。",
+        "description": "分析各地房源和市场变化，权衡租金、税费与买卖收益，挑战资产目标的房地产投资模拟。"
+      }
+    }
+  },
+  {
+    "slug": "quitverse",
+    "status": "live",
+    "category": "strategy",
+    "genre": "IDLE · ECONOMY",
+    "art": "/assets/promotions/quitverse-banner.webp",
+    "package": "com.indangsoft.quitverse",
+    "store": "https://play.google.com/store/apps/details?id=com.indangsoft.quitverse",
+    "website": null,
+    "legacy": "/go/quitverse/",
+    "install": "/install/quitverse/",
+    "youtube": {
+      "ko": "-ZPzuQZvvcE",
+      "en": "Q0wbFizAUIY"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/quitverse/ko/thumbs/01-denied.webp",
+          "full": "/press/quitverse/ko/banners/01-denied-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/ko/thumbs/02-gag-cards.webp",
+          "full": "/press/quitverse/ko/banners/02-gag-cards-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/ko/thumbs/03-events.webp",
+          "full": "/press/quitverse/ko/banners/03-events-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/ko/thumbs/04-approved.webp",
+          "full": "/press/quitverse/ko/banners/04-approved-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/ko/thumbs/shot-01-resignation.webp",
+          "full": "/press/quitverse/ko/screenshots/01-resignation.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/ko/thumbs/shot-02-denied.webp",
+          "full": "/press/quitverse/ko/screenshots/02-denied.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/ko/thumbs/shot-03-blocked.webp",
+          "full": "/press/quitverse/ko/screenshots/03-blocked.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/ko/thumbs/shot-04-gag-cards.webp",
+          "full": "/press/quitverse/ko/screenshots/04-gag-cards.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/quitverse/en/thumbs/01-denied.webp",
+          "full": "/press/quitverse/en/banners/01-denied-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/02-gag-cards.webp",
+          "full": "/press/quitverse/en/banners/02-gag-cards-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/03-events.webp",
+          "full": "/press/quitverse/en/banners/03-events-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/04-approved.webp",
+          "full": "/press/quitverse/en/banners/04-approved-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-01-resignation.webp",
+          "full": "/press/quitverse/en/screenshots/01-resignation.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-02-denied.webp",
+          "full": "/press/quitverse/en/screenshots/02-denied.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-03-blocked.webp",
+          "full": "/press/quitverse/en/screenshots/03-blocked.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-04-gag-cards.webp",
+          "full": "/press/quitverse/en/screenshots/04-gag-cards.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/quitverse/en/thumbs/01-denied.webp",
+          "full": "/press/quitverse/en/banners/01-denied-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/02-gag-cards.webp",
+          "full": "/press/quitverse/en/banners/02-gag-cards-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/03-events.webp",
+          "full": "/press/quitverse/en/banners/03-events-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/04-approved.webp",
+          "full": "/press/quitverse/en/banners/04-approved-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-01-resignation.webp",
+          "full": "/press/quitverse/en/screenshots/01-resignation.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-02-denied.webp",
+          "full": "/press/quitverse/en/screenshots/02-denied.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-03-blocked.webp",
+          "full": "/press/quitverse/en/screenshots/03-blocked.jpg"
+        },
+        {
+          "thumb": "/press/quitverse/en/thumbs/shot-04-gag-cards.webp",
+          "full": "/press/quitverse/en/screenshots/04-gag-cards.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/quitverse/quitverse-press-kit-ko.zip",
+      "en": "/press/quitverse/quitverse-press-kit-en.zip",
+      "zh": "/press/quitverse/quitverse-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "퇴사 좀 시켜줘!",
+        "tagline": "퇴사는 가장 어려운 미션.",
+        "description": "퇴사를 꿈꾸는 직장인의 황당한 모험. 오피스의 예측 불가능한 사건과 선택을 헤쳐 나가세요."
+      },
+      "en": {
+        "title": "Quitverse: Let Me Quit!",
+        "tagline": "Quitting is the ultimate quest.",
+        "description": "An absurd office adventure about the dream of escaping work. Navigate unpredictable office encounters and choices."
+      },
+      "ja": {
+        "title": "退職させて！ QUITVERSE",
+        "tagline": "退職こそ、最大のミッション。",
+        "description": "退職を夢見る会社員の奇想天外な冒険。オフィスに巻き起こる事件と選択を切り抜けよう。"
+      },
+      "zh": {
+        "title": "让我辞职吧！ QUITVERSE",
+        "tagline": "辞职才是终极任务。",
+        "description": "梦想逃离职场的荒诞冒险。面对办公室中不可预测的事件与选择。"
+      }
+    }
+  },
+  {
+    "slug": "god-statistics",
+    "status": "live",
+    "category": "lifestyle",
+    "genre": "SAJU · SHINJEOM",
+    "art": "/press/god-statistics/ko/thumbs/01-grandpa-vs-mudang.webp",
+    "package": "com.indangsoft.godstatistics",
+    "store": "https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics",
+    "website": null,
+    "legacy": "/go/god-statistics/",
+    "install": "/install/god-statistics/",
+    "youtube": {
+      "ko": "OxBliVkmmxU",
+      "en": "6cf-FhbY9JI",
+      "ja": "2jnXPI-309A"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/01-grandpa-vs-mudang.webp",
+          "full": "/press/god-statistics/ko/banners/01-grandpa-vs-mudang-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/02-hot-sun.webp",
+          "full": "/press/god-statistics/ko/banners/02-hot-sun-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/03-shrine.webp",
+          "full": "/press/god-statistics/ko/banners/03-shrine-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/04-battle.webp",
+          "full": "/press/god-statistics/ko/banners/04-battle-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/shot-07-prologue-duo.webp",
+          "full": "/press/god-statistics/ko/screenshots/07-prologue-duo.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/shot-09-name-form.webp",
+          "full": "/press/god-statistics/ko/screenshots/09-name-form.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/shot-10-hour-buttons.webp",
+          "full": "/press/god-statistics/ko/screenshots/10-hour-buttons.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ko/thumbs/shot-11-hot-sun.webp",
+          "full": "/press/god-statistics/ko/screenshots/11-hot-sun.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/god-statistics/en/thumbs/01-grandpa-vs-mudang.webp",
+          "full": "/press/god-statistics/en/banners/01-grandpa-vs-mudang-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/02-hot-sun.webp",
+          "full": "/press/god-statistics/en/banners/02-hot-sun-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/03-shrine.webp",
+          "full": "/press/god-statistics/en/banners/03-shrine-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/04-battle.webp",
+          "full": "/press/god-statistics/en/banners/04-battle-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-01-grandpa-vs-shaman.webp",
+          "full": "/press/god-statistics/en/screenshots/01-grandpa-vs-shaman.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-02-one-word-type.webp",
+          "full": "/press/god-statistics/en/screenshots/02-one-word-type.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-03-four-pillars.webp",
+          "full": "/press/god-statistics/en/screenshots/03-four-pillars.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-04-five-flags.webp",
+          "full": "/press/god-statistics/en/screenshots/04-five-flags.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/01-grandpa-vs-mudang.webp",
+          "full": "/press/god-statistics/ja/banners/01-grandpa-vs-mudang-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/02-hot-sun.webp",
+          "full": "/press/god-statistics/ja/banners/02-hot-sun-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/03-shrine.webp",
+          "full": "/press/god-statistics/ja/banners/03-shrine-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/04-battle.webp",
+          "full": "/press/god-statistics/ja/banners/04-battle-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/shot-01-grandpa-vs-shaman.webp",
+          "full": "/press/god-statistics/ja/screenshots/01-grandpa-vs-shaman.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/shot-02-one-word-type.webp",
+          "full": "/press/god-statistics/ja/screenshots/02-one-word-type.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/shot-03-four-pillars.webp",
+          "full": "/press/god-statistics/ja/screenshots/03-four-pillars.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/ja/thumbs/shot-04-five-flags.webp",
+          "full": "/press/god-statistics/ja/screenshots/04-five-flags.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/god-statistics/en/thumbs/01-grandpa-vs-mudang.webp",
+          "full": "/press/god-statistics/en/banners/01-grandpa-vs-mudang-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/02-hot-sun.webp",
+          "full": "/press/god-statistics/en/banners/02-hot-sun-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/03-shrine.webp",
+          "full": "/press/god-statistics/en/banners/03-shrine-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/04-battle.webp",
+          "full": "/press/god-statistics/en/banners/04-battle-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-01-grandpa-vs-shaman.webp",
+          "full": "/press/god-statistics/en/screenshots/01-grandpa-vs-shaman.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-02-one-word-type.webp",
+          "full": "/press/god-statistics/en/screenshots/02-one-word-type.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-03-four-pillars.webp",
+          "full": "/press/god-statistics/en/screenshots/03-four-pillars.jpg"
+        },
+        {
+          "thumb": "/press/god-statistics/en/thumbs/shot-04-five-flags.webp",
+          "full": "/press/god-statistics/en/screenshots/04-five-flags.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/god-statistics/god-statistics-press-kit-ko.zip",
+      "en": "/press/god-statistics/god-statistics-press-kit-en.zip",
+      "ja": "/press/god-statistics/god-statistics-press-kit-ja.zip",
+      "zh": "/press/god-statistics/god-statistics-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "신과 통계",
+        "tagline": "두 가지 관점으로 나를 읽다.",
+        "description": "만세력으로 사주를 풀고 신당에서 오방기·엽전·산통 의식을 체험하세요. 두 결과를 비교하고 풀이서를 PDF로 저장합니다."
+      },
+      "en": {
+        "title": "God & Statistics",
+        "tagline": "Two ways to reflect on yourself.",
+        "description": "Explore traditional Korean saju and shamanic fortune-telling rituals and compare the readings in an interactive cultural experience."
+      },
+      "ja": {
+        "title": "神と統計",
+        "tagline": "二つの視点で、自分を見つめる。",
+        "description": "韓国の四柱推命と神占の儀式を体験し、二つの結果を比較して記録する文化体験アプリ。"
+      },
+      "zh": {
+        "title": "神与统计",
+        "tagline": "用两种视角认识自己。",
+        "description": "体验韩国传统四柱命理与神占仪式，对比记录解读结果的文化体验应用。"
+      }
+    }
+  },
+  {
+    "slug": "tail-pivot",
+    "status": "live",
+    "category": "lifestyle",
+    "genre": "COZY · PET COLLECTION",
+    "art": "/assets/promotions/tail-pivot-banner.webp",
+    "package": "com.mikekor.tailpivot",
+    "store": "https://play.google.com/store/apps/details?id=com.mikekor.tailpivot",
+    "website": null,
+    "legacy": "/go/tail-pivot/",
+    "install": "/install/tail-pivot/",
+    "youtube": {
+      "ko": "E8TdR4gfVcs",
+      "en": "r6aCEpVT-wE",
+      "ja": "sKnv8KCPvaw"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/01-picture-book.webp",
+          "full": "/press/tail-pivot/ko/banners/01-picture-book-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/02-star-rain.webp",
+          "full": "/press/tail-pivot/ko/banners/02-star-rain-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/03-constellations.webp",
+          "full": "/press/tail-pivot/ko/banners/03-constellations-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/04-dress-up.webp",
+          "full": "/press/tail-pivot/ko/banners/04-dress-up-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/shot-01-star-rain.webp",
+          "full": "/press/tail-pivot/ko/screenshots/01-star-rain.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/shot-02-connect-star.webp",
+          "full": "/press/tail-pivot/ko/screenshots/02-connect-star.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/shot-03-my-star-color.webp",
+          "full": "/press/tail-pivot/ko/screenshots/03-my-star-color.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ko/thumbs/shot-04-umbrella.webp",
+          "full": "/press/tail-pivot/ko/screenshots/04-umbrella.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/01-picture-book.webp",
+          "full": "/press/tail-pivot/en/banners/01-picture-book-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/02-star-rain.webp",
+          "full": "/press/tail-pivot/en/banners/02-star-rain-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/03-constellations.webp",
+          "full": "/press/tail-pivot/en/banners/03-constellations-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/04-dress-up.webp",
+          "full": "/press/tail-pivot/en/banners/04-dress-up-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-01-star-rain.webp",
+          "full": "/press/tail-pivot/en/screenshots/01-star-rain.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-02-connect-star.webp",
+          "full": "/press/tail-pivot/en/screenshots/02-connect-star.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-03-my-star-color.webp",
+          "full": "/press/tail-pivot/en/screenshots/03-my-star-color.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-04-umbrella.webp",
+          "full": "/press/tail-pivot/en/screenshots/04-umbrella.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/01-picture-book.webp",
+          "full": "/press/tail-pivot/ja/banners/01-picture-book-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/02-star-rain.webp",
+          "full": "/press/tail-pivot/ja/banners/02-star-rain-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/03-constellations.webp",
+          "full": "/press/tail-pivot/ja/banners/03-constellations-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/04-dress-up.webp",
+          "full": "/press/tail-pivot/ja/banners/04-dress-up-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/shot-01-star-rain.webp",
+          "full": "/press/tail-pivot/ja/screenshots/01-star-rain.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/shot-02-connect-star.webp",
+          "full": "/press/tail-pivot/ja/screenshots/02-connect-star.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/shot-03-my-star-color.webp",
+          "full": "/press/tail-pivot/ja/screenshots/03-my-star-color.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/ja/thumbs/shot-04-umbrella.webp",
+          "full": "/press/tail-pivot/ja/screenshots/04-umbrella.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/01-picture-book.webp",
+          "full": "/press/tail-pivot/en/banners/01-picture-book-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/02-star-rain.webp",
+          "full": "/press/tail-pivot/en/banners/02-star-rain-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/03-constellations.webp",
+          "full": "/press/tail-pivot/en/banners/03-constellations-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/04-dress-up.webp",
+          "full": "/press/tail-pivot/en/banners/04-dress-up-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-01-star-rain.webp",
+          "full": "/press/tail-pivot/en/screenshots/01-star-rain.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-02-connect-star.webp",
+          "full": "/press/tail-pivot/en/screenshots/02-connect-star.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-03-my-star-color.webp",
+          "full": "/press/tail-pivot/en/screenshots/03-my-star-color.jpg"
+        },
+        {
+          "thumb": "/press/tail-pivot/en/thumbs/shot-04-umbrella.webp",
+          "full": "/press/tail-pivot/en/screenshots/04-umbrella.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/tail-pivot/tail-pivot-press-kit-ko.zip",
+      "en": "/press/tail-pivot/tail-pivot-press-kit-en.zip",
+      "ja": "/press/tail-pivot/tail-pivot-press-kit-ja.zip",
+      "zh": "/press/tail-pivot/tail-pivot-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "꼬옥펫",
+        "tagline": "작은 친구와 함께 자라다.",
+        "description": "수채화풍 펫 친구들과 함께 일하고 모험하며, 포근한 집을 꾸미는 힐링 육성 게임."
+      },
+      "en": {
+        "title": "Kkook Pet",
+        "tagline": "Grow together, one little moment at a time.",
+        "description": "Care for watercolor-style pet friends, go on adventures and decorate a cozy home in a gentle collection game."
+      },
+      "ja": {
+        "title": "KKOOK PET",
+        "tagline": "小さな友だちと、一緒に育つ。",
+        "description": "水彩画風のペットと冒険し、あたたかな家を飾って育てる癒やしのゲーム。"
+      },
+      "zh": {
+        "title": "KKOOK PET",
+        "tagline": "与小小伙伴一起成长。",
+        "description": "照顾水彩画风的宠物伙伴，展开冒险并装饰温馨小屋的治愈养成游戏。"
+      }
+    }
+  },
+  {
+    "slug": "technoking",
+    "status": "live",
+    "category": "strategy",
+    "genre": "ANDROID GAME",
+    "art": "/assets/promotions/technoking-banner.svg",
+    "package": "com.mikekor.technoking",
+    "store": "https://play.google.com/store/apps/details?id=com.mikekor.technoking",
+    "website": null,
+    "legacy": "/go/technoking/",
+    "install": "/install/technoking/",
+    "youtube": {},
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/assets/studio/gallery/technoking-1.webp",
+          "full": "/assets/studio/gallery/technoking-1.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/technoking-2.webp",
+          "full": "/assets/studio/gallery/technoking-2.webp"
+        }
+      ]
+    },
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "로켓킹: Billy Boom",
+        "tagline": "화성까지 한 생을 걸다.",
+        "description": "가상의 억만장자 빌리 붐과 함께 선택을 거듭하며 화성 정착에 도전하는 로그라이트."
+      },
+      "en": {
+        "title": "Rocket King: Billy Boom",
+        "tagline": "One life. One shot at Mars.",
+        "description": "Guide the fictional billionaire Billy Boom through choices and mini-games in a satirical roguelite about reaching Mars."
+      },
+      "ja": {
+        "title": "Rocket King: Billy Boom",
+        "tagline": "一度の人生で、火星を目指せ。",
+        "description": "架空の億万長者ビリー・ブームとなり、選択とミニゲームを重ねて火星定住を目指す風刺ローグライト。"
+      },
+      "zh": {
+        "title": "火箭王：Billy Boom",
+        "tagline": "用一生，挑战火星。",
+        "description": "扮演虚构亿万富翁比利·布姆，通过选择与小游戏挑战火星定居的讽刺式轻度Roguelike。"
+      }
+    },
+    "portraitGallery": true
+  },
+  {
+    "slug": "bamtiworld",
+    "status": "web",
+    "category": "lifestyle",
+    "genre": "WEB · SOCIAL WORLD",
+    "art": "/assets/portfolio/bamti-sunset.jpg",
+    "package": null,
+    "store": null,
+    "website": "/install/bamtiworld/",
+    "legacy": "/go/bamtiworld/",
+    "install": null,
+    "youtube": {},
+    "gallery": {},
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "밤티월드",
+        "tagline": "당신만의 작은 세계.",
+        "description": "나만의 미니룸을 꾸미고, 미니미와 친구들의 방명록으로 이어지는 작은 웹 세계."
+      },
+      "en": {
+        "title": "Bamti World",
+        "tagline": "A little world of your own.",
+        "description": "Decorate a tiny room, express yourself and connect with friends through a cozy web mini-home."
+      },
+      "ja": {
+        "title": "Bamti World",
+        "tagline": "あなただけの小さな世界。",
+        "description": "ミニルームを飾り、アバターと友人のゲストブックでつながるウェブミニホーム。"
+      },
+      "zh": {
+        "title": "Bamti World",
+        "tagline": "属于你的小小世界。",
+        "description": "装饰迷你房间、表达自己，通过好友留言簿相连的温馨网页小世界。"
+      }
+    }
+  },
+  {
+    "slug": "one-more-day",
+    "status": "upcoming",
+    "category": "action",
+    "genre": "PIXEL · ACTION RPG",
+    "art": "/assets/promotions/one-more-day-portfolio.webp",
+    "package": "com.indangsoft.onemoreday",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {},
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/assets/studio/gallery/one-more-day-1.webp",
+          "full": "/assets/studio/gallery/one-more-day-1.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/one-more-day-2.webp",
+          "full": "/assets/studio/gallery/one-more-day-2.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/one-more-day-3.webp",
+          "full": "/assets/studio/gallery/one-more-day-3.webp"
+        }
+      ]
+    },
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "아빠가 지켜줄게",
+        "tagline": "딸에게 남은 시간은 단 10분.",
+        "description": "딸에게 남은 10분. 악마와 계약한 아빠가 적을 베어 시간을 벌어주는 도트 횡스크롤 액션."
+      },
+      "en": {
+        "title": "One More Day",
+        "tagline": "His daughter has only ten minutes.",
+        "description": "A father makes a desperate pact to win time for his daughter in a pixel-art side-scrolling action RPG. Every battle is a fight for another moment."
+      },
+      "ja": {
+        "title": "パパが守るから",
+        "tagline": "娘に残された時間は、わずか10分。",
+        "description": "悪魔と契約した父親が娘の時間を取り戻すために戦うドット絵横スクロールアクションRPG。"
+      },
+      "zh": {
+        "title": "爸爸会守护你",
+        "tagline": "女儿只剩十分钟。",
+        "description": "父亲与恶魔签订契约，为女儿争取时间的像素横版动作RPG。每一次战斗都为了守护珍贵的瞬间。"
+      }
+    }
+  },
+  {
+    "slug": "commander",
+    "status": "upcoming",
+    "category": "strategy",
+    "genre": "HEX · TURN-BASED STRATEGY",
+    "art": "/assets/promotions/commander-portfolio.webp",
+    "package": "com.indangsoft.commander",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {
+      "ko": "HNnH_9h66IU",
+      "en": "N9PgwzRg4YY",
+      "ja": "EcspJnO9Sbs"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/commander/ko/thumbs/01-one-move.webp",
+          "full": "/press/commander/ko/banners/01-one-move-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ko/thumbs/02-close-combat.webp",
+          "full": "/press/commander/ko/banners/02-close-combat-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ko/thumbs/03-31-units.webp",
+          "full": "/press/commander/ko/banners/03-31-units-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ko/thumbs/04-fair-price.webp",
+          "full": "/press/commander/ko/banners/04-fair-price-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ko/thumbs/shot-01-barrage-order.webp",
+          "full": "/press/commander/ko/screenshots/01-barrage-order.jpg"
+        },
+        {
+          "thumb": "/press/commander/ko/thumbs/shot-02-close-combat.webp",
+          "full": "/press/commander/ko/screenshots/02-close-combat.jpg"
+        },
+        {
+          "thumb": "/press/commander/ko/thumbs/shot-03-howitzer.webp",
+          "full": "/press/commander/ko/screenshots/03-howitzer.jpg"
+        },
+        {
+          "thumb": "/press/commander/ko/thumbs/shot-04-iron-dragon.webp",
+          "full": "/press/commander/ko/screenshots/04-iron-dragon.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/commander/en/thumbs/01-one-move.webp",
+          "full": "/press/commander/en/banners/01-one-move-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/02-close-combat.webp",
+          "full": "/press/commander/en/banners/02-close-combat-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/03-31-units.webp",
+          "full": "/press/commander/en/banners/03-31-units-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/04-fair-price.webp",
+          "full": "/press/commander/en/banners/04-fair-price-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-01-barrage-order.webp",
+          "full": "/press/commander/en/screenshots/01-barrage-order.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-02-close-combat.webp",
+          "full": "/press/commander/en/screenshots/02-close-combat.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-03-howitzer.webp",
+          "full": "/press/commander/en/screenshots/03-howitzer.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-04-iron-dragon.webp",
+          "full": "/press/commander/en/screenshots/04-iron-dragon.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/commander/ja/thumbs/01-one-move.webp",
+          "full": "/press/commander/ja/banners/01-one-move-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ja/thumbs/02-close-combat.webp",
+          "full": "/press/commander/ja/banners/02-close-combat-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ja/thumbs/03-31-units.webp",
+          "full": "/press/commander/ja/banners/03-31-units-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ja/thumbs/04-fair-price.webp",
+          "full": "/press/commander/ja/banners/04-fair-price-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/ja/thumbs/shot-01-barrage-order.webp",
+          "full": "/press/commander/ja/screenshots/01-barrage-order.jpg"
+        },
+        {
+          "thumb": "/press/commander/ja/thumbs/shot-02-close-combat.webp",
+          "full": "/press/commander/ja/screenshots/02-close-combat.jpg"
+        },
+        {
+          "thumb": "/press/commander/ja/thumbs/shot-03-howitzer.webp",
+          "full": "/press/commander/ja/screenshots/03-howitzer.jpg"
+        },
+        {
+          "thumb": "/press/commander/ja/thumbs/shot-04-iron-dragon.webp",
+          "full": "/press/commander/ja/screenshots/04-iron-dragon.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/commander/en/thumbs/01-one-move.webp",
+          "full": "/press/commander/en/banners/01-one-move-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/02-close-combat.webp",
+          "full": "/press/commander/en/banners/02-close-combat-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/03-31-units.webp",
+          "full": "/press/commander/en/banners/03-31-units-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/04-fair-price.webp",
+          "full": "/press/commander/en/banners/04-fair-price-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-01-barrage-order.webp",
+          "full": "/press/commander/en/screenshots/01-barrage-order.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-02-close-combat.webp",
+          "full": "/press/commander/en/screenshots/02-close-combat.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-03-howitzer.webp",
+          "full": "/press/commander/en/screenshots/03-howitzer.jpg"
+        },
+        {
+          "thumb": "/press/commander/en/thumbs/shot-04-iron-dragon.webp",
+          "full": "/press/commander/en/screenshots/04-iron-dragon.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/commander/commander-press-kit-ko.zip",
+      "en": "/press/commander/commander-press-kit-en.zip",
+      "ja": "/press/commander/commander-press-kit-ja.zip",
+      "zh": "/press/commander/commander-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "내가 총사령관",
+        "tagline": "한 수로 전장을 뒤집어라.",
+        "description": "헥스 전장에서 병력을 지휘하고 지형과 병과 상성을 활용해 승리를 거머쥐는 턴제 전략 워게임."
+      },
+      "en": {
+        "title": "I Am the Commander",
+        "tagline": "One move can turn the war.",
+        "description": "Command units on a hex battlefield. Use terrain, counters and tactical choices to win a turn-based strategy campaign."
+      },
+      "ja": {
+        "title": "私が総司令官",
+        "tagline": "一手で戦局を覆せ。",
+        "description": "ヘックス戦場で地形と兵科の相性を読み、部隊を指揮するターン制戦略ウォーゲーム。"
+      },
+      "zh": {
+        "title": "我是总司令",
+        "tagline": "一招扭转战局。",
+        "description": "在六边形战场上运用地形和兵种克制，指挥部队赢得回合制战略战争。"
+      }
+    }
+  },
+  {
+    "slug": "gwimun",
+    "status": "upcoming",
+    "category": "action",
+    "genre": "FOLKLORE · HORROR ACTION",
+    "art": "/assets/promotions/gwimun-portfolio.webp",
+    "package": "com.indangsoft.gwimun",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {
+      "ko": "zxq3P_DrYtM",
+      "en": "urBb6GljBPU"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/gwimun/ko/thumbs/01-own-funeral.webp",
+          "full": "/press/gwimun/ko/banners/01-own-funeral-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/ko/thumbs/02-new-ghosts.webp",
+          "full": "/press/gwimun/ko/banners/02-new-ghosts-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/ko/thumbs/03-ghost-stories.webp",
+          "full": "/press/gwimun/ko/banners/03-ghost-stories-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/ko/thumbs/04-requiem.webp",
+          "full": "/press/gwimun/ko/banners/04-requiem-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/ko/thumbs/shot-01-funeral.webp",
+          "full": "/press/gwimun/ko/screenshots/01-funeral.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/ko/thumbs/shot-02-ledger.webp",
+          "full": "/press/gwimun/ko/screenshots/02-ledger.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/ko/thumbs/shot-03-thousand-eyes.webp",
+          "full": "/press/gwimun/ko/screenshots/03-thousand-eyes.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/ko/thumbs/shot-04-gaze.webp",
+          "full": "/press/gwimun/ko/screenshots/04-gaze.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/gwimun/en/thumbs/01-own-funeral.webp",
+          "full": "/press/gwimun/en/banners/01-own-funeral-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/02-new-ghosts.webp",
+          "full": "/press/gwimun/en/banners/02-new-ghosts-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/03-ghost-stories.webp",
+          "full": "/press/gwimun/en/banners/03-ghost-stories-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/04-requiem.webp",
+          "full": "/press/gwimun/en/banners/04-requiem-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-01-funeral.webp",
+          "full": "/press/gwimun/en/screenshots/01-funeral.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-02-ledger.webp",
+          "full": "/press/gwimun/en/screenshots/02-ledger.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-03-thousand-eyes.webp",
+          "full": "/press/gwimun/en/screenshots/03-thousand-eyes.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-04-gaze.webp",
+          "full": "/press/gwimun/en/screenshots/04-gaze.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/gwimun/en/thumbs/01-own-funeral.webp",
+          "full": "/press/gwimun/en/banners/01-own-funeral-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/02-new-ghosts.webp",
+          "full": "/press/gwimun/en/banners/02-new-ghosts-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/03-ghost-stories.webp",
+          "full": "/press/gwimun/en/banners/03-ghost-stories-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/04-requiem.webp",
+          "full": "/press/gwimun/en/banners/04-requiem-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-01-funeral.webp",
+          "full": "/press/gwimun/en/screenshots/01-funeral.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-02-ledger.webp",
+          "full": "/press/gwimun/en/screenshots/02-ledger.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-03-thousand-eyes.webp",
+          "full": "/press/gwimun/en/screenshots/03-thousand-eyes.jpg"
+        },
+        {
+          "thumb": "/press/gwimun/en/thumbs/shot-04-gaze.webp",
+          "full": "/press/gwimun/en/screenshots/04-gaze.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/gwimun/gwimun-press-kit-ko.zip",
+      "en": "/press/gwimun/gwimun-press-kit-en.zip",
+      "zh": "/press/gwimun/gwimun-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "귀문",
+        "tagline": "너, 죽은 거 알고 있어?",
+        "description": "자신의 장례식에서 눈을 뜬 주인공. 한국 설화 속 귀신들로 가득한 지옥의 계단을 오르는 액션 어드벤처."
+      },
+      "en": {
+        "title": "Gwimun",
+        "tagline": "What if you woke at your own funeral?",
+        "description": "Wake at your own funeral and climb the stairs of the underworld through a horror action adventure inspired by Korean folklore."
+      },
+      "ja": {
+        "title": "鬼門（Gwimun）",
+        "tagline": "自分が死んだと、気づいているか？",
+        "description": "自分の葬儀で目覚め、韓国の民間伝承に登場する幽霊と出会い地獄の階段を上るホラーアクション。"
+      },
+      "zh": {
+        "title": "鬼门",
+        "tagline": "你知道自己已经死了吗？",
+        "description": "在自己的葬礼上醒来，遭遇韩国民间传说中的鬼魂，攀登地狱阶梯的恐怖动作冒险。"
+      }
+    }
+  },
+  {
+    "slug": "fishwalk",
+    "status": "upcoming",
+    "category": "simulation",
+    "genre": "AR · FISHING",
+    "art": "/assets/promotions/fishwalk-portfolio.webp",
+    "package": "com.indangsoft.sabangocean",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {},
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/assets/studio/gallery/fishwalk-1.webp",
+          "full": "/assets/studio/gallery/fishwalk-1.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/fishwalk-2.webp",
+          "full": "/assets/studio/gallery/fishwalk-2.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/fishwalk-3.webp",
+          "full": "/assets/studio/gallery/fishwalk-3.webp"
+        }
+      ]
+    },
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "피쉬워크",
+        "tagline": "어디든 던지면, 거기가 바다.",
+        "description": "일상 공간을 낚시터로 바꾸고 다양한 물고기를 만나는 AR 낚시 게임."
+      },
+      "en": {
+        "title": "FishWalk",
+        "tagline": "Cast anywhere. Find an ocean.",
+        "description": "Turn everyday spaces into fishing spots and discover different fish in an augmented-reality fishing game."
+      },
+      "ja": {
+        "title": "FishWalk",
+        "tagline": "どこでも、そこが釣り場になる。",
+        "description": "日常の空間を釣り場に変え、さまざまな魚と出会うARフィッシングゲーム。"
+      },
+      "zh": {
+        "title": "FishWalk",
+        "tagline": "随处抛竿，处处是海。",
+        "description": "把日常空间变成钓鱼场，发现各种鱼类的增强现实钓鱼游戏。"
+      }
+    },
+    "portraitGallery": true
+  },
+  {
+    "slug": "dont-leave-earth",
+    "status": "upcoming",
+    "category": "puzzle",
+    "genre": "PIXEL · HORROR PUZZLE",
+    "art": "/assets/promotions/dont-leave-earth-portfolio.webp",
+    "package": "com.indangsoft.dontleaveearth",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {
+      "ko": "rEWUD1NZ8C8",
+      "en": "dc2B4QD3hIU",
+      "ja": "dVHNEmu79tk"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/01-eaten.webp",
+          "full": "/press/dont-leave-earth/ko/banners/01-eaten-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/ko/banners/02-five-puzzles-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/03-clone38.webp",
+          "full": "/press/dont-leave-earth/ko/banners/03-clone38-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/04-creepy.webp",
+          "full": "/press/dont-leave-earth/ko/banners/04-creepy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/shot-01-eaten.webp",
+          "full": "/press/dont-leave-earth/ko/screenshots/01-eaten.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/shot-02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/ko/screenshots/02-five-puzzles.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/shot-03-pipes.webp",
+          "full": "/press/dont-leave-earth/ko/screenshots/03-pipes.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ko/thumbs/shot-04-creepy.webp",
+          "full": "/press/dont-leave-earth/ko/screenshots/04-creepy.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/01-eaten.webp",
+          "full": "/press/dont-leave-earth/en/banners/01-eaten-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/en/banners/02-five-puzzles-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/03-clone38.webp",
+          "full": "/press/dont-leave-earth/en/banners/03-clone38-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/04-creepy.webp",
+          "full": "/press/dont-leave-earth/en/banners/04-creepy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-01-eaten.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/01-eaten.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/02-five-puzzles.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-03-pipes.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/03-pipes.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-04-creepy.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/04-creepy.jpg"
+        }
+      ],
+      "ja": [
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/01-eaten.webp",
+          "full": "/press/dont-leave-earth/ja/banners/01-eaten-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/ja/banners/02-five-puzzles-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/03-clone38.webp",
+          "full": "/press/dont-leave-earth/ja/banners/03-clone38-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/04-creepy.webp",
+          "full": "/press/dont-leave-earth/ja/banners/04-creepy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/shot-01-eaten.webp",
+          "full": "/press/dont-leave-earth/ja/screenshots/01-eaten.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/shot-02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/ja/screenshots/02-five-puzzles.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/shot-03-pipes.webp",
+          "full": "/press/dont-leave-earth/ja/screenshots/03-pipes.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/ja/thumbs/shot-04-creepy.webp",
+          "full": "/press/dont-leave-earth/ja/screenshots/04-creepy.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/01-eaten.webp",
+          "full": "/press/dont-leave-earth/en/banners/01-eaten-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/en/banners/02-five-puzzles-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/03-clone38.webp",
+          "full": "/press/dont-leave-earth/en/banners/03-clone38-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/04-creepy.webp",
+          "full": "/press/dont-leave-earth/en/banners/04-creepy-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-01-eaten.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/01-eaten.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-02-five-puzzles.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/02-five-puzzles.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-03-pipes.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/03-pipes.jpg"
+        },
+        {
+          "thumb": "/press/dont-leave-earth/en/thumbs/shot-04-creepy.webp",
+          "full": "/press/dont-leave-earth/en/screenshots/04-creepy.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/dont-leave-earth/dont-leave-earth-press-kit-ko.zip",
+      "en": "/press/dont-leave-earth/dont-leave-earth-press-kit-en.zip",
+      "ja": "/press/dont-leave-earth/dont-leave-earth-press-kit-ja.zip",
+      "zh": "/press/dont-leave-earth/dont-leave-earth-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "지구를 떠나지 마",
+        "tagline": "퍼즐 조각이 눈을 떴다.",
+        "description": "수상한 새 행성에서 다섯 가지 퍼즐을 풀며 우주 생존극의 비밀을 알아가는 픽셀 호러."
+      },
+      "en": {
+        "title": "Don't Leave Earth",
+        "tagline": "The puzzle pieces are watching.",
+        "description": "Solve different puzzles on a strange planet and unravel an unsettling survival story in pixel-art sci-fi horror."
+      },
+      "ja": {
+        "title": "地球を離れるな",
+        "tagline": "パズルのピースが目を覚ました。",
+        "description": "謎めいた惑星でさまざまなパズルを解き、宇宙サバイバルの秘密を探るピクセルホラー。"
+      },
+      "zh": {
+        "title": "不要离开地球",
+        "tagline": "拼图碎片睁开了眼睛。",
+        "description": "在诡异的新行星上解开多种谜题，探索太空生存秘密的像素科幻恐怖游戏。"
+      }
+    }
+  },
+  {
+    "slug": "bellkeeper",
+    "status": "upcoming",
+    "category": "rpg",
+    "genre": "FANTASY · ACTION RPG",
+    "art": "/assets/promotions/bellkeeper-portfolio.webp",
+    "package": "com.indangsoft.bellkeeper",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {
+      "ko": "73-4pAm7DGo",
+      "en": "HsFg6395QfQ"
+    },
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/01-stolen-name.webp",
+          "full": "/press/bellkeeper/ko/banners/01-stolen-name-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/02-elemental-combos.webp",
+          "full": "/press/bellkeeper/ko/banners/02-elemental-combos-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/03-titan-sky.webp",
+          "full": "/press/bellkeeper/ko/banners/03-titan-sky-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/04-roguelite-run.webp",
+          "full": "/press/bellkeeper/ko/banners/04-roguelite-run-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/shot-01-08-8.webp",
+          "full": "/press/bellkeeper/ko/screenshots/01-08-8.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/shot-02-03-17.webp",
+          "full": "/press/bellkeeper/ko/screenshots/02-03-17.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/shot-03-07-3.webp",
+          "full": "/press/bellkeeper/ko/screenshots/03-07-3.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/ko/thumbs/shot-04-04-3.webp",
+          "full": "/press/bellkeeper/ko/screenshots/04-04-3.jpg"
+        }
+      ],
+      "en": [
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/01-stolen-name.webp",
+          "full": "/press/bellkeeper/en/banners/01-stolen-name-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/02-elemental-combos.webp",
+          "full": "/press/bellkeeper/en/banners/02-elemental-combos-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/03-titan-sky.webp",
+          "full": "/press/bellkeeper/en/banners/03-titan-sky-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/04-roguelite-run.webp",
+          "full": "/press/bellkeeper/en/banners/04-roguelite-run-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-01-08-8.webp",
+          "full": "/press/bellkeeper/en/screenshots/01-08-8.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-02-03-17.webp",
+          "full": "/press/bellkeeper/en/screenshots/02-03-17.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-03-07-3.webp",
+          "full": "/press/bellkeeper/en/screenshots/03-07-3.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-04-04-3.webp",
+          "full": "/press/bellkeeper/en/screenshots/04-04-3.jpg"
+        }
+      ],
+      "zh": [
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/01-stolen-name.webp",
+          "full": "/press/bellkeeper/en/banners/01-stolen-name-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/02-elemental-combos.webp",
+          "full": "/press/bellkeeper/en/banners/02-elemental-combos-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/03-titan-sky.webp",
+          "full": "/press/bellkeeper/en/banners/03-titan-sky-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/04-roguelite-run.webp",
+          "full": "/press/bellkeeper/en/banners/04-roguelite-run-1920x1080.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-01-08-8.webp",
+          "full": "/press/bellkeeper/en/screenshots/01-08-8.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-02-03-17.webp",
+          "full": "/press/bellkeeper/en/screenshots/02-03-17.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-03-07-3.webp",
+          "full": "/press/bellkeeper/en/screenshots/03-07-3.jpg"
+        },
+        {
+          "thumb": "/press/bellkeeper/en/thumbs/shot-04-04-3.webp",
+          "full": "/press/bellkeeper/en/screenshots/04-04-3.jpg"
+        }
+      ]
+    },
+    "press": {
+      "ko": "/press/bellkeeper/bellkeeper-press-kit-ko.zip",
+      "en": "/press/bellkeeper/bellkeeper-press-kit-en.zip",
+      "zh": "/press/bellkeeper/bellkeeper-press-kit-en.zip"
+    },
+    "copy": {
+      "ko": {
+        "title": "벨키퍼",
+        "tagline": "당신의 이름은 노래다.",
+        "description": "이름을 잃은 주인공이 여섯 섬을 탐험하며 정령을 깨우고, 원소와 박자를 결합한 전투로 이름의 노래를 되찾는 액션 RPG."
+      },
+      "en": {
+        "title": "Bellkeeper",
+        "tagline": "Your name is a song.",
+        "description": "Explore islands, awaken sleeping spirits and combine elements with rhythm in an action RPG about reclaiming a stolen name."
+      },
+      "ja": {
+        "title": "Bellkeeper",
+        "tagline": "あなたの名前は、歌だ。",
+        "description": "名を失った主人公が島々を巡り、精霊を目覚めさせ、元素とリズムを合わせた戦いで名前の歌を取り戻すアクションRPG。"
+      },
+      "zh": {
+        "title": "Bellkeeper",
+        "tagline": "你的名字是一首歌。",
+        "description": "探索岛屿、唤醒沉睡的精灵，用元素与节奏结合的战斗找回被夺走名字的动作RPG。"
+      }
+    }
+  },
+  {
+    "slug": "color-hunter",
+    "status": "upcoming",
+    "category": "puzzle",
+    "genre": "CAMERA · PARTY",
+    "art": "/assets/promotions/color-hunter-portfolio.webp",
+    "package": "com.indangsoft.colorhunter",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {},
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/assets/studio/gallery/color-hunter-1.webp",
+          "full": "/assets/studio/gallery/color-hunter-1.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/color-hunter-2.webp",
+          "full": "/assets/studio/gallery/color-hunter-2.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/color-hunter-3.webp",
+          "full": "/assets/studio/gallery/color-hunter-3.webp"
+        }
+      ]
+    },
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "색파라치",
+        "tagline": "세상을 색으로 사냥하라.",
+        "description": "5초 동안 기억한 색을 주변에서 찾아 카메라로 찍는 색 찾기 대결."
+      },
+      "en": {
+        "title": "Color Hunter",
+        "tagline": "The world is your palette.",
+        "description": "Memorize a color, then find and photograph its match around you in a camera-powered party game."
+      },
+      "ja": {
+        "title": "Color Hunter",
+        "tagline": "世界は、色の狩り場だ。",
+        "description": "一瞬見た色を覚え、周囲から同じ色をカメラで探して撮影するパーティーゲーム。"
+      },
+      "zh": {
+        "title": "Color Hunter",
+        "tagline": "用色彩发现世界。",
+        "description": "记住短暂出现的颜色，用相机在周围寻找并拍摄相近色彩的派对游戏。"
+      }
+    },
+    "portraitGallery": true
+  },
+  {
+    "slug": "swordwithin",
+    "status": "upcoming",
+    "category": "action",
+    "genre": "WUXIA · PIXEL ACTION",
+    "art": "/assets/promotions/swordwithin-portfolio.webp",
+    "package": "com.indangsoft.swordwithin",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {},
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/assets/studio/gallery/swordwithin-1.webp",
+          "full": "/assets/studio/gallery/swordwithin-1.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/swordwithin-2.webp",
+          "full": "/assets/studio/gallery/swordwithin-2.webp"
+        }
+      ]
+    },
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "검을 삼킨 자",
+        "tagline": "아버지는 왜 검을 뽑지 않았나.",
+        "description": "검을 뽑지 않고 쓰러진 아버지의 비밀을 좇아 경공과 무공으로 강호를 누비는 도트 무협 액션."
+      },
+      "en": {
+        "title": "Sword Within",
+        "tagline": "Why did his father never draw the blade?",
+        "description": "Master martial arts and traverse the Jianghu to uncover why your father fell without drawing his sword in a pixel-art wuxia action adventure."
+      },
+      "ja": {
+        "title": "剣を呑み込んだ者",
+        "tagline": "父はなぜ剣を抜かなかったのか。",
+        "description": "剣を抜かずに倒れた父の謎を追い、軽功と武功で江湖を駆けるドット絵武侠アクション。"
+      },
+      "zh": {
+        "title": "吞剑之人",
+        "tagline": "父亲为何没有拔剑？",
+        "description": "追寻父亲未曾拔剑便倒下的秘密，以轻功和武功纵横江湖的像素武侠动作游戏。"
+      }
+    }
+  },
+  {
+    "slug": "songattack",
+    "status": "upcoming",
+    "category": "action",
+    "genre": "WUXIA · MUSIC ACTION",
+    "art": "/assets/promotions/songattack-portfolio.webp",
+    "package": "com.indangsoft.songattack",
+    "store": null,
+    "website": null,
+    "legacy": null,
+    "install": null,
+    "youtube": {},
+    "gallery": {
+      "ko": [
+        {
+          "thumb": "/assets/studio/gallery/songattack-1.webp",
+          "full": "/assets/studio/gallery/songattack-1.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/songattack-2.webp",
+          "full": "/assets/studio/gallery/songattack-2.webp"
+        },
+        {
+          "thumb": "/assets/studio/gallery/songattack-3.webp",
+          "full": "/assets/studio/gallery/songattack-3.webp"
+        }
+      ]
+    },
+    "press": {},
+    "copy": {
+      "ko": {
+        "title": "강호음공",
+        "tagline": "세상을 흔든 마지막 음.",
+        "description": "악기 수리공이 음공을 익혀 오래전 비극을 일으킨 곡의 비밀을 추적하는 도트 무협 액션."
+      },
+      "en": {
+        "title": "Song of the Jianghu",
+        "tagline": "The last note shook the world.",
+        "description": "An instrument repairer masters musical martial arts and investigates the melody behind a long-ago tragedy in pixel-art wuxia action."
+      },
+      "ja": {
+        "title": "江湖音功",
+        "tagline": "世界を震わせた最後の音。",
+        "description": "楽器修理工が音功を身につけ、かつての悲劇を引き起こした旋律の謎を追うドット絵武侠アクション。"
+      },
+      "zh": {
+        "title": "江湖音功",
+        "tagline": "撼动世界的最后一音。",
+        "description": "乐器修理匠习得音功，追寻多年前引发悲剧的乐曲之谜的像素武侠动作游戏。"
+      }
+    }
+  }
+]
