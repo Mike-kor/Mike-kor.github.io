@@ -1,12 +1,12 @@
 [
  {
-  "slug": "numeron",
-  "name": "뉴메론 (NUMERON)",
-  "en": "NUMERON",
-  "genre": "PUZZLE · SURVIVAL",
-  "desc": "숫자 노드를 이어 목표식을 완성하고 코어를 지켜 별을 정복하는 우주 생존 퍼즐.",
-  "package": "com.mikekor.numeron",
-  "kit": "numeron",
+  "slug": "mukgeom",
+  "name": "묵검: 천마의 길",
+  "en": "MUKGEOM",
+  "genre": "WUXIA · RPG",
+  "desc": "검 속의 혼 묵혼과 함께 사냥터를 누비는 세로형 무협 RPG. 전투와 장비 성장을 이어 천마의 길을 개척합니다.",
+  "package": "com.indangsoft.chunma",
+  "kit": "mukgeom-v2",
   "langs": [
    "ko",
    "en",
@@ -14,57 +14,12 @@
   ],
   "shots": "screenshots",
   "youtube": {
-   "ko": "E3TDVLq8USA",
-   "en": "tx0z4NhVnkg",
-   "ja": "B3hipxEVwEE"
+   "ko": "Rezc-On6RqI",
+   "en": "DBL57_phLA4",
+   "ja": "UvTxxoV-H04"
   },
   "vertical": false,
-  "stage": "live",
-  "capture": "numeron"
- },
- {
-  "slug": "shooter-survival",
-  "name": "슈터서바이벌",
-  "en": "SHOOTER SURVIVAL",
-  "genre": "ACTION · SURVIVAL",
-  "desc": "자동 조준과 무기 진화로 네온 전장을 돌파하세요. 스테이지와 보스, 끝없는 생존 모드.",
-  "package": "com.shootersurvival.app",
-  "kit": "shooter-survival",
-  "langs": [
-   "ko",
-   "en",
-   "ja"
-  ],
-  "shots": "screenshots",
-  "youtube": {
-   "ko": "ObUk1Pog9ms",
-   "en": "fsETWR6mbrs",
-   "ja": "-YEgNgHQA5M"
-  },
-  "vertical": false,
-  "stage": "live",
-  "capture": "shooter-survival"
- },
- {
-  "slug": "goldilocks",
-  "name": "GOLDILOCKS: Planet Conquest",
-  "en": "GOLDILOCKS",
-  "genre": "SPACE · STRATEGY",
-  "desc": "낯선 행성을 테라포밍하고, 방어선을 세워 은하의 새 보금자리를 확장하세요.",
-  "package": "com.indangsoft.goldilocks",
-  "kit": "goldilocks",
-  "langs": [
-   "ko",
-   "en"
-  ],
-  "shots": "screenshots",
-  "youtube": {
-   "ko": "xrrLyj2ZtrU",
-   "en": "VmkZvCBwEyU"
-  },
-  "vertical": false,
-  "stage": "live",
-  "capture": "goldilocks"
+  "stage": "live"
  },
  {
   "slug": "tome-of-return",
@@ -90,6 +45,73 @@
   "capture": "tome-of-return"
  },
  {
+  "slug": "shooter-survival",
+  "name": "슈터서바이벌",
+  "en": "SHOOTER SURVIVAL",
+  "genre": "ACTION · SURVIVAL",
+  "desc": "자동 조준과 무기 진화로 네온 전장을 돌파하세요. 스테이지와 보스, 끝없는 생존 모드.",
+  "package": "com.shootersurvival.app",
+  "kit": "shooter-survival",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "ObUk1Pog9ms",
+   "en": "fsETWR6mbrs",
+   "ja": "-YEgNgHQA5M"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "shooter-survival"
+ },
+ {
+  "slug": "numeron",
+  "name": "뉴메론 (NUMERON)",
+  "en": "NUMERON",
+  "genre": "PUZZLE · SURVIVAL",
+  "desc": "숫자 노드를 이어 목표식을 완성하고 코어를 지켜 별을 정복하는 우주 생존 퍼즐.",
+  "package": "com.mikekor.numeron",
+  "kit": "numeron",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "E3TDVLq8USA",
+   "en": "tx0z4NhVnkg",
+   "ja": "B3hipxEVwEE"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "numeron"
+ },
+ {
+  "slug": "goldilocks",
+  "name": "GOLDILOCKS: Planet Conquest",
+  "en": "GOLDILOCKS",
+  "genre": "SPACE · STRATEGY",
+  "desc": "낯선 행성을 테라포밍하고, 방어선을 세워 은하의 새 보금자리를 확장하세요.",
+  "package": "com.indangsoft.goldilocks",
+  "kit": "goldilocks",
+  "langs": [
+   "ko",
+   "en"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "xrrLyj2ZtrU",
+   "en": "VmkZvCBwEyU"
+  },
+  "vertical": false,
+  "stage": "live",
+  "capture": "goldilocks"
+ },
+ {
   "slug": "snowball-apocalypse",
   "name": "눈덩이 대재앙",
   "en": "SNOWBALL APOCALYPSE",
@@ -107,28 +129,6 @@
    "ko": "vHZdqWNM6Rw",
    "en": "fay-Z3Ozu-E",
    "ja": "yBHsCpim008"
-  },
-  "vertical": false,
-  "stage": "live"
- },
- {
-  "slug": "mukgeom",
-  "name": "묵검: 천마의 길",
-  "en": "MUKGEOM",
-  "genre": "WUXIA · RPG",
-  "desc": "검 속의 혼 묵혼과 함께 사냥터를 누비는 세로형 무협 RPG. 전투와 장비 성장을 이어 천마의 길을 개척합니다.",
-  "package": "com.indangsoft.chunma",
-  "kit": "mukgeom-v2",
-  "langs": [
-   "ko",
-   "en",
-   "ja"
-  ],
-  "shots": "screenshots",
-  "youtube": {
-   "ko": "Rezc-On6RqI",
-   "en": "DBL57_phLA4",
-   "ja": "UvTxxoV-H04"
   },
   "vertical": false,
   "stage": "live"

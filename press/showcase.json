@@ -1,70 +1,25 @@
 [
  {
-  "slug": "numeron",
-  "name": "뉴메론 (NUMERON)",
-  "en": "NUMERON",
-  "genre": "PUZZLE · SURVIVAL",
-  "desc": "숫자 노드를 이어 목표식을 완성하고 코어를 지켜 별을 정복하는 우주 생존 퍼즐.",
-  "icon": "/assets/app-icons/numeron.png",
-  "portfolio": "/assets/promotions/numeron-portfolio.webp",
+  "slug": "mukgeom",
+  "name": "묵검: 천마의 길",
+  "en": "MUKGEOM",
+  "genre": "WUXIA · RPG",
+  "desc": "검 속의 혼 묵혼과 함께 사냥터를 누비는 세로형 무협 RPG. 전투와 장비 성장을 이어 천마의 길을 개척합니다.",
+  "icon": "/assets/app-icons/mukgeom.png",
+  "portfolio": "/assets/promotions/mukgeom-portfolio.webp",
   "youtube": {
-   "ko": "E3TDVLq8USA",
-   "en": "tx0z4NhVnkg",
-   "ja": "B3hipxEVwEE"
+   "ko": "Rezc-On6RqI",
+   "en": "DBL57_phLA4",
+   "ja": "UvTxxoV-H04"
   },
   "stage": "live",
-  "play": "https://play.google.com/store/apps/details?id=com.mikekor.numeron",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.chunma",
   "vertical": false,
   "banners": [
-   "/press/numeron/ko/thumbs/01-my-star.webp",
-   "/press/numeron/ko/thumbs/02-target.webp",
-   "/press/numeron/ko/thumbs/03-galaxy.webp",
-   "/press/numeron/ko/thumbs/04-endless.webp"
-  ]
- },
- {
-  "slug": "shooter-survival",
-  "name": "슈터서바이벌",
-  "en": "SHOOTER SURVIVAL",
-  "genre": "ACTION · SURVIVAL",
-  "desc": "자동 조준과 무기 진화로 네온 전장을 돌파하세요. 스테이지와 보스, 끝없는 생존 모드.",
-  "icon": "/assets/app-icons/shooter-survival.png",
-  "portfolio": "/assets/promotions/shooter-survival-portfolio.webp",
-  "youtube": {
-   "ko": "ObUk1Pog9ms",
-   "en": "fsETWR6mbrs",
-   "ja": "-YEgNgHQA5M"
-  },
-  "stage": "live",
-  "play": "https://play.google.com/store/apps/details?id=com.shootersurvival.app",
-  "vertical": false,
-  "banners": [
-   "/press/shooter-survival/ko/thumbs/01-swarm.webp",
-   "/press/shooter-survival/ko/thumbs/02-evolution.webp",
-   "/press/shooter-survival/ko/thumbs/03-final-boss.webp",
-   "/press/shooter-survival/ko/thumbs/04-100-stages.webp"
-  ]
- },
- {
-  "slug": "goldilocks",
-  "name": "GOLDILOCKS: Planet Conquest",
-  "en": "GOLDILOCKS",
-  "genre": "SPACE · STRATEGY",
-  "desc": "낯선 행성을 테라포밍하고, 방어선을 세워 은하의 새 보금자리를 확장하세요.",
-  "icon": "/assets/app-icons/goldilocks.png",
-  "portfolio": "/assets/promotions/goldilocks-portfolio.webp",
-  "youtube": {
-   "ko": "xrrLyj2ZtrU",
-   "en": "VmkZvCBwEyU"
-  },
-  "stage": "live",
-  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.goldilocks",
-  "vertical": false,
-  "banners": [
-   "/press/goldilocks/ko/thumbs/01-frozen-to-green.webp",
-   "/press/goldilocks/ko/thumbs/02-last-human.webp",
-   "/press/goldilocks/ko/thumbs/03-real-science.webp",
-   "/press/goldilocks/ko/thumbs/04-solar-flare.webp"
+   "/press/mukgeom/ko/thumbs/01-wuxia-craving.webp",
+   "/press/mukgeom/ko/thumbs/02-black-wind-cave.webp",
+   "/press/mukgeom/ko/thumbs/03-refine-gamble.webp",
+   "/press/mukgeom/ko/thumbs/04-heroes-redrawn.webp"
   ]
  },
  {
@@ -91,6 +46,74 @@
   ]
  },
  {
+  "slug": "shooter-survival",
+  "name": "슈터서바이벌",
+  "en": "SHOOTER SURVIVAL",
+  "genre": "ACTION · SURVIVAL",
+  "desc": "자동 조준과 무기 진화로 네온 전장을 돌파하세요. 스테이지와 보스, 끝없는 생존 모드.",
+  "icon": "/assets/app-icons/shooter-survival.png",
+  "portfolio": "/assets/promotions/shooter-survival-portfolio.webp",
+  "youtube": {
+   "ko": "ObUk1Pog9ms",
+   "en": "fsETWR6mbrs",
+   "ja": "-YEgNgHQA5M"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.shootersurvival.app",
+  "vertical": false,
+  "banners": [
+   "/press/shooter-survival/ko/thumbs/01-swarm.webp",
+   "/press/shooter-survival/ko/thumbs/02-evolution.webp",
+   "/press/shooter-survival/ko/thumbs/03-final-boss.webp",
+   "/press/shooter-survival/ko/thumbs/04-100-stages.webp"
+  ]
+ },
+ {
+  "slug": "numeron",
+  "name": "뉴메론 (NUMERON)",
+  "en": "NUMERON",
+  "genre": "PUZZLE · SURVIVAL",
+  "desc": "숫자 노드를 이어 목표식을 완성하고 코어를 지켜 별을 정복하는 우주 생존 퍼즐.",
+  "icon": "/assets/app-icons/numeron.png",
+  "portfolio": "/assets/promotions/numeron-portfolio.webp",
+  "youtube": {
+   "ko": "E3TDVLq8USA",
+   "en": "tx0z4NhVnkg",
+   "ja": "B3hipxEVwEE"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.mikekor.numeron",
+  "vertical": false,
+  "banners": [
+   "/press/numeron/ko/thumbs/01-my-star.webp",
+   "/press/numeron/ko/thumbs/02-target.webp",
+   "/press/numeron/ko/thumbs/03-galaxy.webp",
+   "/press/numeron/ko/thumbs/04-endless.webp"
+  ]
+ },
+ {
+  "slug": "goldilocks",
+  "name": "GOLDILOCKS: Planet Conquest",
+  "en": "GOLDILOCKS",
+  "genre": "SPACE · STRATEGY",
+  "desc": "낯선 행성을 테라포밍하고, 방어선을 세워 은하의 새 보금자리를 확장하세요.",
+  "icon": "/assets/app-icons/goldilocks.png",
+  "portfolio": "/assets/promotions/goldilocks-portfolio.webp",
+  "youtube": {
+   "ko": "xrrLyj2ZtrU",
+   "en": "VmkZvCBwEyU"
+  },
+  "stage": "live",
+  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.goldilocks",
+  "vertical": false,
+  "banners": [
+   "/press/goldilocks/ko/thumbs/01-frozen-to-green.webp",
+   "/press/goldilocks/ko/thumbs/02-last-human.webp",
+   "/press/goldilocks/ko/thumbs/03-real-science.webp",
+   "/press/goldilocks/ko/thumbs/04-solar-flare.webp"
+  ]
+ },
+ {
   "slug": "snowball-apocalypse",
   "name": "눈덩이 대재앙",
   "en": "SNOWBALL APOCALYPSE",
@@ -111,29 +134,6 @@
    "/press/snowball-apocalypse/ko/thumbs/02-boss-parade.webp",
    "/press/snowball-apocalypse/ko/thumbs/03-mom-final-boss.webp",
    "/press/snowball-apocalypse/ko/thumbs/04-endless-fever.webp"
-  ]
- },
- {
-  "slug": "mukgeom",
-  "name": "묵검: 천마의 길",
-  "en": "MUKGEOM",
-  "genre": "WUXIA · RPG",
-  "desc": "검 속의 혼 묵혼과 함께 사냥터를 누비는 세로형 무협 RPG. 전투와 장비 성장을 이어 천마의 길을 개척합니다.",
-  "icon": "/assets/app-icons/mukgeom.png",
-  "portfolio": "/assets/promotions/mukgeom-portfolio.webp",
-  "youtube": {
-   "ko": "Rezc-On6RqI",
-   "en": "DBL57_phLA4",
-   "ja": "UvTxxoV-H04"
-  },
-  "stage": "live",
-  "play": "https://play.google.com/store/apps/details?id=com.indangsoft.chunma",
-  "vertical": false,
-  "banners": [
-   "/press/mukgeom/ko/thumbs/01-wuxia-craving.webp",
-   "/press/mukgeom/ko/thumbs/02-black-wind-cave.webp",
-   "/press/mukgeom/ko/thumbs/03-refine-gamble.webp",
-   "/press/mukgeom/ko/thumbs/04-heroes-redrawn.webp"
   ]
  },
  {
