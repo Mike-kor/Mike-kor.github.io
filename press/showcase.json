@@ -1,0 +1,145 @@
+[
+ {
+  "slug": "commander",
+  "name": "내가 총사령관",
+  "en": "I Am the Commander: Hex War",
+  "genre": "HEX · TURN-BASED STRATEGY",
+  "desc": "헥스 전장에서 병력을 지휘하고 지형과 병과 상성을 활용해 승리를 거머쥐는 턴제 전략 워게임.",
+  "icon": "",
+  "portfolio": "/assets/promotions/commander-portfolio.webp",
+  "youtube": {
+   "ko": "HNnH_9h66IU",
+   "en": "N9PgwzRg4YY",
+   "ja": "EcspJnO9Sbs"
+  },
+  "vertical": false,
+  "banners": [
+   "/press/commander/ko/thumbs/01-one-move.webp",
+   "/press/commander/ko/thumbs/02-close-combat.webp",
+   "/press/commander/ko/thumbs/03-31-units.webp",
+   "/press/commander/ko/thumbs/04-fair-price.webp",
+   "/press/commander/ko/thumbs/05-act3-storm.webp"
+  ]
+ },
+ {
+  "slug": "gwimun",
+  "name": "귀문: 너, 죽은 거 알고 있어?",
+  "en": "Gwimun",
+  "genre": "FOLKLORE · HORROR ACTION",
+  "desc": "자신의 장례식에서 눈을 뜬 주인공. 한국 설화 속 귀신들로 가득한 지옥의 계단을 오르는 액션 어드벤처.",
+  "icon": "",
+  "portfolio": "/assets/promotions/gwimun-portfolio.webp",
+  "youtube": {
+   "ko": "zxq3P_DrYtM",
+   "en": "urBb6GljBPU"
+  },
+  "vertical": false,
+  "banners": [
+   "/press/gwimun/ko/thumbs/01-own-funeral.webp",
+   "/press/gwimun/ko/thumbs/02-new-ghosts.webp",
+   "/press/gwimun/ko/thumbs/03-ghost-stories.webp",
+   "/press/gwimun/ko/thumbs/04-requiem.webp"
+  ]
+ },
+ {
+  "slug": "dont-leave-earth",
+  "name": "지구를 떠나지 마: 픽셀 호러",
+  "en": "Don't Leave Earth: Eaten Alive",
+  "genre": "PIXEL · HORROR PUZZLE",
+  "desc": "수상한 새 행성에서 다섯 가지 퍼즐을 풀며 우주 생존극의 비밀을 알아가는 픽셀 호러.",
+  "icon": "",
+  "portfolio": "/assets/promotions/dont-leave-earth-portfolio.webp",
+  "youtube": {
+   "ko": "rEWUD1NZ8C8",
+   "en": "dc2B4QD3hIU",
+   "ja": "dVHNEmu79tk"
+  },
+  "vertical": true,
+  "banners": [
+   "/press/dont-leave-earth/ko/thumbs/01-eaten.webp",
+   "/press/dont-leave-earth/ko/thumbs/02-five-puzzles.webp",
+   "/press/dont-leave-earth/ko/thumbs/03-clone38.webp",
+   "/press/dont-leave-earth/ko/thumbs/04-creepy.webp"
+  ]
+ },
+ {
+  "slug": "bellkeeper",
+  "name": "벨키퍼",
+  "en": "BELLKEEPER",
+  "genre": "FANTASY · ACTION RPG",
+  "desc": "이름을 잃은 주인공이 여섯 섬을 탐험하며 정령을 깨우고, 원소와 박자를 결합한 전투로 이름의 노래를 되찾는 액션 RPG.",
+  "icon": "",
+  "portfolio": "/assets/promotions/bellkeeper-portfolio.webp",
+  "youtube": {
+   "ko": "73-4pAm7DGo",
+   "en": "HsFg6395QfQ"
+  },
+  "vertical": false,
+  "banners": [
+   "/press/bellkeeper/ko/thumbs/01-stolen-name.webp",
+   "/press/bellkeeper/ko/thumbs/02-elemental-combos.webp",
+   "/press/bellkeeper/ko/thumbs/03-titan-sky.webp",
+   "/press/bellkeeper/ko/thumbs/04-roguelite-run.webp"
+  ]
+ },
+ {
+  "slug": "one-more-day",
+  "name": "아빠가 지켜줄게",
+  "en": "",
+  "genre": "PIXEL · ACTION RPG",
+  "desc": "딸에게 남은 10분. 악마와 계약한 아빠가 적을 베어 시간을 벌어주는 도트 횡스크롤 액션.",
+  "icon": "",
+  "portfolio": "/assets/promotions/one-more-day-portfolio.webp",
+  "youtube": {},
+  "vertical": false,
+  "banners": []
+ },
+ {
+  "slug": "fishwalk",
+  "name": "피쉬워크: 왔어! 어디서나 AR 낚시 게임",
+  "en": "",
+  "genre": "AR · FISHING",
+  "desc": "일상 공간을 낚시터로 바꾸고 다양한 물고기를 만나는 AR 낚시 게임.",
+  "icon": "",
+  "portfolio": "/assets/promotions/fishwalk-portfolio.webp",
+  "youtube": {},
+  "vertical": false,
+  "banners": []
+ },
+ {
+  "slug": "color-hunter",
+  "name": "색파라치",
+  "en": "",
+  "genre": "CAMERA · PARTY",
+  "desc": "5초 동안 기억한 색을 주변에서 찾아 카메라로 찍는 색 찾기 대결.",
+  "icon": "",
+  "portfolio": "/assets/promotions/color-hunter-portfolio.webp",
+  "youtube": {},
+  "vertical": false,
+  "banners": []
+ },
+ {
+  "slug": "swordwithin",
+  "name": "검을 삼킨 자",
+  "en": "",
+  "genre": "WUXIA · PIXEL ACTION",
+  "desc": "검을 뽑지 않고 쓰러진 아버지의 비밀을 좇아 경공과 무공으로 강호를 누비는 도트 무협 액션.",
+  "icon": "",
+  "portfolio": "/assets/promotions/swordwithin-portfolio.webp",
+  "youtube": {},
+  "vertical": false,
+  "banners": []
+ },
+ {
+  "slug": "songattack",
+  "name": "강호음공",
+  "en": "",
+  "genre": "WUXIA · MUSIC ACTION",
+  "desc": "악기 수리공이 음공을 익혀 오래전 비극을 일으킨 곡의 비밀을 추적하는 도트 무협 액션.",
+  "icon": "",
+  "portfolio": "/assets/promotions/songattack-portfolio.webp",
+  "youtube": {},
+  "vertical": false,
+  "banners": []
+ }
+]

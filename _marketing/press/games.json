@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "commander",
+  "name": "내가 총사령관",
+  "en": "I Am the Commander: Hex War",
+  "genre": "HEX · TURN-BASED STRATEGY",
+  "desc": "헥스 전장에서 병력을 지휘하고 지형과 병과 상성을 활용해 승리를 거머쥐는 턴제 전략 워게임.",
+  "package": "com.indangsoft.commander",
+  "kit": "commander",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "HNnH_9h66IU",
+   "en": "N9PgwzRg4YY",
+   "ja": "EcspJnO9Sbs"
+  },
+  "vertical": false,
+  "note": "크레딧: 3D 유닛 모델 CC BY 4.0, 효과음 일부 CC BY 3.0 (게임 내 credits 문구 표기)"
+ },
+ {
+  "slug": "gwimun",
+  "name": "귀문: 너, 죽은 거 알고 있어?",
+  "en": "Gwimun",
+  "genre": "FOLKLORE · HORROR ACTION",
+  "desc": "자신의 장례식에서 눈을 뜬 주인공. 한국 설화 속 귀신들로 가득한 지옥의 계단을 오르는 액션 어드벤처.",
+  "package": "com.indangsoft.gwimun",
+  "kit": "gwimun",
+  "langs": [
+   "ko",
+   "en"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "zxq3P_DrYtM",
+   "en": "urBb6GljBPU"
+  },
+  "vertical": false
+ },
+ {
+  "slug": "dont-leave-earth",
+  "name": "지구를 떠나지 마: 픽셀 호러",
+  "en": "Don't Leave Earth: Eaten Alive",
+  "genre": "PIXEL · HORROR PUZZLE",
+  "desc": "수상한 새 행성에서 다섯 가지 퍼즐을 풀며 우주 생존극의 비밀을 알아가는 픽셀 호러.",
+  "package": "com.indangsoft.dontleaveearth",
+  "kit": "dont-leave-earth",
+  "langs": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "shots": "screenshots",
+  "youtube": {
+   "ko": "rEWUD1NZ8C8",
+   "en": "dc2B4QD3hIU",
+   "ja": "dVHNEmu79tk"
+  },
+  "vertical": true,
+  "note": "이용등급: 성인(강한 유혈 표현). 트레일러는 세로형(쇼츠)입니다."
+ },
+ {
+  "slug": "bellkeeper",
+  "name": "벨키퍼",
+  "en": "BELLKEEPER",
+  "genre": "FANTASY · ACTION RPG",
+  "desc": "이름을 잃은 주인공이 여섯 섬을 탐험하며 정령을 깨우고, 원소와 박자를 결합한 전투로 이름의 노래를 되찾는 액션 RPG.",
+  "package": "com.indangsoft.bellkeeper",
+  "kit": "bellkeeper",
+  "langs": [
+   "ko",
+   "en"
+  ],
+  "shots": "steam-screenshots",
+  "youtube": {
+   "ko": "73-4pAm7DGo",
+   "en": "HsFg6395QfQ"
+  },
+  "vertical": false
+ },
+ {
+  "slug": "one-more-day",
+  "name": "아빠가 지켜줄게",
+  "en": "",
+  "genre": "PIXEL · ACTION RPG",
+  "desc": "딸에게 남은 10분. 악마와 계약한 아빠가 적을 베어 시간을 벌어주는 도트 횡스크롤 액션.",
+  "package": "com.indangsoft.onemoreday",
+  "langs": [],
+  "youtube": {}
+ },
+ {
+  "slug": "fishwalk",
+  "name": "피쉬워크: 왔어! 어디서나 AR 낚시 게임",
+  "en": "",
+  "genre": "AR · FISHING",
+  "desc": "일상 공간을 낚시터로 바꾸고 다양한 물고기를 만나는 AR 낚시 게임.",
+  "package": "com.indangsoft.sabangocean",
+  "langs": [],
+  "youtube": {}
+ },
+ {
+  "slug": "color-hunter",
+  "name": "색파라치",
+  "en": "",
+  "genre": "CAMERA · PARTY",
+  "desc": "5초 동안 기억한 색을 주변에서 찾아 카메라로 찍는 색 찾기 대결.",
+  "package": "com.indangsoft.colorhunter",
+  "langs": [],
+  "youtube": {}
+ },
+ {
+  "slug": "swordwithin",
+  "name": "검을 삼킨 자",
+  "en": "",
+  "genre": "WUXIA · PIXEL ACTION",
+  "desc": "검을 뽑지 않고 쓰러진 아버지의 비밀을 좇아 경공과 무공으로 강호를 누비는 도트 무협 액션.",
+  "package": "com.indangsoft.swordwithin",
+  "langs": [],
+  "youtube": {}
+ },
+ {
+  "slug": "songattack",
+  "name": "강호음공",
+  "en": "",
+  "genre": "WUXIA · MUSIC ACTION",
+  "desc": "악기 수리공이 음공을 익혀 오래전 비극을 일으킨 곡의 비밀을 추적하는 도트 무협 액션.",
+  "package": "com.indangsoft.songattack",
+  "langs": [],
+  "youtube": {}
+ }
+]
