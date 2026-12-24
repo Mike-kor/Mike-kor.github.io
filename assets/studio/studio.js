@@ -1,7 +1,7 @@
 (()=>{"use strict";
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
 const root=document.documentElement,bar=document.querySelector(".top-progress"),menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".site-nav");
-function updateScroll(){if(bar){const max=root.scrollHeight-innerHeight;bar.style.width=(max>0?Math.min(100,scrollY/max*100):0)+"%"}}
+function updateScroll(){document.querySelector(".site-header")?.classList.toggle("scrolled",scrollY>30);if(bar){const max=root.scrollHeight-innerHeight;bar.style.width=(max>0?Math.min(100,scrollY/max*100):0)+"%"}}
 addEventListener("scroll",updateScroll,{passive:true});addEventListener("resize",updateScroll,{passive:true});updateScroll();
 if(menu&&nav){menu.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")!=="true";menu.setAttribute("aria-expanded",String(open));nav.classList.toggle("open",open)});nav.addEventListener("click",()=>{menu.setAttribute("aria-expanded","false");nav.classList.remove("open")})}
 document.addEventListener("click",e=>document.querySelectorAll(".locale[open]").forEach(d=>{if(!d.contains(e.target))d.open=false}));
@@ -24,6 +24,10 @@ groups.forEach(g=>g.hidden=![...g.querySelectorAll(".game-card")].some(c=>!c.hid
 tabs.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===stage)));
 }
 tabs.forEach(b=>b.addEventListener("click",()=>{stage=b.dataset.filter;apply()}));search.addEventListener("input",apply);genre.addEventListener("change",apply);reset.addEventListener("click",()=>{stage="all";genre.value="all";search.value="";apply();search.focus()});apply()}
+const spotlight=document.querySelector("[data-spotlight]");
+if(spotlight){const slides=[...spotlight.querySelectorAll("[data-spot-panel]")],tabs=[...spotlight.querySelectorAll("[data-spot-tab]")];let active=0;
+function show(index){active=(index+slides.length)%slides.length;slides.forEach((s,i)=>s.hidden=i!==active);tabs.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===active)))}
+tabs.forEach((b,i)=>b.addEventListener("click",()=>show(i)));spotlight.querySelectorAll("[data-spot-direction]").forEach(b=>b.addEventListener("click",()=>show(active+Number(b.dataset.spotDirection))));show(0);}
 const dialog=document.querySelector("#media-dialog"),body=document.querySelector("#modal-body"),title=document.querySelector("#modal-title"),external=document.querySelector("#modal-external");
 if(dialog&&typeof dialog.showModal==="function"){let trigger=null;
 function openMedia(a){trigger=a;body.replaceChildren();title.textContent=a.dataset.title||a.textContent.trim();external.hidden=true;external.removeAttribute("href");
