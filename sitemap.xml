@@ -1,19 +1,953 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mike-kor.github.io/</loc></url>
-  <url><loc>https://mike-kor.github.io/press/</loc></url>
-  <url><loc>https://mike-kor.github.io/app-privacy/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/numeron/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/shooter-survival/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/goldilocks/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/tome-of-return/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/snowball-apocalypse/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/mukgeom/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/isekai-idol/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/apt-market/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/quitverse/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/god-statistics/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/tail-pivot/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/endless-edge/</loc></url>
-  <url><loc>https://mike-kor.github.io/go/bamtiworld/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mike-kor.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/trailers/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/trailers/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/trailers/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/trailers/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/trailers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/trailers/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/media/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/media/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/media/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/media/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/media/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/media/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/studio/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/studio/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/studio/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/studio/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/studio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/studio/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/endless-edge/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/endless-edge/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/mukgeom/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/mukgeom/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/tome-of-return/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tome-of-return/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/numeron/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/numeron/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/shooter-survival/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/shooter-survival/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/goldilocks/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/goldilocks/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/snowball-apocalypse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/isekai-idol/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/isekai-idol/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/apt-market/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/apt-market/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/quitverse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/quitverse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/god-statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/god-statistics/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/tail-pivot/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tail-pivot/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/technoking/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/technoking/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/bamtiworld/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bamtiworld/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/one-more-day/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/one-more-day/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/commander/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/commander/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/gwimun/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/gwimun/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/fishwalk/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/fishwalk/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/dont-leave-earth/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/bellkeeper/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bellkeeper/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/color-hunter/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/color-hunter/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/swordwithin/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/swordwithin/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/games/songattack/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/songattack/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/trailers/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/trailers/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/trailers/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/trailers/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/trailers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/trailers/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/media/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/media/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/media/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/media/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/media/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/media/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/studio/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/studio/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/studio/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/studio/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/studio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/studio/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/endless-edge/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/endless-edge/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/mukgeom/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/mukgeom/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/tome-of-return/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tome-of-return/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/numeron/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/numeron/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/shooter-survival/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/shooter-survival/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/goldilocks/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/goldilocks/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/snowball-apocalypse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/isekai-idol/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/isekai-idol/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/apt-market/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/apt-market/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/quitverse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/quitverse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/god-statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/god-statistics/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/tail-pivot/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tail-pivot/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/technoking/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/technoking/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/bamtiworld/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bamtiworld/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/one-more-day/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/one-more-day/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/commander/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/commander/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/gwimun/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/gwimun/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/fishwalk/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/fishwalk/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/dont-leave-earth/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/bellkeeper/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bellkeeper/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/color-hunter/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/color-hunter/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/swordwithin/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/swordwithin/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/games/songattack/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/songattack/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/trailers/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/trailers/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/trailers/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/trailers/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/trailers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/trailers/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/media/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/media/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/media/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/media/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/media/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/media/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/studio/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/studio/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/studio/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/studio/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/studio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/studio/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/endless-edge/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/endless-edge/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/mukgeom/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/mukgeom/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/tome-of-return/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tome-of-return/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/numeron/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/numeron/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/shooter-survival/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/shooter-survival/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/goldilocks/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/goldilocks/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/snowball-apocalypse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/isekai-idol/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/isekai-idol/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/apt-market/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/apt-market/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/quitverse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/quitverse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/god-statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/god-statistics/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/tail-pivot/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tail-pivot/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/technoking/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/technoking/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/bamtiworld/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bamtiworld/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/one-more-day/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/one-more-day/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/commander/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/commander/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/gwimun/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/gwimun/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/fishwalk/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/fishwalk/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/dont-leave-earth/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/bellkeeper/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bellkeeper/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/color-hunter/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/color-hunter/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/swordwithin/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/swordwithin/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/ja/games/songattack/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/songattack/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/trailers/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/trailers/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/trailers/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/trailers/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/trailers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/trailers/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/media/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/media/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/media/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/media/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/media/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/media/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/studio/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/studio/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/studio/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/studio/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/studio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/studio/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/endless-edge/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/endless-edge/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/endless-edge/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/mukgeom/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/mukgeom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/mukgeom/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/tome-of-return/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tome-of-return/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tome-of-return/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/numeron/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/numeron/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/numeron/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/shooter-survival/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/shooter-survival/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/shooter-survival/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/goldilocks/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/goldilocks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/goldilocks/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/snowball-apocalypse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/snowball-apocalypse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/snowball-apocalypse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/isekai-idol/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/isekai-idol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/isekai-idol/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/apt-market/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/apt-market/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/apt-market/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/quitverse/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/quitverse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/quitverse/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/god-statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/god-statistics/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/god-statistics/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/tail-pivot/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/tail-pivot/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/tail-pivot/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/technoking/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/technoking/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/technoking/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/bamtiworld/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bamtiworld/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bamtiworld/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/one-more-day/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/one-more-day/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/one-more-day/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/commander/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/commander/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/commander/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/gwimun/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/gwimun/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/gwimun/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/fishwalk/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/fishwalk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/fishwalk/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/dont-leave-earth/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/dont-leave-earth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/dont-leave-earth/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/bellkeeper/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/bellkeeper/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/bellkeeper/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/color-hunter/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/color-hunter/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/color-hunter/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/swordwithin/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/swordwithin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/swordwithin/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/games/songattack/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/songattack/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/songattack/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/apt-market/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/shorts/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/app-privacy/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/endless-edge/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/god-statistics/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/mukgeom/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/isekai-idol/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/technoking/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/shooter-survival/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/tome-of-return/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/goldilocks/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/snowball-apocalypse/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/numeron/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/press/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/quitverse/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/tail-pivot/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/go/bamtiworld/</loc>
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/banners/</loc>
+  </url>
 </urlset>

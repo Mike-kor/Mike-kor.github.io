@@ -73,8 +73,46 @@ function buildStudio(games,locales){
  }
  return files;
 }
+
+/** Index only public self-canonical pages. The generated HTML remains the source
+ * of truth for localized routes and hreflang links. Keep marketing destinations
+ * that have their own canonical page, but never include install/redirect URLs. */
+function buildSitemap(pages, legacyDocuments){
+ const site="https://mike-kor.github.io";
+ const entries=new Map();
+ const xml=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&apos;");
+ const canonical=html=>html.match(/<link\s+rel="canonical"\s+href="([^"]+)"\s*\/?\s*>/i)?.[1];
+ const excluded=html=>/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html)||/<meta\b[^>]*http-equiv=["']refresh["']/i.test(html);
+ for(const [file,html] of Object.entries(pages)){
+  if(!file.endsWith("index.html")||excluded(html))continue;
+  const loc=site+"/"+file.slice(0,-"index.html".length);
+  if(canonical(html)!==loc)throw new Error("Generated canonical mismatch: "+file);
+  const alternates=[...html.matchAll(/<link\s+rel="alternate"\s+hreflang="([^"]+)"\s+href="([^"]+)"/g)].map(m=>({lang:m[1],url:m[2]}));
+  entries.set(loc,alternates);
+ }
+ for(const [route,html] of Object.entries(legacyDocuments)){
+  if(!html||excluded(html))continue;
+  const loc=site+route;
+  if(canonical(html)===loc&&!entries.has(loc))entries.set(loc,[]);
+ }
+ for(const [loc,alternates] of entries){
+  for(const a of alternates)if(!entries.has(a.url))throw new Error("Missing sitemap alternate for "+loc+": "+a.url);
+ }
+ const output=[...entries.entries()].map(([loc,alternates])=>'  <url>\n    <loc>'+xml(loc)+'</loc>'+alternates.map(a=>'\n    <xhtml:link rel="alternate" hreflang="'+xml(a.lang)+'" href="'+xml(a.url)+'" />').join("")+'\n  </url>');
+ return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+output.join("\n")+'\n</urlset>\n';
+}
+function legacySitemapRoutes(games){
+ return [...new Set(["/press/","/app-privacy/","/shorts/","/banners/",...games.map(g=>g.legacy).filter(Boolean)])].filter(route=>/^\/(?:go\/[a-z0-9-]+|press|app-privacy|shorts|banners)\/$/.test(route));
+}
+
 const data=JSON.parse(fs.readFileSync(path.join(root,'assets/studio/games.json'),'utf8'));
 const locales=JSON.parse(fs.readFileSync(path.join(root,'assets/studio/locales.json'),'utf8'));
 const pages=buildStudio(data,locales);
 for (const [file,html] of Object.entries(pages)){const target=path.join(root,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html)}
-console.log('Generated',Object.keys(pages).length,'localized routes');
+const legacyDocuments={};
+for (const route of legacySitemapRoutes(data)){
+ const file=path.join(root,route.slice(1),'index.html');
+ if(fs.existsSync(file))legacyDocuments[route]=fs.readFileSync(file,'utf8');
+}
+fs.writeFileSync(path.join(root,'sitemap.xml'),buildSitemap(pages,legacyDocuments));
+console.log('Generated',Object.keys(pages).length,'localized routes and sitemap.xml');

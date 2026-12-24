@@ -20,3 +20,7 @@ The new `indang-mark.svg` is the web-only geometric succulent mark; legacy app a
 ## Privacy policy
 
 The footer URL `/app-privacy/` is actually served by the separate Mike-kor/app-privacy GitHub Pages project. That repo's `index.html` is canonical. The root site's `app-privacy/index.html` is an identical fallback mirror. Whenever an app is added or data/permissions/SDKs change, check release evidence, update canonical policy and mirror together, preserve existing URLs/anchors and never change app version gates as part of policy maintenance.
+
+## Search discovery
+
+`node _studio/build.mjs` also regenerates `sitemap.xml` from the localized pages' canonical and hreflang links. Verified standalone legacy `/go/`, press, privacy, shorts and banner destinations are retained when their source files are indexable and self-canonical; install redirects and private/test links are excluded. `robots.txt` continues pointing to this sitemap. Pages are not guaranteed to be indexed: confirm actual indexing separately when needed.
