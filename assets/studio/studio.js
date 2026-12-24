@@ -24,6 +24,8 @@ groups.forEach(g=>g.hidden=![...g.querySelectorAll(".game-card")].some(c=>!c.hid
 tabs.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===stage)));
 }
 tabs.forEach(b=>b.addEventListener("click",()=>{stage=b.dataset.filter;apply()}));search.addEventListener("input",apply);genre.addEventListener("change",apply);reset.addEventListener("click",()=>{stage="all";genre.value="all";search.value="";apply();search.focus()});apply()}
+const storeSearch=document.querySelector("#store-search");
+if(storeSearch){const rows=[...document.querySelectorAll("[data-store-search]")],groups=[...document.querySelectorAll("[data-store-group]")],empty=document.querySelector("#store-empty");storeSearch.addEventListener("input",()=>{const q=storeSearch.value.toLocaleLowerCase().trim();rows.forEach(r=>r.hidden=!r.dataset.storeSearch.toLocaleLowerCase().includes(q));groups.forEach(g=>g.hidden=![...g.querySelectorAll("[data-store-search]")].some(r=>!r.hidden));empty.hidden=rows.some(r=>!r.hidden)})}
 const spotlight=document.querySelector("[data-spotlight]");
 if(spotlight){const slides=[...spotlight.querySelectorAll("[data-spot-panel]")],tabs=[...spotlight.querySelectorAll("[data-spot-tab]")];let active=0;
 function show(index){active=(index+slides.length)%slides.length;slides.forEach((s,i)=>s.hidden=i!==active);tabs.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===active)))}

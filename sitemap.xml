@@ -17,6 +17,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
   </url>
   <url>
+    <loc>https://mike-kor.github.io/play-store/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/play-store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/play-store/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/play-store/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/play-store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/play-store/" />
+  </url>
+  <url>
     <loc>https://mike-kor.github.io/trailers/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/trailers/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/trailers/" />
@@ -239,6 +247,14 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/en/play-store/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/play-store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/play-store/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/play-store/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/play-store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/play-store/" />
   </url>
   <url>
     <loc>https://mike-kor.github.io/en/trailers/</loc>
@@ -465,6 +481,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
   </url>
   <url>
+    <loc>https://mike-kor.github.io/ja/play-store/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/play-store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/play-store/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/play-store/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/play-store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/play-store/" />
+  </url>
+  <url>
     <loc>https://mike-kor.github.io/ja/trailers/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/trailers/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/trailers/" />
@@ -687,6 +711,14 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/games/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/games/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/games/" />
+  </url>
+  <url>
+    <loc>https://mike-kor.github.io/zh/play-store/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mike-kor.github.io/play-store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mike-kor.github.io/en/play-store/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mike-kor.github.io/ja/play-store/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mike-kor.github.io/zh/play-store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mike-kor.github.io/play-store/" />
   </url>
   <url>
     <loc>https://mike-kor.github.io/zh/trailers/</loc>

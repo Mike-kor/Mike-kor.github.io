@@ -92,7 +92,14 @@
     "farmCaption": "브랜드 이미지 · 농원 실사진 아님",
     "farmShort": "시골의 인당농원에서 다육식물을 키우는 1인 개발자. 작은 식물을 가꾸듯, 상상에서 태어난 게임 하나하나를 정성껏 키웁니다.",
     "previous": "이전 대표작",
-    "next": "다음 대표작"
+    "next": "다음 대표작",
+    "storeLinks": "Play 스토어",
+    "storeTitle": "Play 스토어 링크",
+    "storeDesc": "인당소프트 Android 게임의 패키지명과 Google Play 직접 링크를 한곳에서 확인하세요.",
+    "storeNotice": "비공개 테스트 게임은 참여 권한이 있는 Google 계정으로 로그인해야 합니다. 아직 배포되지 않은 게임의 링크는 열리지 않을 수 있습니다.",
+    "storeOpen": "스토어 열기",
+    "storeSearch": "게임 이름 또는 패키지명 검색",
+    "storeEmpty": "일치하는 게임이 없습니다."
   },
   "en": {
     "games": "Games",
@@ -187,7 +194,14 @@
     "farmCaption": "BRAND IMAGERY · NOT A FARM PHOTOGRAPH",
     "farmShort": "A solo game developer who tends succulents at Indang Farm in the countryside. Each game grows from imagination and is cultivated with care.",
     "previous": "Previous featured game",
-    "next": "Next featured game"
+    "next": "Next featured game",
+    "storeLinks": "Google Play",
+    "storeTitle": "Google Play links",
+    "storeDesc": "Find every INDANG SOFT Android game's package name and direct Google Play link.",
+    "storeNotice": "Closed testing requires an eligible Google account. Links to games that have not yet been distributed may not open.",
+    "storeOpen": "Open Play Store",
+    "storeSearch": "Search title or package name",
+    "storeEmpty": "No matching games."
   },
   "ja": {
     "games": "ゲーム",
@@ -282,7 +296,14 @@
     "farmCaption": "ブランドイメージ · 農園の実写ではありません",
     "farmShort": "田舎のインダン農園で多肉植物を育てる一人のゲーム開発者。小さな植物を育てるように、想像から生まれたゲームを丁寧に育てます。",
     "previous": "前の注目作品",
-    "next": "次の注目作品"
+    "next": "次の注目作品",
+    "storeLinks": "Google Play",
+    "storeTitle": "Google Play リンク",
+    "storeDesc": "INDANG SOFT の Android ゲームのパッケージ名と Google Play への直接リンクを一覧で確認できます。",
+    "storeNotice": "非公開テストには参加権限のある Google アカウントが必要です。未配信のゲームはリンクが開かない場合があります。",
+    "storeOpen": "ストアを開く",
+    "storeSearch": "ゲーム名・パッケージ名で検索",
+    "storeEmpty": "該当するゲームがありません。"
   },
   "zh": {
     "games": "游戏",
@@ -377,6 +398,13 @@
     "farmCaption": "品牌意象 · 非农园实景照片",
     "farmShort": "一名游戏开发者，在乡间的 Indang 农园培育多肉植物。就像照料小小的植物一样，用心培育每一个从想象中诞生的游戏。",
     "previous": "上一款精选游戏",
-    "next": "下一款精选游戏"
+    "next": "下一款精选游戏",
+    "storeLinks": "Google Play",
+    "storeTitle": "Google Play 链接",
+    "storeDesc": "在这里查看 INDANG SOFT 所有 Android 游戏的包名和 Google Play 直达链接。",
+    "storeNotice": "封闭测试需要使用具有参与权限的 Google 账号。尚未发布的游戏链接可能无法打开。",
+    "storeOpen": "打开商店",
+    "storeSearch": "搜索游戏名或包名",
+    "storeEmpty": "未找到匹配的游戏。"
   }
 }
