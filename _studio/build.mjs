@@ -4,7 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 function buildStudio(games,locales){
- const files={},langs=["ko","en","ja","zh"],langNames={ko:"한국어",en:"English",ja:"日本語",zh:"简体中文"},langTags={ko:"ko",en:"en",ja:"ja",zh:"zh-Hans"},site="https://mike-kor.github.io",revision="20261224-creator";
+ const files={},langs=["ko","en","ja","zh"],langNames={ko:"한국어",en:"English",ja:"日本語",zh:"简体中文"},langTags={ko:"ko",en:"en",ja:"ja",zh:"zh-Hans"},site="https://mike-kor.github.io",revision="20261224-creator-v2";
  const E=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
  const U=(l,route="/")=>(l==="ko"?"":"/"+l)+route;const get=slug=>games.find(g=>g.slug===slug);
  const titles=(g,l)=>g.copy[l]||g.copy.en||g.copy.ko;

@@ -34,3 +34,8 @@ html[lang=en] .creator-copy h1{font-size:clamp(56px,6.9vw,110px);line-height:.99
 
 @media(max-width:760px){.spot-stage{display:flex;flex-direction:column}.spot-controls{order:-1;border-top:0;border-bottom:1px solid #ffffff25;padding-top:14px;padding-bottom:12px}.spot-stage .spot-panel{padding-top:18px}}
 .brand img{filter:none;object-fit:contain}.site-header .brand img{width:42px;height:42px}.brand-text{font-weight:800;letter-spacing:.145em}.farm-mark .brand-text{color:#e9dfc9}@media(max-width:760px){.site-header .brand img{width:34px;height:34px}.brand-text{letter-spacing:.09em}}
+/* CJK typography: prevent intrinsic-width spill on phones. */
+html[lang=ja] :is(.creator-copy h1,.creator-lede,.showcase-header h2,.spot-copy h3,.spot-copy p,.premiere h3,.premiere-content p,.creator-studio-copy h2,.creator-studio-copy>p,.creator-about h1,.creator-about .lede,.farm-story h2,.farm-story p),
+html[lang=zh-Hans] :is(.creator-copy h1,.creator-lede,.showcase-header h2,.spot-copy h3,.spot-copy p,.premiere h3,.premiere-content p,.creator-studio-copy h2,.creator-studio-copy>p,.creator-about h1,.creator-about .lede,.farm-story h2,.farm-story p){word-break:normal;overflow-wrap:anywhere}
+.showcase-header>div,.spot-copy,.premiere-content,.creator-studio-copy,.farm-story>div{min-width:0}
+@media(max-width:760px){.premiere,.creator-studio,.farm-story,.premiere-more{grid-template-columns:minmax(0,1fr)}.premiere-image,.creator-farm-image,.premiere-content,.creator-studio-copy{min-width:0}.creator-foot>span{min-width:0;overflow-wrap:anywhere}.spot-tabs{max-width:100%}.creator-layout,.spot-stage{min-width:0}}
